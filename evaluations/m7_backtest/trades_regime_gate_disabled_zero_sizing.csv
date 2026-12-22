@@ -1,0 +1,1 @@
+trade_id,symbol,setup_archetype,regime_at_entry,entry_date,initial_shares,remaining_shares,entry_price,initial_stop,active_stop,target_2r_price,r_total,total_buy_fees,remaining_cost_basis,quarantined,realized_net_pnl,realized_r_multiple,pnl_state,tranches_count,exit_dates,exit_reasons

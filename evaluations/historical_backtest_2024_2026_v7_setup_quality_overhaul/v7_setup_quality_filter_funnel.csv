@@ -1,0 +1,6 @@
+Strategy,V7 Signals Evaluated,Chartink Passed,V7 Quality Passed,SL > 8.00% Fails (All Signals),SL > 8.00% Fails (Chartink Pass),Final BUY_ELIGIBLE,Rejected At Fill (SL > 8.00%),Executed Trades V6,Executed Trades V7,Trade Reduction vs V6 (%)
+VCP,202,6,0,191,6,0,0,3,0,100.00
+POLE_AND_FLAG,846,235,3,809,229,2,0,38,2,94.74
+IPO_BASE,277,20,1,174,13,0,0,0,0,0.00
+FLAT_BASE_SHELF,1387,426,145,405,118,41,0,43,13,69.77
+CONVENTIONAL_CONSOLIDATION,13253,762,57,12138,622,16,0,37,12,67.57

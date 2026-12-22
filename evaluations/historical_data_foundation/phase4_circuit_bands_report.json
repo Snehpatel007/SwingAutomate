@@ -1,0 +1,794 @@
+{
+  "report_id": "p4_qr_df1cba647e514238",
+  "generated_at_utc": "2026-12-12T15:06:37.637647+00:00",
+  "coverage_start": "2022-01-01",
+  "coverage_end": "2026-12-31",
+  "overall_status": "PASS",
+  "daily_circuit_bands": {
+    "total_rows": 3216027,
+    "distinct_dates": 1221,
+    "distinct_canonical_isins": 4410,
+    "min_date": "2022-01-03",
+    "max_date": "2026-12-08",
+    "by_year": [
+      {
+        "yr": "2022",
+        "dates": 246,
+        "total_rows": 518888,
+        "fixed_band_rows": 469984,
+        "no_band_rows": 48896,
+        "unresolved_or_ambig": 4310,
+        "corrupted_or_conflict": 8
+      },
+      {
+        "yr": "2023",
+        "dates": 246,
+        "total_rows": 561920,
+        "fixed_band_rows": 515332,
+        "no_band_rows": 46585,
+        "unresolved_or_ambig": 3682,
+        "corrupted_or_conflict": 3
+      },
+      {
+        "yr": "2024",
+        "dates": 249,
+        "total_rows": 641414,
+        "fixed_band_rows": 591755,
+        "no_band_rows": 45841,
+        "unresolved_or_ambig": 3256,
+        "corrupted_or_conflict": 3818
+      },
+      {
+        "yr": "2025",
+        "dates": 249,
+        "total_rows": 722865,
+        "fixed_band_rows": 668684,
+        "no_band_rows": 54180,
+        "unresolved_or_ambig": 2820,
+        "corrupted_or_conflict": 1
+      },
+      {
+        "yr": "2026",
+        "dates": 231,
+        "total_rows": 770940,
+        "fixed_band_rows": 700705,
+        "no_band_rows": 70223,
+        "unresolved_or_ambig": 2255,
+        "corrupted_or_conflict": 4
+      }
+    ],
+    "band_distribution": [
+      {
+        "band_kind": "FIXED_BAND",
+        "band_pct": 20.0,
+        "is_no_band": 0,
+        "source_status": "AVAILABLE_VALID",
+        "cnt": 2109519
+      },
+      {
+        "band_kind": "FIXED_BAND",
+        "band_pct": 5.0,
+        "is_no_band": 0,
+        "source_status": "AVAILABLE_VALID",
+        "cnt": 581082
+      },
+      {
+        "band_kind": "EXPLICIT_NO_BAND",
+        "band_pct": null,
+        "is_no_band": 1,
+        "source_status": "AVAILABLE_VALID",
+        "cnt": 265725
+      },
+      {
+        "band_kind": "FIXED_BAND",
+        "band_pct": 10.0,
+        "is_no_band": 0,
+        "source_status": "AVAILABLE_VALID",
+        "cnt": 186917
+      },
+      {
+        "band_kind": "FIXED_BAND",
+        "band_pct": 2.0,
+        "is_no_band": 0,
+        "source_status": "AVAILABLE_VALID",
+        "cnt": 67760
+      },
+      {
+        "band_kind": "CORRUPTED_SOURCE",
+        "band_pct": null,
+        "is_no_band": 0,
+        "source_status": "CONFLICTING_BAND_EVIDENCE",
+        "cnt": 3834
+      },
+      {
+        "band_kind": "FIXED_BAND",
+        "band_pct": 40.0,
+        "is_no_band": 0,
+        "source_status": "AVAILABLE_VALID",
+        "cnt": 1182
+      },
+      {
+        "band_kind": "AMBIGUOUS_IDENTITY",
+        "band_pct": null,
+        "is_no_band": 0,
+        "source_status": "AMBIGUOUS_IDENTITY",
+        "cnt": 8
+      }
+    ]
+  },
+  "core_equity_ohlcv_circuit_parity": {
+    "core_equity_ohlcv_bars": 3028728,
+    "matched_circuit_bars": 3009301,
+    "coverage_pct": 99.3586
+  },
+  "circuit_daily_coverage_breakdown": [
+    {
+      "dataset_family": "EQ_BAND_CHANGES",
+      "expected_day_status": "CONFIRMED_HOLIDAY",
+      "source_status": "HOLIDAY_SKIPPED",
+      "day_count": 552,
+      "sum_total_rows": 0,
+      "sum_fixed": 0,
+      "sum_no_band": 0,
+      "sum_unresolved": 0,
+      "sum_ambiguous": 0,
+      "sum_conflicting": 0,
+      "sum_reconciled": 0
+    },
+    {
+      "dataset_family": "EQ_BAND_CHANGES",
+      "expected_day_status": "CONFIRMED_TRADING",
+      "source_status": "EMPTY_0_ROWS",
+      "day_count": 7,
+      "sum_total_rows": 0,
+      "sum_fixed": 0,
+      "sum_no_band": 0,
+      "sum_unresolved": 0,
+      "sum_ambiguous": 0,
+      "sum_conflicting": 0,
+      "sum_reconciled": 0
+    },
+    {
+      "dataset_family": "EQ_BAND_CHANGES",
+      "expected_day_status": "CONFIRMED_TRADING",
+      "source_status": "INGESTED",
+      "day_count": 1184,
+      "sum_total_rows": 23017,
+      "sum_fixed": 0,
+      "sum_no_band": 0,
+      "sum_unresolved": 36,
+      "sum_ambiguous": 0,
+      "sum_conflicting": 31,
+      "sum_reconciled": 22778
+    },
+    {
+      "dataset_family": "EQ_BAND_CHANGES",
+      "expected_day_status": "EXCEPTIONAL_TRADING",
+      "source_status": "INGESTED",
+      "day_count": 9,
+      "sum_total_rows": 3966,
+      "sum_fixed": 0,
+      "sum_no_band": 0,
+      "sum_unresolved": 15,
+      "sum_ambiguous": 0,
+      "sum_conflicting": 3803,
+      "sum_reconciled": 162
+    },
+    {
+      "dataset_family": "EQ_BAND_CHANGES",
+      "expected_day_status": "UNCONFIRMED_UNKNOWN",
+      "source_status": "INGESTED",
+      "day_count": 7,
+      "sum_total_rows": 305,
+      "sum_fixed": 0,
+      "sum_no_band": 0,
+      "sum_unresolved": 0,
+      "sum_ambiguous": 0,
+      "sum_conflicting": 0,
+      "sum_reconciled": 304
+    },
+    {
+      "dataset_family": "EQ_BAND_CHANGES",
+      "expected_day_status": "UNCONFIRMED_UNKNOWN",
+      "source_status": "MISSING_SOURCE_404",
+      "day_count": 28,
+      "sum_total_rows": 0,
+      "sum_fixed": 0,
+      "sum_no_band": 0,
+      "sum_unresolved": 0,
+      "sum_ambiguous": 0,
+      "sum_conflicting": 0,
+      "sum_reconciled": 0
+    },
+    {
+      "dataset_family": "SEC_LIST",
+      "expected_day_status": "CONFIRMED_HOLIDAY",
+      "source_status": "HOLIDAY_SKIPPED",
+      "day_count": 552,
+      "sum_total_rows": 0,
+      "sum_fixed": 0,
+      "sum_no_band": 0,
+      "sum_unresolved": 0,
+      "sum_ambiguous": 0,
+      "sum_conflicting": 0,
+      "sum_reconciled": 0
+    },
+    {
+      "dataset_family": "SEC_LIST",
+      "expected_day_status": "CONFIRMED_TRADING",
+      "source_status": "INGESTED",
+      "day_count": 1205,
+      "sum_total_rows": 3165454,
+      "sum_fixed": 2905439,
+      "sum_no_band": 260014,
+      "sum_unresolved": 16159,
+      "sum_ambiguous": 1,
+      "sum_conflicting": 0,
+      "sum_reconciled": 0
+    },
+    {
+      "dataset_family": "SEC_LIST",
+      "expected_day_status": "CONFIRMED_TRADING",
+      "source_status": "MISSING_SOURCE_404",
+      "day_count": 1,
+      "sum_total_rows": 0,
+      "sum_fixed": 0,
+      "sum_no_band": 0,
+      "sum_unresolved": 0,
+      "sum_ambiguous": 0,
+      "sum_conflicting": 0,
+      "sum_reconciled": 0
+    },
+    {
+      "dataset_family": "SEC_LIST",
+      "expected_day_status": "CONFIRMED_TRADING",
+      "source_status": "REJECTED_SCHEMA",
+      "day_count": 1,
+      "sum_total_rows": 0,
+      "sum_fixed": 0,
+      "sum_no_band": 0,
+      "sum_unresolved": 0,
+      "sum_ambiguous": 0,
+      "sum_conflicting": 0,
+      "sum_reconciled": 0
+    },
+    {
+      "dataset_family": "SEC_LIST",
+      "expected_day_status": "EXCEPTIONAL_TRADING",
+      "source_status": "INGESTED",
+      "day_count": 9,
+      "sum_total_rows": 25186,
+      "sum_fixed": 23063,
+      "sum_no_band": 2123,
+      "sum_unresolved": 103,
+      "sum_ambiguous": 0,
+      "sum_conflicting": 0,
+      "sum_reconciled": 0
+    },
+    {
+      "dataset_family": "SEC_LIST",
+      "expected_day_status": "UNCONFIRMED_UNKNOWN",
+      "source_status": "INGESTED",
+      "day_count": 7,
+      "sum_total_rows": 25387,
+      "sum_fixed": 21423,
+      "sum_no_band": 3957,
+      "sum_unresolved": 53,
+      "sum_ambiguous": 7,
+      "sum_conflicting": 0,
+      "sum_reconciled": 0
+    },
+    {
+      "dataset_family": "SEC_LIST",
+      "expected_day_status": "UNCONFIRMED_UNKNOWN",
+      "source_status": "MISSING_SOURCE_404",
+      "day_count": 28,
+      "sum_total_rows": 0,
+      "sum_fixed": 0,
+      "sum_no_band": 0,
+      "sum_unresolved": 0,
+      "sum_ambiguous": 0,
+      "sum_conflicting": 0,
+      "sum_reconciled": 0
+    }
+  ],
+  "eq_band_changes_reconciliation": [
+    {
+      "reconciliation_status": "MATCHED_SEC_LIST",
+      "cnt": 23244
+    },
+    {
+      "reconciliation_status": "CONFLICTING_WITH_SEC_LIST",
+      "cnt": 3834
+    },
+    {
+      "reconciliation_status": "ABSENT_FROM_SEC_LIST",
+      "cnt": 204
+    },
+    {
+      "reconciliation_status": "PENDING_SEC_LIST",
+      "cnt": 6
+    }
+  ],
+  "missing_confirmed_sec_list_dates": [
+    "2022-05-10",
+    "2022-07-12"
+  ],
+  "circuit_exceptions_summary": [
+    {
+      "exception_kind": "CIRCUIT_AMBIGUOUS_SYMBOL",
+      "resolution_status": "AMBIGUOUS",
+      "cnt": 8
+    },
+    {
+      "exception_kind": "CIRCUIT_CHANGE_ABSENT_IN_SEC_LIST",
+      "resolution_status": "INFORMATIONAL",
+      "cnt": 204
+    },
+    {
+      "exception_kind": "CIRCUIT_CONFLICTING_EVIDENCE",
+      "resolution_status": "AMBIGUOUS",
+      "cnt": 3834
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "resolution_status": "UNRESOLVED",
+      "cnt": 16315
+    },
+    {
+      "exception_kind": "MISSING_CIRCUIT_SESSION_SOURCE",
+      "resolution_status": "UNRESOLVED",
+      "cnt": 1
+    }
+  ],
+  "spot_checks": {
+    "HDFCBANK": {
+      "total_days": 1221,
+      "transitions": [
+        {
+          "trade_date": "2022-01-03",
+          "symbol_at_date": "HDFCBANK",
+          "series": "EQ",
+          "band_kind": "EXPLICIT_NO_BAND",
+          "band_pct": null,
+          "is_no_band": 1,
+          "source_status": "AVAILABLE_VALID"
+        },
+        {
+          "trade_date": "2024-03-01",
+          "symbol_at_date": "HDFCBANK",
+          "series": "EQ",
+          "band_kind": "FIXED_BAND",
+          "band_pct": 5.0,
+          "is_no_band": 0,
+          "source_status": "AVAILABLE_VALID"
+        },
+        {
+          "trade_date": "2024-03-02",
+          "symbol_at_date": "HDFCBANK",
+          "series": "EQ",
+          "band_kind": "CORRUPTED_SOURCE",
+          "band_pct": null,
+          "is_no_band": 0,
+          "source_status": "CONFLICTING_BAND_EVIDENCE"
+        },
+        {
+          "trade_date": "2024-03-04",
+          "symbol_at_date": "HDFCBANK",
+          "series": "EQ",
+          "band_kind": "EXPLICIT_NO_BAND",
+          "band_pct": null,
+          "is_no_band": 1,
+          "source_status": "AVAILABLE_VALID"
+        },
+        {
+          "trade_date": "2024-05-17",
+          "symbol_at_date": "HDFCBANK",
+          "series": "EQ",
+          "band_kind": "FIXED_BAND",
+          "band_pct": 5.0,
+          "is_no_band": 0,
+          "source_status": "AVAILABLE_VALID"
+        },
+        {
+          "trade_date": "2024-05-18",
+          "symbol_at_date": "HDFCBANK",
+          "series": "EQ",
+          "band_kind": "CORRUPTED_SOURCE",
+          "band_pct": null,
+          "is_no_band": 0,
+          "source_status": "CONFLICTING_BAND_EVIDENCE"
+        },
+        {
+          "trade_date": "2024-05-21",
+          "symbol_at_date": "HDFCBANK",
+          "series": "EQ",
+          "band_kind": "EXPLICIT_NO_BAND",
+          "band_pct": null,
+          "is_no_band": 1,
+          "source_status": "AVAILABLE_VALID"
+        }
+      ]
+    },
+    "HDFC": {
+      "total_days": 375,
+      "transitions": [
+        {
+          "trade_date": "2022-01-03",
+          "symbol_at_date": "HDFC",
+          "series": "EQ",
+          "band_kind": "EXPLICIT_NO_BAND",
+          "band_pct": null,
+          "is_no_band": 1,
+          "source_status": "AVAILABLE_VALID"
+        }
+      ]
+    },
+    "IDFC": {
+      "total_days": 684,
+      "transitions": [
+        {
+          "trade_date": "2022-01-03",
+          "symbol_at_date": "IDFC",
+          "series": "EQ",
+          "band_kind": "EXPLICIT_NO_BAND",
+          "band_pct": null,
+          "is_no_band": 1,
+          "source_status": "AVAILABLE_VALID"
+        },
+        {
+          "trade_date": "2024-03-01",
+          "symbol_at_date": "IDFC",
+          "series": "EQ",
+          "band_kind": "FIXED_BAND",
+          "band_pct": 5.0,
+          "is_no_band": 0,
+          "source_status": "AVAILABLE_VALID"
+        },
+        {
+          "trade_date": "2024-03-02",
+          "symbol_at_date": "IDFC",
+          "series": "EQ",
+          "band_kind": "CORRUPTED_SOURCE",
+          "band_pct": null,
+          "is_no_band": 0,
+          "source_status": "CONFLICTING_BAND_EVIDENCE"
+        },
+        {
+          "trade_date": "2024-03-04",
+          "symbol_at_date": "IDFC",
+          "series": "EQ",
+          "band_kind": "EXPLICIT_NO_BAND",
+          "band_pct": null,
+          "is_no_band": 1,
+          "source_status": "AVAILABLE_VALID"
+        },
+        {
+          "trade_date": "2024-05-17",
+          "symbol_at_date": "IDFC",
+          "series": "EQ",
+          "band_kind": "FIXED_BAND",
+          "band_pct": 5.0,
+          "is_no_band": 0,
+          "source_status": "AVAILABLE_VALID"
+        },
+        {
+          "trade_date": "2024-05-18",
+          "symbol_at_date": "IDFC",
+          "series": "EQ",
+          "band_kind": "CORRUPTED_SOURCE",
+          "band_pct": null,
+          "is_no_band": 0,
+          "source_status": "CONFLICTING_BAND_EVIDENCE"
+        },
+        {
+          "trade_date": "2024-05-21",
+          "symbol_at_date": "IDFC",
+          "series": "EQ",
+          "band_kind": "EXPLICIT_NO_BAND",
+          "band_pct": null,
+          "is_no_band": 1,
+          "source_status": "AVAILABLE_VALID"
+        }
+      ]
+    },
+    "MINDTREE": {
+      "total_days": 217,
+      "transitions": [
+        {
+          "trade_date": "2022-01-03",
+          "symbol_at_date": "MINDTREE",
+          "series": "EQ",
+          "band_kind": "EXPLICIT_NO_BAND",
+          "band_pct": null,
+          "is_no_band": 1,
+          "source_status": "AVAILABLE_VALID"
+        }
+      ]
+    },
+    "LTI->LTIM->LTM": {
+      "total_days": 1219,
+      "transitions": [
+        {
+          "trade_date": "2022-01-03",
+          "symbol_at_date": "LTI",
+          "series": "EQ",
+          "band_kind": "EXPLICIT_NO_BAND",
+          "band_pct": null,
+          "is_no_band": 1,
+          "source_status": "AVAILABLE_VALID"
+        },
+        {
+          "trade_date": "2022-12-05",
+          "symbol_at_date": "LTIM",
+          "series": "EQ",
+          "band_kind": "EXPLICIT_NO_BAND",
+          "band_pct": null,
+          "is_no_band": 1,
+          "source_status": "AVAILABLE_VALID"
+        },
+        {
+          "trade_date": "2024-03-01",
+          "symbol_at_date": "LTIM",
+          "series": "EQ",
+          "band_kind": "FIXED_BAND",
+          "band_pct": 5.0,
+          "is_no_band": 0,
+          "source_status": "AVAILABLE_VALID"
+        },
+        {
+          "trade_date": "2024-03-02",
+          "symbol_at_date": "LTIM",
+          "series": "EQ",
+          "band_kind": "CORRUPTED_SOURCE",
+          "band_pct": null,
+          "is_no_band": 0,
+          "source_status": "CONFLICTING_BAND_EVIDENCE"
+        },
+        {
+          "trade_date": "2024-03-04",
+          "symbol_at_date": "LTIM",
+          "series": "EQ",
+          "band_kind": "EXPLICIT_NO_BAND",
+          "band_pct": null,
+          "is_no_band": 1,
+          "source_status": "AVAILABLE_VALID"
+        },
+        {
+          "trade_date": "2024-05-17",
+          "symbol_at_date": "LTIM",
+          "series": "EQ",
+          "band_kind": "FIXED_BAND",
+          "band_pct": 5.0,
+          "is_no_band": 0,
+          "source_status": "AVAILABLE_VALID"
+        },
+        {
+          "trade_date": "2024-05-18",
+          "symbol_at_date": "LTIM",
+          "series": "EQ",
+          "band_kind": "CORRUPTED_SOURCE",
+          "band_pct": null,
+          "is_no_band": 0,
+          "source_status": "CONFLICTING_BAND_EVIDENCE"
+        },
+        {
+          "trade_date": "2024-05-21",
+          "symbol_at_date": "LTIM",
+          "series": "EQ",
+          "band_kind": "EXPLICIT_NO_BAND",
+          "band_pct": null,
+          "is_no_band": 1,
+          "source_status": "AVAILABLE_VALID"
+        },
+        {
+          "trade_date": "2026-02-27",
+          "symbol_at_date": "LTM",
+          "series": "EQ",
+          "band_kind": "EXPLICIT_NO_BAND",
+          "band_pct": null,
+          "is_no_band": 1,
+          "source_status": "AVAILABLE_VALID"
+        }
+      ]
+    },
+    "VERTOZ": {
+      "total_days": 619,
+      "transitions": [
+        {
+          "trade_date": "2022-01-03",
+          "symbol_at_date": "VERTOZ",
+          "series": "EQ",
+          "band_kind": "FIXED_BAND",
+          "band_pct": 20.0,
+          "is_no_band": 0,
+          "source_status": "AVAILABLE_VALID"
+        },
+        {
+          "trade_date": "2022-01-07",
+          "symbol_at_date": "VERTOZ",
+          "series": "EQ",
+          "band_kind": "FIXED_BAND",
+          "band_pct": 10.0,
+          "is_no_band": 0,
+          "source_status": "AVAILABLE_VALID"
+        },
+        {
+          "trade_date": "2022-02-04",
+          "symbol_at_date": "VERTOZ",
+          "series": "EQ",
+          "band_kind": "FIXED_BAND",
+          "band_pct": 20.0,
+          "is_no_band": 0,
+          "source_status": "AVAILABLE_VALID"
+        },
+        {
+          "trade_date": "2022-09-08",
+          "symbol_at_date": "VERTOZ",
+          "series": "EQ",
+          "band_kind": "FIXED_BAND",
+          "band_pct": 10.0,
+          "is_no_band": 0,
+          "source_status": "AVAILABLE_VALID"
+        },
+        {
+          "trade_date": "2022-11-11",
+          "symbol_at_date": "VERTOZ",
+          "series": "EQ",
+          "band_kind": "FIXED_BAND",
+          "band_pct": 5.0,
+          "is_no_band": 0,
+          "source_status": "AVAILABLE_VALID"
+        },
+        {
+          "trade_date": "2022-12-06",
+          "symbol_at_date": "VERTOZ",
+          "series": "BE",
+          "band_kind": "FIXED_BAND",
+          "band_pct": 5.0,
+          "is_no_band": 0,
+          "source_status": "AVAILABLE_VALID"
+        },
+        {
+          "trade_date": "2023-02-27",
+          "symbol_at_date": "VERTOZ",
+          "series": "EQ",
+          "band_kind": "FIXED_BAND",
+          "band_pct": 5.0,
+          "is_no_band": 0,
+          "source_status": "AVAILABLE_VALID"
+        },
+        {
+          "trade_date": "2023-04-10",
+          "symbol_at_date": "VERTOZ",
+          "series": "EQ",
+          "band_kind": "FIXED_BAND",
+          "band_pct": 10.0,
+          "is_no_band": 0,
+          "source_status": "AVAILABLE_VALID"
+        },
+        {
+          "trade_date": "2023-06-07",
+          "symbol_at_date": "VERTOZ",
+          "series": "BE",
+          "band_kind": "FIXED_BAND",
+          "band_pct": 5.0,
+          "is_no_band": 0,
+          "source_status": "AVAILABLE_VALID"
+        },
+        {
+          "trade_date": "2023-08-03",
+          "symbol_at_date": "VERTOZ",
+          "series": "BE",
+          "band_kind": "FIXED_BAND",
+          "band_pct": 2.0,
+          "is_no_band": 0,
+          "source_status": "AVAILABLE_VALID"
+        },
+        {
+          "trade_date": "2023-09-08",
+          "symbol_at_date": "VERTOZ",
+          "series": "BE",
+          "band_kind": "FIXED_BAND",
+          "band_pct": 5.0,
+          "is_no_band": 0,
+          "source_status": "AVAILABLE_VALID"
+        },
+        {
+          "trade_date": "2023-09-22",
+          "symbol_at_date": "VERTOZ",
+          "series": "EQ",
+          "band_kind": "FIXED_BAND",
+          "band_pct": 10.0,
+          "is_no_band": 0,
+          "source_status": "AVAILABLE_VALID"
+        },
+        {
+          "trade_date": "2023-12-06",
+          "symbol_at_date": "VERTOZ",
+          "series": "EQ",
+          "band_kind": "FIXED_BAND",
+          "band_pct": 20.0,
+          "is_no_band": 0,
+          "source_status": "AVAILABLE_VALID"
+        },
+        {
+          "trade_date": "2024-01-09",
+          "symbol_at_date": "VERTOZ",
+          "series": "EQ",
+          "band_kind": "FIXED_BAND",
+          "band_pct": 10.0,
+          "is_no_band": 0,
+          "source_status": "AVAILABLE_VALID"
+        },
+        {
+          "trade_date": "2024-01-18",
+          "symbol_at_date": "VERTOZ",
+          "series": "EQ",
+          "band_kind": "FIXED_BAND",
+          "band_pct": 5.0,
+          "is_no_band": 0,
+          "source_status": "AVAILABLE_VALID"
+        },
+        {
+          "trade_date": "2024-01-25",
+          "symbol_at_date": "VERTOZ",
+          "series": "BE",
+          "band_kind": "FIXED_BAND",
+          "band_pct": 5.0,
+          "is_no_band": 0,
+          "source_status": "AVAILABLE_VALID"
+        },
+        {
+          "trade_date": "2024-05-17",
+          "symbol_at_date": "VERTOZ",
+          "series": "EQ",
+          "band_kind": "FIXED_BAND",
+          "band_pct": 5.0,
+          "is_no_band": 0,
+          "source_status": "AVAILABLE_VALID"
+        },
+        {
+          "trade_date": "2024-05-23",
+          "symbol_at_date": "VERTOZ",
+          "series": "BE",
+          "band_kind": "FIXED_BAND",
+          "band_pct": 5.0,
+          "is_no_band": 0,
+          "source_status": "AVAILABLE_VALID"
+        },
+        {
+          "trade_date": "2024-06-07",
+          "symbol_at_date": "VERTOZ",
+          "series": "EQ",
+          "band_kind": "FIXED_BAND",
+          "band_pct": 5.0,
+          "is_no_band": 0,
+          "source_status": "AVAILABLE_VALID"
+        },
+        {
+          "trade_date": "2024-06-14",
+          "symbol_at_date": "VERTOZ",
+          "series": "BE",
+          "band_kind": "FIXED_BAND",
+          "band_pct": 5.0,
+          "is_no_band": 0,
+          "source_status": "AVAILABLE_VALID"
+        }
+      ]
+    }
+  },
+  "artifact_checksum_verification": {
+    "checked": 2428,
+    "verified_ok": 2428,
+    "failed": 0,
+    "failures": []
+  },
+  "adapter_limitations": [
+    "Frozen M4/M5 CircuitFilter.evaluate requires numeric circuit_band_pct > 0 or limits for status='AVAILABLE_VALID'; it has no native EXPLICIT_NO_BAND branch. Under no_band_policy='STRICT_FROZEN_M4', NSE 'No Band' rows emit circuit_band_pct=None and fail with CIRCUIT_STATUS_DATA_CONTRADICTION; under 'MAPPED_NO_BAND_100PCT', confirmed EXPLICIT_NO_BAND rows map to 100.0% without mutating M4/M5 source."
+  ],
+  "blocking_failures": [],
+  "warnings": [
+    "2 confirmed trading sessions missing SEC_LIST: ['2022-05-10', '2022-07-12']"
+  ]
+}

@@ -1,0 +1,7 @@
+Year,AMFI Period (6M Ended),Source XLSX,SHA256,Total AMFI Rows,NSE Common Rows in DB,Below Min MCap (<10k Cr),Above Max MCap (>70k Cr),Eligible Companies (10k-70k Cr),Midcap Tier (10k-20k Cr -> CNX_MIDCAP),Largecap Tier (20k-70k Cr -> NIFTY_500)
+2021,Jul - Dec 2020,amfi_avg_mcap_dec2020_for_2021.xlsx,802613e5d03dbfd4,4985,1664,1438,46,180,85,95
+2022,Jul - Dec 2021,amfi_avg_mcap_dec2021_for_2022.xlsx,fee038800ac0a597,5046,1779,1450,72,257,115,142
+2023,Jul - Dec 2022,amfi_avg_mcap_dec2022_for_2023.xlsx,3ea38c30142f062e,5072,1860,1524,73,263,111,152
+2024,Jul - Dec 2023,amfi_avg_mcap_dec2023_for_2024.xlsx,6bb48ee253c7dcd3,5012,1958,1558,92,308,134,174
+2025,Jul - Dec 2024,amfi_avg_mcap_dec2024_for_2025.xlsx,b8f284584ca5a8c2,5097,2084,1549,140,395,187,208
+2026,Jul - Dec 2025,amfi_avg_mcap_dec2025_for_2026.xlsx,2257c50a74fe0e66,5372,2238,1687,148,403,202,201

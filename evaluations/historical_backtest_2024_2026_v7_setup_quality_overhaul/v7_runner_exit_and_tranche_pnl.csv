@@ -1,0 +1,6 @@
+Strategy,Total Trades,Closed Trades,Initial Stop Hits,Gap Through Initial Stop,Partial +2.5R Hits,Cost-Price Stop Exits (Post-Partial),EMA20 Runner Exits (Post-Partial),Open At Period End,1st 50% Partial Net P&L (INR),2nd 50% Runner Net P&L (INR),Total Realized Net P&L (INR),Partial Share of Total P&L (%),Runner Share of Total P&L (%)
+VCP,0,0,0,0,0,0,0,0,0.00,0.00,0.00,N/A,N/A
+POLE_AND_FLAG,2,2,0,1,1,0,0,0,2784.31,-1324.95,1459.36,190.79,-90.79
+IPO_BASE,0,0,0,0,0,0,0,0,0.00,0.00,0.00,N/A,N/A
+FLAT_BASE_SHELF,13,11,9,0,2,0,2,2,2440.58,-5970.50,-3529.92,-69.14,169.14
+CONVENTIONAL_CONSOLIDATION,12,11,9,0,2,0,2,1,2252.02,-7402.02,-5150.00,-43.73,143.73

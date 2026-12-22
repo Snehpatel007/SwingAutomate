@@ -1,0 +1,4533 @@
+{
+  "report_id": "p4_qr_df1cba647e514238",
+  "generated_at_utc": "2026-12-12T15:06:37.637647+00:00",
+  "summary": [
+    {
+      "exception_kind": "CIRCUIT_AMBIGUOUS_SYMBOL",
+      "resolution_status": "AMBIGUOUS",
+      "cnt": 8
+    },
+    {
+      "exception_kind": "CIRCUIT_CHANGE_ABSENT_IN_SEC_LIST",
+      "resolution_status": "INFORMATIONAL",
+      "cnt": 204
+    },
+    {
+      "exception_kind": "CIRCUIT_CONFLICTING_EVIDENCE",
+      "resolution_status": "AMBIGUOUS",
+      "cnt": 3834
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "resolution_status": "UNRESOLVED",
+      "cnt": 16315
+    },
+    {
+      "exception_kind": "MISSING_CIRCUIT_SESSION_SOURCE",
+      "resolution_status": "UNRESOLVED",
+      "cnt": 1
+    }
+  ],
+  "sample_items": [
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "3RDROCK",
+      "series": "IT",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (3RDROCK, IT) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "A2ZINFRA",
+      "series": "EQ",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (A2ZINFRA, EQ) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "ABAN",
+      "series": "EQ",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (ABAN, EQ) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "ABINFRA",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (ABINFRA, SM) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "ABNINT",
+      "series": "IT",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (ABNINT, IT) on 2022-01-03\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "ACEINTEG",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (ACEINTEG, SM) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "AGRITECH",
+      "series": "EQ",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (AGRITECH, EQ) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "AHIMSA",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (AHIMSA, SM) on 2022-01-03\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "AJRINFRA",
+      "series": "BE",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (AJRINFRA, BE) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "AMBANIORG",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (AMBANIORG, SM) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "ANSALAPI",
+      "series": "EQ",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (ANSALAPI, EQ) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "ARENTERP",
+      "series": "BE",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (ARENTERP, BE) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "ARIHANT",
+      "series": "EQ",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (ARIHANT, EQ) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "ARVSMART",
+      "series": "EQ",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (ARVSMART, EQ) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "ASAL",
+      "series": "EQ",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (ASAL, EQ) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "ASCOM",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (ASCOM, SM) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "ATLANTA",
+      "series": "EQ",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (ATLANTA, EQ) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "AVG",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (AVG, SM) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "AVROIND",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (AVROIND, SM) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "AVSL",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (AVSL, SM) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "AXISCADES",
+      "series": "BE",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (AXISCADES, BE) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "BCLIND",
+      "series": "BE",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (BCLIND, BE) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "BDR",
+      "series": "IT",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (BDR, IT) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "BHALCHANDR",
+      "series": "IT",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (BHALCHANDR, IT) on 2022-01-03\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "BHANDARI",
+      "series": "BE",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (BHANDARI, BE) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "BLBLIMITED",
+      "series": "BE",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (BLBLIMITED, BE) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "BOROLTD",
+      "series": "BE",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (BOROLTD, BE) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "BPL",
+      "series": "EQ",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (BPL, EQ) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "BURNPUR",
+      "series": "BE",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (BURNPUR, BE) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "BUTTERFLY",
+      "series": "EQ",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (BUTTERFLY, EQ) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "CALSOFT",
+      "series": "EQ",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (CALSOFT, EQ) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "CANTABIL",
+      "series": "EQ",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (CANTABIL, EQ) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "CCHHL",
+      "series": "BE",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (CCHHL, BE) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "CELEBRITY",
+      "series": "BE",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (CELEBRITY, BE) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "CGPOWER",
+      "series": "EQ",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (CGPOWER, EQ) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "CINEVISTA",
+      "series": "EQ",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (CINEVISTA, EQ) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "CLEDUCATE",
+      "series": "EQ",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (CLEDUCATE, EQ) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "COUNCODOS",
+      "series": "BE",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (COUNCODOS, BE) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "CREATIVE",
+      "series": "EQ",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (CREATIVE, EQ) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "CREATIVEYE",
+      "series": "EQ",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (CREATIVEYE, EQ) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "CROWN",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (CROWN, SM) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "DBSTOCKBRO",
+      "series": "BE",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (DBSTOCKBRO, BE) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "DCI",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (DCI, SM) on 2022-01-03\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "DCM",
+      "series": "EQ",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (DCM, EQ) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "DCW",
+      "series": "EQ",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (DCW, EQ) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "DGCONTENT",
+      "series": "EQ",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (DGCONTENT, EQ) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "DISHTV",
+      "series": "EQ",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (DISHTV, EQ) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "DONEAR",
+      "series": "EQ",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (DONEAR, EQ) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "DRL",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (DRL, SM) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "DRSDILIP",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (DRSDILIP, SM) on 2022-01-03\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "DUDIGITAL",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (DUDIGITAL, SM) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "DYNAMATECH",
+      "series": "EQ",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (DYNAMATECH, EQ) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "EASEMYTRIP",
+      "series": "EQ",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (EASEMYTRIP, EQ) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "EASTSILK",
+      "series": "BE",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (EASTSILK, BE) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "ELECTCAST",
+      "series": "W1",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (ELECTCAST, W1) on 2022-01-03\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "EMAMIREAL",
+      "series": "BE",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (EMAMIREAL, BE) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "EMKAYTOOLS",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (EMKAYTOOLS, SM) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "ENERGYDEV",
+      "series": "BE",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (ENERGYDEV, BE) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "GAL",
+      "series": "BE",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (GAL, BE) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "GIRRESORTS",
+      "series": "IT",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (GIRRESORTS, IT) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "GLOBALVECT",
+      "series": "BE",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (GLOBALVECT, BE) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "GODHA",
+      "series": "EQ",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (GODHA, EQ) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "GOLDENTOBC",
+      "series": "EQ",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (GOLDENTOBC, EQ) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "GOLDSTAR",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (GOLDSTAR, SM) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "GRETEX",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (GRETEX, SM) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "GTNTEX",
+      "series": "BE",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (GTNTEX, BE) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "GUJNRECOKE",
+      "series": "W1",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (GUJNRECOKE, W1) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "HILTON",
+      "series": "EQ",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (HILTON, EQ) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "HINDMOTORS",
+      "series": "EQ",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (HINDMOTORS, EQ) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "HIRECT",
+      "series": "BE",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (HIRECT, BE) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "HUBTOWN",
+      "series": "BE",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (HUBTOWN, BE) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "IBULHSGFIN",
+      "series": "W1",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (IBULHSGFIN, W1) on 2022-01-03\", \"band\": \"No Band\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "IITL",
+      "series": "EQ",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (IITL, EQ) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "IMAGICAA",
+      "series": "EQ",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (IMAGICAA, EQ) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "INDINFR",
+      "series": "IV",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (INDINFR, IV) on 2022-01-03\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "INDLMETER",
+      "series": "BE",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (INDLMETER, BE) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "INDOTHAI",
+      "series": "BE",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (INDOTHAI, BE) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "IVC",
+      "series": "BE",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (IVC, BE) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "JAKHARIA",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (JAKHARIA, SM) on 2022-01-03\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "JISLDVREQS",
+      "series": "EQ",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (JISLDVREQS, EQ) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "JPOLYINVST",
+      "series": "EQ",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (JPOLYINVST, EQ) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "KALYANI",
+      "series": "BE",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (KALYANI, BE) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "KANANIIND",
+      "series": "BE",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (KANANIIND, BE) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "KAPSTON",
+      "series": "BE",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (KAPSTON, BE) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "KARMAENG",
+      "series": "BE",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (KARMAENG, BE) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "KAVVERITEL",
+      "series": "EQ",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (KAVVERITEL, EQ) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "KECL",
+      "series": "EQ",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (KECL, EQ) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "KHAITANLTD",
+      "series": "EQ",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (KHAITANLTD, EQ) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "KHFM",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (KHFM, SM) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "KILITCH",
+      "series": "BE",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (KILITCH, BE) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "KKVAPOW",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (KKVAPOW, SM) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "KRIDHANINF",
+      "series": "BE",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (KRIDHANINF, BE) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "KRITIKA",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (KRITIKA, SM) on 2022-01-03\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "KSHITIJPOL",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (KSHITIJPOL, SM) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "LATTEYS",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (LATTEYS, SM) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "LCCINFOTEC",
+      "series": "BE",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (LCCINFOTEC, BE) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "LGBFORGE",
+      "series": "BE",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (LGBFORGE, BE) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "LGHL",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (LGHL, SM) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "LPDC",
+      "series": "BE",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (LPDC, BE) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "LYKALABS",
+      "series": "BE",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (LYKALABS, BE) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "MANAKALUCO",
+      "series": "BE",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (MANAKALUCO, BE) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "MANAKCOAT",
+      "series": "BE",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (MANAKCOAT, BE) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "MANAV",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (MANAV, SM) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "MANUGRAPH",
+      "series": "EQ",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (MANUGRAPH, EQ) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "MARINE",
+      "series": "BE",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (MARINE, BE) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "MEP",
+      "series": "EQ",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (MEP, EQ) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "MGEL",
+      "series": "EQ",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (MGEL, EQ) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "MILTON",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (MILTON, SM) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "MINDPOOL",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (MINDPOOL, SM) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "MINDTECK",
+      "series": "BE",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (MINDTECK, BE) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "MITTAL",
+      "series": "BE",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (MITTAL, BE) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "MKPL",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (MKPL, SM) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "MORARJEE",
+      "series": "BE",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (MORARJEE, BE) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "MPTODAY",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (MPTODAY, SM) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "MRO",
+      "series": "IT",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (MRO, IT) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "NARMADA",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (NARMADA, SM) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "NAZARA",
+      "series": "EQ",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (NAZARA, EQ) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "NHIT",
+      "series": "IV",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (NHIT, IV) on 2022-01-03\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "NILAINFRA",
+      "series": "EQ",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (NILAINFRA, EQ) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "NIRAJISPAT",
+      "series": "BE",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (NIRAJISPAT, BE) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "NITIRAJ",
+      "series": "EQ",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (NITIRAJ, EQ) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "NPST",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (NPST, SM) on 2022-01-03\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "OILCOUNTUB",
+      "series": "EQ",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (OILCOUNTUB, EQ) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "OLECTRA",
+      "series": "EQ",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (OLECTRA, EQ) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "OMFURN",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (OMFURN, SM) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "OMKARCHEM",
+      "series": "EQ",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (OMKARCHEM, EQ) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "ONEPOINT",
+      "series": "EQ",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (ONEPOINT, EQ) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "OSEINTRUST",
+      "series": "IV",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (OSEINTRUST, IV) on 2022-01-03\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "OSWALSEEDS",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (OSWALSEEDS, SM) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "PALASHSECU",
+      "series": "BE",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (PALASHSECU, BE) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "PALREDTEC",
+      "series": "EQ",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (PALREDTEC, EQ) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "PANSARI",
+      "series": "EQ",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (PANSARI, EQ) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "PARIN",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (PARIN, SM) on 2022-01-03\", \"band\": \"10\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "PARSVNATH",
+      "series": "BE",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (PARSVNATH, BE) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "PASHUPATI",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (PASHUPATI, SM) on 2022-01-03\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "PATELENG",
+      "series": "BE",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (PATELENG, BE) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "PATSPINLTD",
+      "series": "BE",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (PATSPINLTD, BE) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "PENTAGOLD",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (PENTAGOLD, SM) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "PERFECT",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (PERFECT, SM) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "PRAENG",
+      "series": "BE",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (PRAENG, BE) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "PRAXIS",
+      "series": "EQ",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (PRAXIS, EQ) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "PROZONINTU",
+      "series": "BE",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (PROZONINTU, BE) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "PULZ",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (PULZ, SM) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "PVP",
+      "series": "EQ",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (PVP, EQ) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "RCOM",
+      "series": "BE",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (RCOM, BE) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "RELCAPITAL",
+      "series": "EQ",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (RELCAPITAL, EQ) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "RELINFRA",
+      "series": "EQ",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (RELINFRA, EQ) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "RMDRIP",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (RMDRIP, SM) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "ROHLTD",
+      "series": "EQ",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (ROHLTD, EQ) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "ROLLT",
+      "series": "BE",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (ROLLT, BE) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "ROML",
+      "series": "EQ",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (ROML, EQ) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "RTNPOWER",
+      "series": "BE",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (RTNPOWER, BE) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "S&SPOWER",
+      "series": "BE",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (S&SPOWER, BE) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "SANGINITA",
+      "series": "EQ",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (SANGINITA, EQ) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "SATIN",
+      "series": "BE",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (SATIN, BE) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "SCAPDVR",
+      "series": "EQ",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (SCAPDVR, EQ) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "SEAMECLTD",
+      "series": "EQ",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (SEAMECLTD, EQ) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "SERVOTECH",
+      "series": "BE",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (SERVOTECH, BE) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "SHAHALLOYS",
+      "series": "EQ",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (SHAHALLOYS, EQ) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "SHAIVAL",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (SHAIVAL, SM) on 2022-01-03\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "SHEMAROO",
+      "series": "EQ",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (SHEMAROO, EQ) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "SHIVAMAUTO",
+      "series": "EQ",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (SHIVAMAUTO, EQ) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "SHIVAUM",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (SHIVAUM, SM) on 2022-01-03\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "SHREMINVIT",
+      "series": "IV",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (SHREMINVIT, IV) on 2022-01-03\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "SICAL",
+      "series": "EQ",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (SICAL, EQ) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "SILLYMONKS",
+      "series": "EQ",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (SILLYMONKS, EQ) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "SINTEX",
+      "series": "EQ",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (SINTEX, EQ) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "SOFTTECH",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (SOFTTECH, SM) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "SONAHISONA",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (SONAHISONA, SM) on 2022-01-03\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "SOUTHWEST",
+      "series": "EQ",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (SOUTHWEST, EQ) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "SPMLINFRA",
+      "series": "EQ",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (SPMLINFRA, EQ) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "SREINFRA",
+      "series": "EQ",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (SREINFRA, EQ) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "SRPL",
+      "series": "BE",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (SRPL, BE) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "SSINFRA",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (SSINFRA, SM) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "STEELXIND",
+      "series": "BE",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (STEELXIND, BE) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "SUBCAPCITY",
+      "series": "BE",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (SUBCAPCITY, BE) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "TARAPUR",
+      "series": "BE",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (TARAPUR, BE) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "TCIFINANCE",
+      "series": "BE",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (TCIFINANCE, BE) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "TECHIN",
+      "series": "EQ",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (TECHIN, EQ) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "TEMBO",
+      "series": "EQ",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (TEMBO, EQ) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "TFL",
+      "series": "EQ",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (TFL, EQ) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "TIRUPATIFL",
+      "series": "EQ",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (TIRUPATIFL, EQ) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "TOTAL",
+      "series": "BE",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (TOTAL, BE) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "TREEHOUSE",
+      "series": "BE",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (TREEHOUSE, BE) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "UCL",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (UCL, SM) on 2022-01-03\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "UJAAS",
+      "series": "EQ",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (UJAAS, EQ) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "UNIINFO",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (UNIINFO, SM) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "URAVI",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (URAVI, SM) on 2022-01-03\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "URJA",
+      "series": "BE",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (URJA, BE) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "UWCSL",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (UWCSL, SM) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "V2RETAIL",
+      "series": "EQ",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (V2RETAIL, EQ) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "VARDMNPOLY",
+      "series": "EQ",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (VARDMNPOLY, EQ) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "VERA",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (VERA, SM) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "VIKASECO",
+      "series": "EQ",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (VIKASECO, EQ) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "VIKASPROP",
+      "series": "BE",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (VIKASPROP, BE) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "VINNY",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (VINNY, SM) on 2022-01-03\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "VIRESCENT",
+      "series": "IV",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (VIRESCENT, IV) on 2022-01-03\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "VISASTEEL",
+      "series": "EQ",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (VISASTEEL, EQ) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "VSCL",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (VSCL, SM) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "WFL",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (WFL, SM) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "WILLAMAGOR",
+      "series": "EQ",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (WILLAMAGOR, EQ) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-03",
+      "symbol": "ZEEMEDIA",
+      "series": "EQ",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (ZEEMEDIA, EQ) on 2022-01-03\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-04",
+      "symbol": "3RDROCK",
+      "series": "IT",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (3RDROCK, IT) on 2022-01-04\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-04",
+      "symbol": "ABINFRA",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (ABINFRA, SM) on 2022-01-04\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-04",
+      "symbol": "ABNINT",
+      "series": "IT",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (ABNINT, IT) on 2022-01-04\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-04",
+      "symbol": "ACEINTEG",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (ACEINTEG, SM) on 2022-01-04\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-04",
+      "symbol": "AHIMSA",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (AHIMSA, SM) on 2022-01-04\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-04",
+      "symbol": "AMBANIORG",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (AMBANIORG, SM) on 2022-01-04\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-04",
+      "symbol": "ASCOM",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (ASCOM, SM) on 2022-01-04\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-04",
+      "symbol": "AVG",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (AVG, SM) on 2022-01-04\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-04",
+      "symbol": "AVSL",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (AVSL, SM) on 2022-01-04\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-04",
+      "symbol": "BDR",
+      "series": "IT",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (BDR, IT) on 2022-01-04\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-04",
+      "symbol": "BHALCHANDR",
+      "series": "IT",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (BHALCHANDR, IT) on 2022-01-04\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-04",
+      "symbol": "CROWN",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (CROWN, SM) on 2022-01-04\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-04",
+      "symbol": "DRL",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (DRL, SM) on 2022-01-04\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-04",
+      "symbol": "DRSDILIP",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (DRSDILIP, SM) on 2022-01-04\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-04",
+      "symbol": "DUDIGITAL",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (DUDIGITAL, SM) on 2022-01-04\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-04",
+      "symbol": "ELECTCAST",
+      "series": "W1",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (ELECTCAST, W1) on 2022-01-04\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-04",
+      "symbol": "EMKAYTOOLS",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (EMKAYTOOLS, SM) on 2022-01-04\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-04",
+      "symbol": "GIRRESORTS",
+      "series": "IT",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (GIRRESORTS, IT) on 2022-01-04\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-04",
+      "symbol": "GOLDSTAR",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (GOLDSTAR, SM) on 2022-01-04\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-04",
+      "symbol": "GRETEX",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (GRETEX, SM) on 2022-01-04\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-04",
+      "symbol": "GUJNRECOKE",
+      "series": "W1",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (GUJNRECOKE, W1) on 2022-01-04\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-04",
+      "symbol": "IBULHSGFIN",
+      "series": "W1",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (IBULHSGFIN, W1) on 2022-01-04\", \"band\": \"No Band\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-04",
+      "symbol": "INDINFR",
+      "series": "IV",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (INDINFR, IV) on 2022-01-04\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-04",
+      "symbol": "JAKHARIA",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (JAKHARIA, SM) on 2022-01-04\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-04",
+      "symbol": "KALYANI",
+      "series": "BE",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (KALYANI, BE) on 2022-01-04\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-04",
+      "symbol": "KHFM",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (KHFM, SM) on 2022-01-04\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-04",
+      "symbol": "KKVAPOW",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (KKVAPOW, SM) on 2022-01-04\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-04",
+      "symbol": "KRITIKA",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (KRITIKA, SM) on 2022-01-04\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-04",
+      "symbol": "KSHITIJPOL",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (KSHITIJPOL, SM) on 2022-01-04\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-04",
+      "symbol": "LATTEYS",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (LATTEYS, SM) on 2022-01-04\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-04",
+      "symbol": "MANAV",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (MANAV, SM) on 2022-01-04\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-04",
+      "symbol": "MILTON",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (MILTON, SM) on 2022-01-04\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-04",
+      "symbol": "MINDPOOL",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (MINDPOOL, SM) on 2022-01-04\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-04",
+      "symbol": "MKPL",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (MKPL, SM) on 2022-01-04\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-04",
+      "symbol": "MPTODAY",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (MPTODAY, SM) on 2022-01-04\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-04",
+      "symbol": "MRO",
+      "series": "IT",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (MRO, IT) on 2022-01-04\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-04",
+      "symbol": "NIRAJISPAT",
+      "series": "BE",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (NIRAJISPAT, BE) on 2022-01-04\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-04",
+      "symbol": "NPST",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (NPST, SM) on 2022-01-04\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-04",
+      "symbol": "OMFURN",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (OMFURN, SM) on 2022-01-04\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-04",
+      "symbol": "OSEINTRUST",
+      "series": "IV",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (OSEINTRUST, IV) on 2022-01-04\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-04",
+      "symbol": "PARIN",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (PARIN, SM) on 2022-01-04\", \"band\": \"10\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-04",
+      "symbol": "PENTAGOLD",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (PENTAGOLD, SM) on 2022-01-04\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-04",
+      "symbol": "PERFECT",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (PERFECT, SM) on 2022-01-04\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-04",
+      "symbol": "PULZ",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (PULZ, SM) on 2022-01-04\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-04",
+      "symbol": "S&SPOWER",
+      "series": "BE",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (S&SPOWER, BE) on 2022-01-04\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-04",
+      "symbol": "SHAIVAL",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (SHAIVAL, SM) on 2022-01-04\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-04",
+      "symbol": "SHIVAUM",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (SHIVAUM, SM) on 2022-01-04\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-04",
+      "symbol": "SHREMINVIT",
+      "series": "IV",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (SHREMINVIT, IV) on 2022-01-04\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-04",
+      "symbol": "SOFTTECH",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (SOFTTECH, SM) on 2022-01-04\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-04",
+      "symbol": "SONAHISONA",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (SONAHISONA, SM) on 2022-01-04\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-04",
+      "symbol": "SSINFRA",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (SSINFRA, SM) on 2022-01-04\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-04",
+      "symbol": "UCL",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (UCL, SM) on 2022-01-04\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-04",
+      "symbol": "UNIINFO",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (UNIINFO, SM) on 2022-01-04\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-04",
+      "symbol": "URAVI",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (URAVI, SM) on 2022-01-04\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-04",
+      "symbol": "UWCSL",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (UWCSL, SM) on 2022-01-04\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-04",
+      "symbol": "VERA",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (VERA, SM) on 2022-01-04\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-04",
+      "symbol": "VINNY",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (VINNY, SM) on 2022-01-04\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-04",
+      "symbol": "VIRESCENT",
+      "series": "IV",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (VIRESCENT, IV) on 2022-01-04\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-04",
+      "symbol": "VSCL",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (VSCL, SM) on 2022-01-04\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-04",
+      "symbol": "WFL",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (WFL, SM) on 2022-01-04\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-05",
+      "symbol": "3RDROCK",
+      "series": "IT",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (3RDROCK, IT) on 2022-01-05\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-05",
+      "symbol": "ABNINT",
+      "series": "IT",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (ABNINT, IT) on 2022-01-05\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-05",
+      "symbol": "ACEINTEG",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (ACEINTEG, SM) on 2022-01-05\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-05",
+      "symbol": "AHIMSA",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (AHIMSA, SM) on 2022-01-05\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-05",
+      "symbol": "BDR",
+      "series": "IT",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (BDR, IT) on 2022-01-05\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-05",
+      "symbol": "BHALCHANDR",
+      "series": "IT",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (BHALCHANDR, IT) on 2022-01-05\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-05",
+      "symbol": "CROWN",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (CROWN, SM) on 2022-01-05\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-05",
+      "symbol": "DRL",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (DRL, SM) on 2022-01-05\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-05",
+      "symbol": "DRSDILIP",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (DRSDILIP, SM) on 2022-01-05\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-05",
+      "symbol": "ELECTCAST",
+      "series": "W1",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (ELECTCAST, W1) on 2022-01-05\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-05",
+      "symbol": "EMKAYTOOLS",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (EMKAYTOOLS, SM) on 2022-01-05\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-05",
+      "symbol": "GIRRESORTS",
+      "series": "IT",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (GIRRESORTS, IT) on 2022-01-05\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-05",
+      "symbol": "GOLDSTAR",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (GOLDSTAR, SM) on 2022-01-05\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-05",
+      "symbol": "GRETEX",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (GRETEX, SM) on 2022-01-05\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-05",
+      "symbol": "GUJNRECOKE",
+      "series": "W1",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (GUJNRECOKE, W1) on 2022-01-05\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-05",
+      "symbol": "IBULHSGFIN",
+      "series": "W1",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (IBULHSGFIN, W1) on 2022-01-05\", \"band\": \"No Band\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-05",
+      "symbol": "INDINFR",
+      "series": "IV",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (INDINFR, IV) on 2022-01-05\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-05",
+      "symbol": "JAKHARIA",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (JAKHARIA, SM) on 2022-01-05\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-05",
+      "symbol": "KALYANI",
+      "series": "BE",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (KALYANI, BE) on 2022-01-05\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-05",
+      "symbol": "KHFM",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (KHFM, SM) on 2022-01-05\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-05",
+      "symbol": "KKVAPOW",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (KKVAPOW, SM) on 2022-01-05\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-05",
+      "symbol": "KRITIKA",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (KRITIKA, SM) on 2022-01-05\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-05",
+      "symbol": "LATTEYS",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (LATTEYS, SM) on 2022-01-05\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-05",
+      "symbol": "MANAV",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (MANAV, SM) on 2022-01-05\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-05",
+      "symbol": "MINDPOOL",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (MINDPOOL, SM) on 2022-01-05\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-05",
+      "symbol": "MKPL",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (MKPL, SM) on 2022-01-05\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-05",
+      "symbol": "MONARCH",
+      "series": "EQ",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (MONARCH, EQ) on 2022-01-05\", \"band\": \"10\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-05",
+      "symbol": "MPTODAY",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (MPTODAY, SM) on 2022-01-05\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-05",
+      "symbol": "MRO",
+      "series": "IT",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (MRO, IT) on 2022-01-05\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-05",
+      "symbol": "NIRAJISPAT",
+      "series": "BE",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (NIRAJISPAT, BE) on 2022-01-05\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-05",
+      "symbol": "NPST",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (NPST, SM) on 2022-01-05\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-05",
+      "symbol": "NRL",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (NRL, SM) on 2022-01-05\", \"band\": \"10\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-05",
+      "symbol": "OMFURN",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (OMFURN, SM) on 2022-01-05\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-05",
+      "symbol": "OSEINTRUST",
+      "series": "IV",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (OSEINTRUST, IV) on 2022-01-05\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-05",
+      "symbol": "PARIN",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (PARIN, SM) on 2022-01-05\", \"band\": \"10\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-05",
+      "symbol": "PERFECT",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (PERFECT, SM) on 2022-01-05\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-05",
+      "symbol": "PULZ",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (PULZ, SM) on 2022-01-05\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-05",
+      "symbol": "S&SPOWER",
+      "series": "BE",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (S&SPOWER, BE) on 2022-01-05\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-05",
+      "symbol": "SHAIVAL",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (SHAIVAL, SM) on 2022-01-05\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-05",
+      "symbol": "SHIVAUM",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (SHIVAUM, SM) on 2022-01-05\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-05",
+      "symbol": "SHREMINVIT",
+      "series": "IV",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (SHREMINVIT, IV) on 2022-01-05\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-05",
+      "symbol": "SOFTTECH",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (SOFTTECH, SM) on 2022-01-05\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-05",
+      "symbol": "SONAHISONA",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (SONAHISONA, SM) on 2022-01-05\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-05",
+      "symbol": "UCL",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (UCL, SM) on 2022-01-05\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-05",
+      "symbol": "URAVI",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (URAVI, SM) on 2022-01-05\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-05",
+      "symbol": "UWCSL",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (UWCSL, SM) on 2022-01-05\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-05",
+      "symbol": "VERA",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (VERA, SM) on 2022-01-05\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-05",
+      "symbol": "VINNY",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (VINNY, SM) on 2022-01-05\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-05",
+      "symbol": "VIRESCENT",
+      "series": "IV",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (VIRESCENT, IV) on 2022-01-05\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-05",
+      "symbol": "WFL",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (WFL, SM) on 2022-01-05\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-06",
+      "symbol": "3RDROCK",
+      "series": "IT",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (3RDROCK, IT) on 2022-01-06\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-06",
+      "symbol": "ABNINT",
+      "series": "IT",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (ABNINT, IT) on 2022-01-06\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-06",
+      "symbol": "ACEINTEG",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (ACEINTEG, SM) on 2022-01-06\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-06",
+      "symbol": "AHIMSA",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (AHIMSA, SM) on 2022-01-06\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-06",
+      "symbol": "BDR",
+      "series": "IT",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (BDR, IT) on 2022-01-06\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-06",
+      "symbol": "BHALCHANDR",
+      "series": "IT",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (BHALCHANDR, IT) on 2022-01-06\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-06",
+      "symbol": "CROWN",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (CROWN, SM) on 2022-01-06\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-06",
+      "symbol": "DRL",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (DRL, SM) on 2022-01-06\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-06",
+      "symbol": "DRSDILIP",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (DRSDILIP, SM) on 2022-01-06\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-06",
+      "symbol": "ELECTCAST",
+      "series": "W1",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (ELECTCAST, W1) on 2022-01-06\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-06",
+      "symbol": "EMKAYTOOLS",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (EMKAYTOOLS, SM) on 2022-01-06\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-06",
+      "symbol": "EUROBOND",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (EUROBOND, SM) on 2022-01-06\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-06",
+      "symbol": "GIRRESORTS",
+      "series": "IT",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (GIRRESORTS, IT) on 2022-01-06\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-06",
+      "symbol": "GOLDSTAR",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (GOLDSTAR, SM) on 2022-01-06\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-06",
+      "symbol": "GRETEX",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (GRETEX, SM) on 2022-01-06\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-06",
+      "symbol": "GUJNRECOKE",
+      "series": "W1",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (GUJNRECOKE, W1) on 2022-01-06\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-06",
+      "symbol": "IBULHSGFIN",
+      "series": "W1",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (IBULHSGFIN, W1) on 2022-01-06\", \"band\": \"No Band\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-06",
+      "symbol": "INDINFR",
+      "series": "IV",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (INDINFR, IV) on 2022-01-06\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-06",
+      "symbol": "JAKHARIA",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (JAKHARIA, SM) on 2022-01-06\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-06",
+      "symbol": "KALYANI",
+      "series": "BE",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (KALYANI, BE) on 2022-01-06\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-06",
+      "symbol": "KHFM",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (KHFM, SM) on 2022-01-06\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-06",
+      "symbol": "KKVAPOW",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (KKVAPOW, SM) on 2022-01-06\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-06",
+      "symbol": "KRITIKA",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (KRITIKA, SM) on 2022-01-06\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-06",
+      "symbol": "LATTEYS",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (LATTEYS, SM) on 2022-01-06\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-06",
+      "symbol": "MANAV",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (MANAV, SM) on 2022-01-06\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-06",
+      "symbol": "MINDPOOL",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (MINDPOOL, SM) on 2022-01-06\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-06",
+      "symbol": "MKPL",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (MKPL, SM) on 2022-01-06\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-06",
+      "symbol": "MRO",
+      "series": "IT",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (MRO, IT) on 2022-01-06\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-06",
+      "symbol": "NIRAJISPAT",
+      "series": "BE",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (NIRAJISPAT, BE) on 2022-01-06\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-06",
+      "symbol": "OMFURN",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (OMFURN, SM) on 2022-01-06\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-06",
+      "symbol": "OSEINTRUST",
+      "series": "IV",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (OSEINTRUST, IV) on 2022-01-06\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-06",
+      "symbol": "PARIN",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (PARIN, SM) on 2022-01-06\", \"band\": \"10\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-06",
+      "symbol": "PULZ",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (PULZ, SM) on 2022-01-06\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-06",
+      "symbol": "S&SPOWER",
+      "series": "BE",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (S&SPOWER, BE) on 2022-01-06\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-06",
+      "symbol": "SHAIVAL",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (SHAIVAL, SM) on 2022-01-06\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-06",
+      "symbol": "SHIVAUM",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (SHIVAUM, SM) on 2022-01-06\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-06",
+      "symbol": "SHREMINVIT",
+      "series": "IV",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (SHREMINVIT, IV) on 2022-01-06\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-06",
+      "symbol": "SONAHISONA",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (SONAHISONA, SM) on 2022-01-06\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-06",
+      "symbol": "URAVI",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (URAVI, SM) on 2022-01-06\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-06",
+      "symbol": "UWCSL",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (UWCSL, SM) on 2022-01-06\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-06",
+      "symbol": "VERA",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (VERA, SM) on 2022-01-06\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-06",
+      "symbol": "VINNY",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (VINNY, SM) on 2022-01-06\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-06",
+      "symbol": "VIRESCENT",
+      "series": "IV",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (VIRESCENT, IV) on 2022-01-06\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-06",
+      "symbol": "WFL",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (WFL, SM) on 2022-01-06\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-07",
+      "symbol": "3RDROCK",
+      "series": "IT",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (3RDROCK, IT) on 2022-01-07\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-07",
+      "symbol": "ABNINT",
+      "series": "IT",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (ABNINT, IT) on 2022-01-07\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-07",
+      "symbol": "ACEINTEG",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (ACEINTEG, SM) on 2022-01-07\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-07",
+      "symbol": "AHIMSA",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (AHIMSA, SM) on 2022-01-07\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-07",
+      "symbol": "BDR",
+      "series": "IT",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (BDR, IT) on 2022-01-07\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-07",
+      "symbol": "BHALCHANDR",
+      "series": "IT",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (BHALCHANDR, IT) on 2022-01-07\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-07",
+      "symbol": "CROWN",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (CROWN, SM) on 2022-01-07\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-07",
+      "symbol": "DCMFINSERV",
+      "series": "EQ",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (DCMFINSERV, EQ) on 2022-01-07\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-07",
+      "symbol": "DNAMEDIA",
+      "series": "EQ",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (DNAMEDIA, EQ) on 2022-01-07\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-07",
+      "symbol": "DRL",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (DRL, SM) on 2022-01-07\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-07",
+      "symbol": "DRSDILIP",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (DRSDILIP, SM) on 2022-01-07\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-07",
+      "symbol": "ELECTCAST",
+      "series": "W1",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (ELECTCAST, W1) on 2022-01-07\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-07",
+      "symbol": "EMKAYTOOLS",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (EMKAYTOOLS, SM) on 2022-01-07\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-07",
+      "symbol": "EUROTEXIND",
+      "series": "BE",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (EUROTEXIND, BE) on 2022-01-07\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-07",
+      "symbol": "GFSTEELS",
+      "series": "EQ",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (GFSTEELS, EQ) on 2022-01-07\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-07",
+      "symbol": "GIRRESORTS",
+      "series": "IT",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (GIRRESORTS, IT) on 2022-01-07\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-07",
+      "symbol": "GOLDSTAR",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (GOLDSTAR, SM) on 2022-01-07\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-07",
+      "symbol": "GRETEX",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (GRETEX, SM) on 2022-01-07\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-07",
+      "symbol": "GUJNRECOKE",
+      "series": "W1",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (GUJNRECOKE, W1) on 2022-01-07\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-07",
+      "symbol": "HPAL",
+      "series": "EQ",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (HPAL, EQ) on 2022-01-07\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-07",
+      "symbol": "IBULHSGFIN",
+      "series": "W1",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (IBULHSGFIN, W1) on 2022-01-07\", \"band\": \"No Band\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-07",
+      "symbol": "INDINFR",
+      "series": "IV",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (INDINFR, IV) on 2022-01-07\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-07",
+      "symbol": "JAKHARIA",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (JAKHARIA, SM) on 2022-01-07\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-07",
+      "symbol": "KALYANI",
+      "series": "BE",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (KALYANI, BE) on 2022-01-07\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-07",
+      "symbol": "KHFM",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (KHFM, SM) on 2022-01-07\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-07",
+      "symbol": "KKVAPOW",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (KKVAPOW, SM) on 2022-01-07\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-07",
+      "symbol": "KRITIKA",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (KRITIKA, SM) on 2022-01-07\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-07",
+      "symbol": "LATTEYS",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (LATTEYS, SM) on 2022-01-07\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-07",
+      "symbol": "MANALIPETC",
+      "series": "BE",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (MANALIPETC, BE) on 2022-01-07\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-07",
+      "symbol": "MINDPOOL",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (MINDPOOL, SM) on 2022-01-07\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-07",
+      "symbol": "MRO",
+      "series": "IT",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (MRO, IT) on 2022-01-07\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-07",
+      "symbol": "NATNLSTEEL",
+      "series": "EQ",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (NATNLSTEEL, EQ) on 2022-01-07\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-07",
+      "symbol": "NELCO",
+      "series": "EQ",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (NELCO, EQ) on 2022-01-07\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-07",
+      "symbol": "NIRAJISPAT",
+      "series": "BE",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (NIRAJISPAT, BE) on 2022-01-07\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-07",
+      "symbol": "NITINSPIN",
+      "series": "EQ",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (NITINSPIN, EQ) on 2022-01-07\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-07",
+      "symbol": "OMFURN",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (OMFURN, SM) on 2022-01-07\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-07",
+      "symbol": "ORCHPHARMA",
+      "series": "EQ",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (ORCHPHARMA, EQ) on 2022-01-07\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-07",
+      "symbol": "OSEINTRUST",
+      "series": "IV",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (OSEINTRUST, IV) on 2022-01-07\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-07",
+      "symbol": "PARIN",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (PARIN, SM) on 2022-01-07\", \"band\": \"10\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-07",
+      "symbol": "RADAAN",
+      "series": "EQ",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (RADAAN, EQ) on 2022-01-07\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-07",
+      "symbol": "S&SPOWER",
+      "series": "BE",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (S&SPOWER, BE) on 2022-01-07\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-07",
+      "symbol": "SHAIVAL",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (SHAIVAL, SM) on 2022-01-07\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-07",
+      "symbol": "SHIVAUM",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (SHIVAUM, SM) on 2022-01-07\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-07",
+      "symbol": "SHREMINVIT",
+      "series": "IV",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (SHREMINVIT, IV) on 2022-01-07\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-07",
+      "symbol": "SHYAMTEL",
+      "series": "BE",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (SHYAMTEL, BE) on 2022-01-07\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-07",
+      "symbol": "SONAHISONA",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (SONAHISONA, SM) on 2022-01-07\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-07",
+      "symbol": "SONISOYA",
+      "series": "SZ",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (SONISOYA, SZ) on 2022-01-07\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-07",
+      "symbol": "URAVI",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (URAVI, SM) on 2022-01-07\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-07",
+      "symbol": "UWCSL",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (UWCSL, SM) on 2022-01-07\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-07",
+      "symbol": "VECOPP",
+      "series": "E1",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (VECOPP, E1) on 2022-01-07\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-07",
+      "symbol": "VERA",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (VERA, SM) on 2022-01-07\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-07",
+      "symbol": "VINNY",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (VINNY, SM) on 2022-01-07\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-07",
+      "symbol": "VIRESCENT",
+      "series": "IV",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (VIRESCENT, IV) on 2022-01-07\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-07",
+      "symbol": "WFL",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (WFL, SM) on 2022-01-07\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-10",
+      "symbol": "3RDROCK",
+      "series": "IT",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (3RDROCK, IT) on 2022-01-10\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-10",
+      "symbol": "ABCOTS",
+      "series": "ST",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (ABCOTS, ST) on 2022-01-10\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-10",
+      "symbol": "ABNINT",
+      "series": "IT",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (ABNINT, IT) on 2022-01-10\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-10",
+      "symbol": "ACEINTEG",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (ACEINTEG, SM) on 2022-01-10\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-10",
+      "symbol": "AHIMSA",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (AHIMSA, SM) on 2022-01-10\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-10",
+      "symbol": "BCONCEPTS",
+      "series": "EQ",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (BCONCEPTS, EQ) on 2022-01-10\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-10",
+      "symbol": "BDR",
+      "series": "IT",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (BDR, IT) on 2022-01-10\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-10",
+      "symbol": "BHALCHANDR",
+      "series": "IT",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (BHALCHANDR, IT) on 2022-01-10\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-10",
+      "symbol": "CROWN",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (CROWN, SM) on 2022-01-10\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-10",
+      "symbol": "DRL",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (DRL, SM) on 2022-01-10\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-10",
+      "symbol": "DRSDILIP",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (DRSDILIP, SM) on 2022-01-10\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-10",
+      "symbol": "ELECTCAST",
+      "series": "W1",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (ELECTCAST, W1) on 2022-01-10\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-10",
+      "symbol": "EMKAYTOOLS",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (EMKAYTOOLS, SM) on 2022-01-10\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-10",
+      "symbol": "FOCE",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (FOCE, SM) on 2022-01-10\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-10",
+      "symbol": "GIRRESORTS",
+      "series": "IT",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (GIRRESORTS, IT) on 2022-01-10\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-10",
+      "symbol": "GOLDSTAR",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (GOLDSTAR, SM) on 2022-01-10\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-10",
+      "symbol": "GRETEX",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (GRETEX, SM) on 2022-01-10\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-10",
+      "symbol": "GUJNRECOKE",
+      "series": "W1",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (GUJNRECOKE, W1) on 2022-01-10\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-10",
+      "symbol": "IBULHSGFIN",
+      "series": "W1",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (IBULHSGFIN, W1) on 2022-01-10\", \"band\": \"No Band\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-10",
+      "symbol": "INDINFR",
+      "series": "IV",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (INDINFR, IV) on 2022-01-10\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-10",
+      "symbol": "JAKHARIA",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (JAKHARIA, SM) on 2022-01-10\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-10",
+      "symbol": "KALYANI",
+      "series": "BE",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (KALYANI, BE) on 2022-01-10\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-10",
+      "symbol": "KHFM",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (KHFM, SM) on 2022-01-10\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-10",
+      "symbol": "KKVAPOW",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (KKVAPOW, SM) on 2022-01-10\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-10",
+      "symbol": "KRITIKA",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (KRITIKA, SM) on 2022-01-10\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-10",
+      "symbol": "LATTEYS",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (LATTEYS, SM) on 2022-01-10\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-10",
+      "symbol": "MINDPOOL",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (MINDPOOL, SM) on 2022-01-10\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-10",
+      "symbol": "MRO",
+      "series": "IT",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (MRO, IT) on 2022-01-10\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-10",
+      "symbol": "NIRAJISPAT",
+      "series": "BE",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (NIRAJISPAT, BE) on 2022-01-10\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-10",
+      "symbol": "OMFURN",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (OMFURN, SM) on 2022-01-10\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-10",
+      "symbol": "OSEINTRUST",
+      "series": "IV",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (OSEINTRUST, IV) on 2022-01-10\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-10",
+      "symbol": "PARIN",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (PARIN, SM) on 2022-01-10\", \"band\": \"10\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-10",
+      "symbol": "S&SPOWER",
+      "series": "BE",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (S&SPOWER, BE) on 2022-01-10\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-10",
+      "symbol": "SHAIVAL",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (SHAIVAL, SM) on 2022-01-10\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-10",
+      "symbol": "SHIVAUM",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (SHIVAUM, SM) on 2022-01-10\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-10",
+      "symbol": "SHREMINVIT",
+      "series": "IV",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (SHREMINVIT, IV) on 2022-01-10\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-10",
+      "symbol": "SONAHISONA",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (SONAHISONA, SM) on 2022-01-10\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-10",
+      "symbol": "TIJARIA",
+      "series": "BE",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (TIJARIA, BE) on 2022-01-10\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-10",
+      "symbol": "URAVI",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (URAVI, SM) on 2022-01-10\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-10",
+      "symbol": "UWCSL",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (UWCSL, SM) on 2022-01-10\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-10",
+      "symbol": "VERA",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (VERA, SM) on 2022-01-10\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-10",
+      "symbol": "VINNY",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (VINNY, SM) on 2022-01-10\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-10",
+      "symbol": "VIRESCENT",
+      "series": "IV",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (VIRESCENT, IV) on 2022-01-10\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-11",
+      "symbol": "3RDROCK",
+      "series": "IT",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (3RDROCK, IT) on 2022-01-11\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-11",
+      "symbol": "ABNINT",
+      "series": "IT",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (ABNINT, IT) on 2022-01-11\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-11",
+      "symbol": "ACEINTEG",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (ACEINTEG, SM) on 2022-01-11\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-11",
+      "symbol": "AHIMSA",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (AHIMSA, SM) on 2022-01-11\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-11",
+      "symbol": "BDR",
+      "series": "IT",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (BDR, IT) on 2022-01-11\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-11",
+      "symbol": "BHALCHANDR",
+      "series": "IT",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (BHALCHANDR, IT) on 2022-01-11\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-11",
+      "symbol": "CROWN",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (CROWN, SM) on 2022-01-11\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-11",
+      "symbol": "DRL",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (DRL, SM) on 2022-01-11\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-11",
+      "symbol": "DRSDILIP",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (DRSDILIP, SM) on 2022-01-11\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-11",
+      "symbol": "ELECTCAST",
+      "series": "W1",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (ELECTCAST, W1) on 2022-01-11\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-11",
+      "symbol": "EMKAYTOOLS",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (EMKAYTOOLS, SM) on 2022-01-11\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-11",
+      "symbol": "GIRRESORTS",
+      "series": "IT",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (GIRRESORTS, IT) on 2022-01-11\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-11",
+      "symbol": "GOLDSTAR",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (GOLDSTAR, SM) on 2022-01-11\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-11",
+      "symbol": "GRETEX",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (GRETEX, SM) on 2022-01-11\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-11",
+      "symbol": "GUJNRECOKE",
+      "series": "W1",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (GUJNRECOKE, W1) on 2022-01-11\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-11",
+      "symbol": "IBULHSGFIN",
+      "series": "W1",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (IBULHSGFIN, W1) on 2022-01-11\", \"band\": \"No Band\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-11",
+      "symbol": "INDINFR",
+      "series": "IV",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (INDINFR, IV) on 2022-01-11\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-11",
+      "symbol": "JAKHARIA",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (JAKHARIA, SM) on 2022-01-11\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-11",
+      "symbol": "KALYANI",
+      "series": "BE",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (KALYANI, BE) on 2022-01-11\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-11",
+      "symbol": "KHFM",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (KHFM, SM) on 2022-01-11\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-11",
+      "symbol": "KKVAPOW",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (KKVAPOW, SM) on 2022-01-11\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-11",
+      "symbol": "KRITIKA",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (KRITIKA, SM) on 2022-01-11\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-11",
+      "symbol": "LATTEYS",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (LATTEYS, SM) on 2022-01-11\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-11",
+      "symbol": "MINDPOOL",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (MINDPOOL, SM) on 2022-01-11\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-11",
+      "symbol": "MRO",
+      "series": "IT",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (MRO, IT) on 2022-01-11\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-11",
+      "symbol": "NIRAJISPAT",
+      "series": "BE",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (NIRAJISPAT, BE) on 2022-01-11\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-11",
+      "symbol": "OMFURN",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (OMFURN, SM) on 2022-01-11\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-11",
+      "symbol": "OSEINTRUST",
+      "series": "IV",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (OSEINTRUST, IV) on 2022-01-11\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-11",
+      "symbol": "S&SPOWER",
+      "series": "BE",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (S&SPOWER, BE) on 2022-01-11\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-11",
+      "symbol": "SHAIVAL",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (SHAIVAL, SM) on 2022-01-11\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-11",
+      "symbol": "SHIVAUM",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (SHIVAUM, SM) on 2022-01-11\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-11",
+      "symbol": "SHREMINVIT",
+      "series": "IV",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (SHREMINVIT, IV) on 2022-01-11\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-11",
+      "symbol": "SONAHISONA",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (SONAHISONA, SM) on 2022-01-11\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-11",
+      "symbol": "TIMESCAN",
+      "series": "ST",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (TIMESCAN, ST) on 2022-01-11\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-11",
+      "symbol": "UNIINFO",
+      "series": "EQ",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (UNIINFO, EQ) on 2022-01-11\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-11",
+      "symbol": "URAVI",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (URAVI, SM) on 2022-01-11\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-11",
+      "symbol": "UWCSL",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (UWCSL, SM) on 2022-01-11\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-11",
+      "symbol": "VERA",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (VERA, SM) on 2022-01-11\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-11",
+      "symbol": "VINNY",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (VINNY, SM) on 2022-01-11\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-11",
+      "symbol": "VIRESCENT",
+      "series": "IV",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (VIRESCENT, IV) on 2022-01-11\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-12",
+      "symbol": "3PLAND",
+      "series": "BE",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (3PLAND, BE) on 2022-01-12\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-12",
+      "symbol": "3RDROCK",
+      "series": "IT",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (3RDROCK, IT) on 2022-01-12\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-12",
+      "symbol": "ABNINT",
+      "series": "IT",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (ABNINT, IT) on 2022-01-12\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-12",
+      "symbol": "ACEINTEG",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (ACEINTEG, SM) on 2022-01-12\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-12",
+      "symbol": "AHIMSA",
+      "series": "SM",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (AHIMSA, SM) on 2022-01-12\", \"band\": \"20\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-12",
+      "symbol": "APOLLO",
+      "series": "BE",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (APOLLO, BE) on 2022-01-12\", \"band\": \"5\"}"
+    },
+    {
+      "exception_kind": "CIRCUIT_UNRESOLVED_SYMBOL",
+      "logical_date": "2022-01-12",
+      "symbol": "ARSSINFRA",
+      "series": "BE",
+      "reported_isin": null,
+      "resolution_status": "UNRESOLVED",
+      "details_json": "{\"reason\": \"No active symbol_history window for (ARSSINFRA, BE) on 2022-01-12\", \"band\": \"5\"}"
+    }
+  ]
+}

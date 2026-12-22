@@ -1,0 +1,64 @@
+{
+  "blocking_failures": [],
+  "checksum_verification": {
+    "checked": 1228,
+    "failed": 0,
+    "failures": [],
+    "verified_ok": 1228
+  },
+  "confirmed_trading_days": 1216,
+  "coverage_window": {
+    "end": "2026-12-08",
+    "start": "2022-01-01"
+  },
+  "dataset_name": "PHASE5_BENCHMARKS",
+  "equity_ohlcv_distinct_dates": 1223,
+  "generated_at_utc": "2026-12-13T14:09:58.522983+00:00",
+  "indices": {
+    "NIFTY_50": {
+      "anomalous_or_missing_dates": [],
+      "bad_ohlc_geometry": 0,
+      "coverage_vs_confirmed_trading_pct": 100.58,
+      "div_yield_rows": 1220,
+      "max_date": "2026-12-08",
+      "max_ohlc_abs_diff_vs_ind_close_all": 0.0,
+      "min_date": "2022-01-03",
+      "ntr_rows": 1223,
+      "pb_rows": 1220,
+      "pe_rows": 1220,
+      "reconciliation_breakdown": {
+        "RECONCILED_NO_IND_CLOSE_ALL": 3,
+        "RECONCILED_OK": 1220
+      },
+      "rows": 1223,
+      "tri_rows": 1223,
+      "turnover_rows": 1220,
+      "volume_rows": 1220
+    },
+    "NIFTY_500": {
+      "anomalous_or_missing_dates": [],
+      "bad_ohlc_geometry": 0,
+      "coverage_vs_confirmed_trading_pct": 100.58,
+      "div_yield_rows": 1220,
+      "max_date": "2026-12-08",
+      "max_ohlc_abs_diff_vs_ind_close_all": 0.0,
+      "min_date": "2022-01-03",
+      "ntr_rows": 1223,
+      "pb_rows": 1220,
+      "pe_rows": 1220,
+      "reconciliation_breakdown": {
+        "RECONCILED_NO_IND_CLOSE_ALL": 3,
+        "RECONCILED_OK": 1220
+      },
+      "rows": 1223,
+      "tri_rows": 1223,
+      "turnover_rows": 1220,
+      "volume_rows": 1220
+    }
+  },
+  "overall_status": "PASS",
+  "quality_score": 100.0,
+  "report_id": "p5a_qr_71cc85e769044a08",
+  "status": "PASS",
+  "warnings": []
+}

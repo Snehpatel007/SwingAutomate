@@ -18,15 +18,17 @@ __pycache__/
 .coverage
 htmlcov/
 
-# Local Persistence & Cache Databases
+# Local Persistence & Cache Databases (exceed GitHub 100 MB file limit)
 *.db
 *.db-shm
 *.db-wal
 *.sqlite3
 data_cache/
 
-# Generated Backtest Evaluations, Vaults & Heavy CSVs (~7.1 GB)
-evaluations/
+# Raw downloaded daily NSE vault caches (regenerable; keep AMFI PIT Excel archives)
+evaluations/historical_vault/
+evaluations/historical_vault_2019_2026/*
+!evaluations/historical_vault_2019_2026/pit_market_cap/
 
 # Temporary staging / OS-specific
 .DS_Store

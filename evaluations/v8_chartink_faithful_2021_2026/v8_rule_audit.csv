@@ -1,0 +1,128 @@
+Strategy,Rule,Source,Applied?,Threshold / Formula,Classification
+VCP,Ultimate Setups GOD: Close > EMA20,Chartink Screenshot,Yes,"Close > EMA(Close, 20)",Scanner
+VCP,Ultimate Setups GOD: 50 < RSI(14) < 90,Chartink Screenshot,Yes,50 < Wilder RSI(14) < 90,Scanner
+VCP,"Ultimate Setups GOD: Daily Volume > 10,000",Chartink Screenshot,Yes,"Volume > 10,000",Scanner
+VCP,Ultimate Setups GOD: Volume Spike,Chartink Screenshot,Yes,"Max(30, Vol) > SMA(Vol, 60) * 2",Scanner
+VCP,Ultimate Setups GOD: Volume Contraction,Chartink Screenshot,Yes,"SMA(Vol, 5) < SMA(Vol, 20)",Scanner
+VCP,Ultimate Setups GOD: EMA Alignment,Chartink Screenshot,Yes,EMA(20) > EMA(50) > EMA(100),Scanner
+VCP,Ultimate Setups GOD: Contraction/Momentum OR Groups (1|2|3),Chartink Screenshot,Yes,"G1(Rng10<10%,Prox30<10%,ROC60>25) OR G2(Rng20<12%,Prox40<10%,ROC60>20) OR G3(Rng40<15%,Prox60<10%,ROC120>15)",Scanner
+VCP,"Ultimate Setups GOD: Market Cap 500..50,000 Cr floor",Chartink Screenshot,No,"Replaced per Section 5: universal current MCap <= 70,000 Cr ceiling only; no lower MCap floor",Removed
+VCP,VCP GOD: ATR(7) < ATR(14),Chartink Screenshot,Yes,Wilder ATR(7) < Wilder ATR(14),Scanner
+VCP,VCP GOD: Range10 < Range30,Chartink Screenshot,Yes,(Max10H - Min10L) < (Max30H - Min30L),Scanner
+VCP,"VCP GOD: Volume < SMA(Vol, 20)",Chartink Screenshot,Yes,"Volume < SMA(Volume, 20)",Scanner
+VCP,"VCP GOD: SMA(Vol, 5) < SMA(Vol, 10)",Chartink Screenshot,Yes,"SMA(Volume, 5) < SMA(Volume, 10)",Scanner
+VCP,VCP GOD: Close > SMA50,Chartink Screenshot,Yes,"Close > SMA(Close, 50)",Scanner
+VCP,VCP GOD: SMA50 > SMA150 > SMA200,Chartink Screenshot,Yes,SMA(50) > SMA(150) AND SMA(150) > SMA(200),Scanner
+VCP,"VCP GOD: Close >= 0.80 * Max(260, High)",Chartink Screenshot,Yes,"Close >= Max(260, High) * 0.80",Scanner
+VCP,"VCP GOD: Daily Volume > 50,000",Chartink Screenshot,Yes,"Volume > 50,000",Scanner
+VCP,VCP GOD: 55 < RSI(14) < 85,Chartink Screenshot,Yes,55 < Wilder RSI(14) < 85,Scanner
+VCP,VCP GOD: ROC(63) > 10,Chartink Screenshot,Yes,ROC(63) > 10,Scanner
+VCP,VCP GOD: SMA200 > SMA220,Chartink Screenshot,Yes,"SMA(Close, 200) > SMA(Close, 220)",Scanner
+VCP,"VCP GOD: Market Cap 2,000..20,000 Cr",Chartink Screenshot,No,"Replaced per Section 5: universal current MCap <= 70,000 Cr ceiling only; no lower MCap floor",Removed
+VCP,ATR5 < ATR14 Volatility Contraction,Approved user check (2.A),Yes,Wilder ATR(5) / ATR(14) <= 1.00 (at D-1),Additional approved
+VCP,5-day Range Contraction,Approved user check (2.B),Yes,(Max5H - Min5L) / Max5H * 100 <= 8.00%,Additional approved
+VCP,10-day Range Contraction,Approved user check (2.B),Yes,(Max10H - Min10L) / Max10H * 100 <= 11.50%,Additional approved
+VCP,Upper-Wick Rejection (Single Severe & >=4 Repeated),Approved user check (2.C),Yes,"Near Max10H (>=0.97): single (H-max(O,C))/C > 4.0% OR >=4 bars with range>=1.5% & wick/rng>=0.40",Additional approved
+VCP,Anti-Shock Filter (15d Return & 15d Bar Range),Approved user check (2.D),Yes,15d min 1d return >= -5.50% AND 15d max (H-L)/C <= 12.00%,Additional approved
+VCP,Initial Stop-Loss <= 8.00% Setup & Fill Gate,Legacy V7 (Section 3),No,N/A (removed as setup/fill filter; M4 structural SL still used for sizing),Removed
+VCP,Breakout Proximity <= 4.50%,Legacy V7 (Section 3),No,N/A (removed),Removed
+VCP,Operator: Historical 45d Circuit-Band Downgrade,Legacy V7 (Section 3 + User Confirm),No,N/A (removed; frozen M5 Gate 10 circuit filter retained),Removed
+VCP,Operator: Chronic 60d Volatility / Whipsaw,Legacy V7 (Section 3 + User Confirm),No,N/A (removed),Removed
+VCP,Operator: 20d Low-Delivery < 42% Combo,Legacy V7 (Section 3 + User Confirm),No,N/A (removed),Removed
+VCP,"Consolidation-High Anchor Override max(pivot, MAX10H)",Legacy V7 (Section 4),No,N/A (uses original Chartink/M4/M5 actionable pivot),Removed
+VCP,Legacy V6/V7 Exit Configs (+2.5R / Trailing Stops / Profit Lock),Legacy V6/V7 (Section 6),No,N/A (V8 universal exit: 50% @ +2.0R net -> S_net_be -> EMA20 runner),Removed
+VCP,"Universe Cleanup (NSE EQ Common Equities, <= 70k Cr, Excl INF*/IN9*/ETFs/Missing MCap)",Approved Section 5,Yes,"Snapshot 2026-12-18 (PR181226.zip), Market Cap <= 70,000 Cr retrospective",Universe/Architecture
+VCP,"Frozen M2/M4 Lifecycle, Setup & Structural SL + M5 11-Gate Eligibility + M6 Max Positions = 2",Frozen M1-M7 (Section 7),Yes,"Exact M2/M4/M5/M6 pipeline; 0.25% fixed risk, max_open_positions=2",Architecture
+VCP,V8 Universal Exit Strategy,Finalized Section 6,Yes,50% @ +2.0R net -> S_net_be breakeven stop -> Close < EMA20 next Open,Exit
+POLE_AND_FLAG,Ultimate Setups GOD: Close > EMA20,Chartink Screenshot,Yes,"Close > EMA(Close, 20)",Scanner
+POLE_AND_FLAG,Ultimate Setups GOD: 50 < RSI(14) < 90,Chartink Screenshot,Yes,50 < Wilder RSI(14) < 90,Scanner
+POLE_AND_FLAG,"Ultimate Setups GOD: Daily Volume > 10,000",Chartink Screenshot,Yes,"Volume > 10,000",Scanner
+POLE_AND_FLAG,Ultimate Setups GOD: Volume Spike,Chartink Screenshot,Yes,"Max(30, Vol) > SMA(Vol, 60) * 2",Scanner
+POLE_AND_FLAG,Ultimate Setups GOD: Volume Contraction,Chartink Screenshot,Yes,"SMA(Vol, 5) < SMA(Vol, 20)",Scanner
+POLE_AND_FLAG,Ultimate Setups GOD: EMA Alignment,Chartink Screenshot,Yes,EMA(20) > EMA(50) > EMA(100),Scanner
+POLE_AND_FLAG,Ultimate Setups GOD: Contraction/Momentum OR Groups (1|2|3),Chartink Screenshot,Yes,"G1(Rng10<10%,Prox30<10%,ROC60>25) OR G2(Rng20<12%,Prox40<10%,ROC60>20) OR G3(Rng40<15%,Prox60<10%,ROC120>15)",Scanner
+POLE_AND_FLAG,"Ultimate Setups GOD: Market Cap 500..50,000 Cr floor",Chartink Screenshot,No,"Replaced per Section 5: universal current MCap <= 70,000 Cr ceiling only; no lower MCap floor",Removed
+POLE_AND_FLAG,ATR5 < ATR14 Volatility Contraction,Approved user check (2.A),Yes,Wilder ATR(5) / ATR(14) <= 1.00 (at D-1),Additional approved
+POLE_AND_FLAG,5-day Range Contraction,Approved user check (2.B),Yes,(Max5H - Min5L) / Max5H * 100 <= 8.00%,Additional approved
+POLE_AND_FLAG,10-day Range Contraction,Approved user check (2.B),Yes,(Max10H - Min10L) / Max10H * 100 <= 11.50%,Additional approved
+POLE_AND_FLAG,Upper-Wick Rejection (Single Severe & >=4 Repeated),Approved user check (2.C),Yes,"Near Max10H (>=0.97): single (H-max(O,C))/C > 4.0% OR >=4 bars with range>=1.5% & wick/rng>=0.40",Additional approved
+POLE_AND_FLAG,Anti-Shock Filter (15d Return & 15d Bar Range),Approved user check (2.D),Yes,15d min 1d return >= -5.50% AND 15d max (H-L)/C <= 12.00%,Additional approved
+POLE_AND_FLAG,Initial Stop-Loss <= 8.00% Setup & Fill Gate,Legacy V7 (Section 3),No,N/A (removed as setup/fill filter; M4 structural SL still used for sizing),Removed
+POLE_AND_FLAG,Breakout Proximity <= 4.50%,Legacy V7 (Section 3),No,N/A (removed),Removed
+POLE_AND_FLAG,Operator: Historical 45d Circuit-Band Downgrade,Legacy V7 (Section 3 + User Confirm),No,N/A (removed; frozen M5 Gate 10 circuit filter retained),Removed
+POLE_AND_FLAG,Operator: Chronic 60d Volatility / Whipsaw,Legacy V7 (Section 3 + User Confirm),No,N/A (removed),Removed
+POLE_AND_FLAG,Operator: 20d Low-Delivery < 42% Combo,Legacy V7 (Section 3 + User Confirm),No,N/A (removed),Removed
+POLE_AND_FLAG,"Consolidation-High Anchor Override max(pivot, MAX10H)",Legacy V7 (Section 4),No,N/A (uses original Chartink/M4/M5 actionable pivot),Removed
+POLE_AND_FLAG,Legacy V6/V7 Exit Configs (+2.5R / Trailing Stops / Profit Lock),Legacy V6/V7 (Section 6),No,N/A (V8 universal exit: 50% @ +2.0R net -> S_net_be -> EMA20 runner),Removed
+POLE_AND_FLAG,"Universe Cleanup (NSE EQ Common Equities, <= 70k Cr, Excl INF*/IN9*/ETFs/Missing MCap)",Approved Section 5,Yes,"Snapshot 2026-12-18 (PR181226.zip), Market Cap <= 70,000 Cr retrospective",Universe/Architecture
+POLE_AND_FLAG,"Frozen M2/M4 Lifecycle, Setup & Structural SL + M5 11-Gate Eligibility + M6 Max Positions = 2",Frozen M1-M7 (Section 7),Yes,"Exact M2/M4/M5/M6 pipeline; 0.25% fixed risk, max_open_positions=2",Architecture
+POLE_AND_FLAG,V8 Universal Exit Strategy,Finalized Section 6,Yes,50% @ +2.0R net -> S_net_be breakeven stop -> Close < EMA20 next Open,Exit
+FLAT_BASE_SHELF,Ultimate Setups GOD: Close > EMA20,Chartink Screenshot,Yes,"Close > EMA(Close, 20)",Scanner
+FLAT_BASE_SHELF,Ultimate Setups GOD: 50 < RSI(14) < 90,Chartink Screenshot,Yes,50 < Wilder RSI(14) < 90,Scanner
+FLAT_BASE_SHELF,"Ultimate Setups GOD: Daily Volume > 10,000",Chartink Screenshot,Yes,"Volume > 10,000",Scanner
+FLAT_BASE_SHELF,Ultimate Setups GOD: Volume Spike,Chartink Screenshot,Yes,"Max(30, Vol) > SMA(Vol, 60) * 2",Scanner
+FLAT_BASE_SHELF,Ultimate Setups GOD: Volume Contraction,Chartink Screenshot,Yes,"SMA(Vol, 5) < SMA(Vol, 20)",Scanner
+FLAT_BASE_SHELF,Ultimate Setups GOD: EMA Alignment,Chartink Screenshot,Yes,EMA(20) > EMA(50) > EMA(100),Scanner
+FLAT_BASE_SHELF,Ultimate Setups GOD: Contraction/Momentum OR Groups (1|2|3),Chartink Screenshot,Yes,"G1(Rng10<10%,Prox30<10%,ROC60>25) OR G2(Rng20<12%,Prox40<10%,ROC60>20) OR G3(Rng40<15%,Prox60<10%,ROC120>15)",Scanner
+FLAT_BASE_SHELF,"Ultimate Setups GOD: Market Cap 500..50,000 Cr floor",Chartink Screenshot,No,"Replaced per Section 5: universal current MCap <= 70,000 Cr ceiling only; no lower MCap floor",Removed
+FLAT_BASE_SHELF,ATR5 < ATR14 Volatility Contraction,Approved user check (2.A),Yes,Wilder ATR(5) / ATR(14) <= 1.00 (at D-1),Additional approved
+FLAT_BASE_SHELF,5-day Range Contraction,Approved user check (2.B),Yes,(Max5H - Min5L) / Max5H * 100 <= 8.00%,Additional approved
+FLAT_BASE_SHELF,10-day Range Contraction,Approved user check (2.B),Yes,(Max10H - Min10L) / Max10H * 100 <= 11.50%,Additional approved
+FLAT_BASE_SHELF,Upper-Wick Rejection (Single Severe & >=4 Repeated),Approved user check (2.C),Yes,"Near Max10H (>=0.97): single (H-max(O,C))/C > 4.0% OR >=4 bars with range>=1.5% & wick/rng>=0.40",Additional approved
+FLAT_BASE_SHELF,Anti-Shock Filter (15d Return & 15d Bar Range),Approved user check (2.D),Yes,15d min 1d return >= -5.50% AND 15d max (H-L)/C <= 12.00%,Additional approved
+FLAT_BASE_SHELF,Initial Stop-Loss <= 8.00% Setup & Fill Gate,Legacy V7 (Section 3),No,N/A (removed as setup/fill filter; M4 structural SL still used for sizing),Removed
+FLAT_BASE_SHELF,Breakout Proximity <= 4.50%,Legacy V7 (Section 3),No,N/A (removed),Removed
+FLAT_BASE_SHELF,Operator: Historical 45d Circuit-Band Downgrade,Legacy V7 (Section 3 + User Confirm),No,N/A (removed; frozen M5 Gate 10 circuit filter retained),Removed
+FLAT_BASE_SHELF,Operator: Chronic 60d Volatility / Whipsaw,Legacy V7 (Section 3 + User Confirm),No,N/A (removed),Removed
+FLAT_BASE_SHELF,Operator: 20d Low-Delivery < 42% Combo,Legacy V7 (Section 3 + User Confirm),No,N/A (removed),Removed
+FLAT_BASE_SHELF,"Consolidation-High Anchor Override max(pivot, MAX10H)",Legacy V7 (Section 4),No,N/A (uses original Chartink/M4/M5 actionable pivot),Removed
+FLAT_BASE_SHELF,Legacy V6/V7 Exit Configs (+2.5R / Trailing Stops / Profit Lock),Legacy V6/V7 (Section 6),No,N/A (V8 universal exit: 50% @ +2.0R net -> S_net_be -> EMA20 runner),Removed
+FLAT_BASE_SHELF,"Universe Cleanup (NSE EQ Common Equities, <= 70k Cr, Excl INF*/IN9*/ETFs/Missing MCap)",Approved Section 5,Yes,"Snapshot 2026-12-18 (PR181226.zip), Market Cap <= 70,000 Cr retrospective",Universe/Architecture
+FLAT_BASE_SHELF,"Frozen M2/M4 Lifecycle, Setup & Structural SL + M5 11-Gate Eligibility + M6 Max Positions = 2",Frozen M1-M7 (Section 7),Yes,"Exact M2/M4/M5/M6 pipeline; 0.25% fixed risk, max_open_positions=2",Architecture
+FLAT_BASE_SHELF,V8 Universal Exit Strategy,Finalized Section 6,Yes,50% @ +2.0R net -> S_net_be breakeven stop -> Close < EMA20 next Open,Exit
+CONVENTIONAL_CONSOLIDATION,Ultimate Setups GOD: Close > EMA20,Chartink Screenshot,Yes,"Close > EMA(Close, 20)",Scanner
+CONVENTIONAL_CONSOLIDATION,Ultimate Setups GOD: 50 < RSI(14) < 90,Chartink Screenshot,Yes,50 < Wilder RSI(14) < 90,Scanner
+CONVENTIONAL_CONSOLIDATION,"Ultimate Setups GOD: Daily Volume > 10,000",Chartink Screenshot,Yes,"Volume > 10,000",Scanner
+CONVENTIONAL_CONSOLIDATION,Ultimate Setups GOD: Volume Spike,Chartink Screenshot,Yes,"Max(30, Vol) > SMA(Vol, 60) * 2",Scanner
+CONVENTIONAL_CONSOLIDATION,Ultimate Setups GOD: Volume Contraction,Chartink Screenshot,Yes,"SMA(Vol, 5) < SMA(Vol, 20)",Scanner
+CONVENTIONAL_CONSOLIDATION,Ultimate Setups GOD: EMA Alignment,Chartink Screenshot,Yes,EMA(20) > EMA(50) > EMA(100),Scanner
+CONVENTIONAL_CONSOLIDATION,Ultimate Setups GOD: Contraction/Momentum OR Groups (1|2|3),Chartink Screenshot,Yes,"G1(Rng10<10%,Prox30<10%,ROC60>25) OR G2(Rng20<12%,Prox40<10%,ROC60>20) OR G3(Rng40<15%,Prox60<10%,ROC120>15)",Scanner
+CONVENTIONAL_CONSOLIDATION,"Ultimate Setups GOD: Market Cap 500..50,000 Cr floor",Chartink Screenshot,No,"Replaced per Section 5: universal current MCap <= 70,000 Cr ceiling only; no lower MCap floor",Removed
+CONVENTIONAL_CONSOLIDATION,ATR5 < ATR14 Volatility Contraction,Approved user check (2.A),Yes,Wilder ATR(5) / ATR(14) <= 1.00 (at D-1),Additional approved
+CONVENTIONAL_CONSOLIDATION,5-day Range Contraction,Approved user check (2.B),Yes,(Max5H - Min5L) / Max5H * 100 <= 8.00%,Additional approved
+CONVENTIONAL_CONSOLIDATION,10-day Range Contraction,Approved user check (2.B),Yes,(Max10H - Min10L) / Max10H * 100 <= 11.50%,Additional approved
+CONVENTIONAL_CONSOLIDATION,Upper-Wick Rejection (Single Severe & >=4 Repeated),Approved user check (2.C),Yes,"Near Max10H (>=0.97): single (H-max(O,C))/C > 4.0% OR >=4 bars with range>=1.5% & wick/rng>=0.40",Additional approved
+CONVENTIONAL_CONSOLIDATION,Anti-Shock Filter (15d Return & 15d Bar Range),Approved user check (2.D),Yes,15d min 1d return >= -5.50% AND 15d max (H-L)/C <= 12.00%,Additional approved
+CONVENTIONAL_CONSOLIDATION,Initial Stop-Loss <= 8.00% Setup & Fill Gate,Legacy V7 (Section 3),No,N/A (removed as setup/fill filter; M4 structural SL still used for sizing),Removed
+CONVENTIONAL_CONSOLIDATION,Breakout Proximity <= 4.50%,Legacy V7 (Section 3),No,N/A (removed),Removed
+CONVENTIONAL_CONSOLIDATION,Operator: Historical 45d Circuit-Band Downgrade,Legacy V7 (Section 3 + User Confirm),No,N/A (removed; frozen M5 Gate 10 circuit filter retained),Removed
+CONVENTIONAL_CONSOLIDATION,Operator: Chronic 60d Volatility / Whipsaw,Legacy V7 (Section 3 + User Confirm),No,N/A (removed),Removed
+CONVENTIONAL_CONSOLIDATION,Operator: 20d Low-Delivery < 42% Combo,Legacy V7 (Section 3 + User Confirm),No,N/A (removed),Removed
+CONVENTIONAL_CONSOLIDATION,"Consolidation-High Anchor Override max(pivot, MAX10H)",Legacy V7 (Section 4),No,N/A (uses original Chartink/M4/M5 actionable pivot),Removed
+CONVENTIONAL_CONSOLIDATION,Legacy V6/V7 Exit Configs (+2.5R / Trailing Stops / Profit Lock),Legacy V6/V7 (Section 6),No,N/A (V8 universal exit: 50% @ +2.0R net -> S_net_be -> EMA20 runner),Removed
+CONVENTIONAL_CONSOLIDATION,"Universe Cleanup (NSE EQ Common Equities, <= 70k Cr, Excl INF*/IN9*/ETFs/Missing MCap)",Approved Section 5,Yes,"Snapshot 2026-12-18 (PR181226.zip), Market Cap <= 70,000 Cr retrospective",Universe/Architecture
+CONVENTIONAL_CONSOLIDATION,"Frozen M2/M4 Lifecycle, Setup & Structural SL + M5 11-Gate Eligibility + M6 Max Positions = 2",Frozen M1-M7 (Section 7),Yes,"Exact M2/M4/M5/M6 pipeline; 0.25% fixed risk, max_open_positions=2",Architecture
+CONVENTIONAL_CONSOLIDATION,V8 Universal Exit Strategy,Finalized Section 6,Yes,50% @ +2.0R net -> S_net_be breakeven stop -> Close < EMA20 next Open,Exit
+IPO_BASE,Ultimate Setups GOD Common Stacking,N/A (Do Not Stack),No,IPO BASE GOD runs standalone per Section 1 (no Common rules stacked),Removed
+IPO_BASE,IPO BASE GOD: Close(10d ago) > 0,Chartink Screenshot,Yes,Close.shift(10) > 0,Scanner
+IPO_BASE,IPO BASE GOD: NOT (Close(60d ago) > 0),Chartink Screenshot,Yes,NOT (Close.shift(60) > 0),Scanner
+IPO_BASE,"IPO BASE GOD: Daily Volume > 50,000",Chartink Screenshot,Yes,"Volume > 50,000",Scanner
+IPO_BASE,IPO BASE GOD: 10d Range Contraction,Chartink Screenshot,Yes,"Max(10, High) - Min(10, Low) < Max(10, High) * 0.20",Scanner
+IPO_BASE,"IPO BASE GOD: Close > 0.90 * Max(10, High)",Chartink Screenshot,Yes,"Close > Max(10, High) * 0.90",Scanner
+IPO_BASE,"IPO BASE GOD: SMA(Vol, 5) < SMA(Vol, 10)",Chartink Screenshot,Yes,"SMA(Volume, 5) < SMA(Volume, 10)",Scanner
+IPO_BASE,"IPO BASE GOD: Market Cap 300..50,000 Cr",Chartink Screenshot,No,"Replaced per Section 5: universal current MCap <= 70,000 Cr ceiling only; no lower MCap floor",Removed
+IPO_BASE,ATR5 < ATR14 Volatility Contraction,Approved user check (2.A),Yes,Wilder ATR(5) / ATR(14) <= 1.00 (at D-1),Additional approved
+IPO_BASE,5-day Range Contraction,Approved user check (2.B),Yes,(Max5H - Min5L) / Max5H * 100 <= 8.00%,Additional approved
+IPO_BASE,10-day Range Contraction,Approved user check (2.B),Yes,(Max10H - Min10L) / Max10H * 100 <= 11.50%,Additional approved
+IPO_BASE,Upper-Wick Rejection (Single Severe & >=4 Repeated),Approved user check (2.C),Yes,"Near Max10H (>=0.97): single (H-max(O,C))/C > 4.0% OR >=4 bars with range>=1.5% & wick/rng>=0.40",Additional approved
+IPO_BASE,Anti-Shock Filter (15d Return & 15d Bar Range),Approved user check (2.D),Yes,15d min 1d return >= -5.50% AND 15d max (H-L)/C <= 12.00%,Additional approved
+IPO_BASE,Initial Stop-Loss <= 8.00% Setup & Fill Gate,Legacy V7 (Section 3),No,N/A (removed as setup/fill filter; M4 structural SL still used for sizing),Removed
+IPO_BASE,Breakout Proximity <= 4.50%,Legacy V7 (Section 3),No,N/A (removed),Removed
+IPO_BASE,Operator: Historical 45d Circuit-Band Downgrade,Legacy V7 (Section 3 + User Confirm),No,N/A (removed; frozen M5 Gate 10 circuit filter retained),Removed
+IPO_BASE,Operator: Chronic 60d Volatility / Whipsaw,Legacy V7 (Section 3 + User Confirm),No,N/A (removed),Removed
+IPO_BASE,Operator: 20d Low-Delivery < 42% Combo,Legacy V7 (Section 3 + User Confirm),No,N/A (removed),Removed
+IPO_BASE,"Consolidation-High Anchor Override max(pivot, MAX10H)",Legacy V7 (Section 4),No,N/A (uses original Chartink/M4/M5 actionable pivot),Removed
+IPO_BASE,Legacy V6/V7 Exit Configs (+2.5R / Trailing Stops / Profit Lock),Legacy V6/V7 (Section 6),No,N/A (V8 universal exit: 50% @ +2.0R net -> S_net_be -> EMA20 runner),Removed
+IPO_BASE,"Universe Cleanup (NSE EQ Common Equities, <= 70k Cr, Excl INF*/IN9*/ETFs/Missing MCap)",Approved Section 5,Yes,"Snapshot 2026-12-18 (PR181226.zip), Market Cap <= 70,000 Cr retrospective",Universe/Architecture
+IPO_BASE,"Frozen M2/M4 Lifecycle, Setup & Structural SL + M5 11-Gate Eligibility + M6 Max Positions = 2",Frozen M1-M7 (Section 7),Yes,"Exact M2/M4/M5/M6 pipeline; 0.25% fixed risk, max_open_positions=2",Architecture
+IPO_BASE,V8 Universal Exit Strategy,Finalized Section 6,Yes,50% @ +2.0R net -> S_net_be breakeven stop -> Close < EMA20 next Open,Exit

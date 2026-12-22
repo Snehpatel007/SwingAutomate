@@ -1,0 +1,6 @@
+Strategy,Setups Detected Before,Setups Passing Chartink (Any Session),Signals Evaluated Before,Signals Passing Chartink,M5 BUY_ELIGIBLE Before (v5),Remaining BUY_ELIGIBLE After Chartink (v6),BUY_ELIGIBLE Rejected by Chartink,Executed Trades Before (v5),Executed Trades After (v6)
+VCP,832,31,250,7,0,3,-3,0,3
+POLE_AND_FLAG,2007,746,799,224,0,53,-53,0,38
+IPO_BASE,493,99,279,21,0,0,0,0,0
+FLAT_BASE_SHELF,3673,1630,1251,386,0,76,-76,0,43
+CONVENTIONAL_CONSOLIDATION,16516,2841,9449,649,0,75,-75,0,37

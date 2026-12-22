@@ -1,0 +1,50 @@
+[
+  {
+    "effective_year": 2021,
+    "amfi_period": "Jul - Dec 2020",
+    "source_url": "https://www.amfiindia.com/Themes/Theme1/downloads/Average%20Market%20Capitalization%20of%20Listed%20Companies%20during%20Jul%20-%20Dec%202020_Final.xlsx",
+    "filename": "amfi_avg_mcap_dec2020_for_2021.xlsx",
+    "bytes": 504968,
+    "sha256": "802613e5d03dbfd4b1ed494c07d245802a917da3a2d83e0f44faeed6b62ce0b3"
+  },
+  {
+    "effective_year": 2022,
+    "amfi_period": "Jul - Dec 2021",
+    "source_url": "https://www.amfiindia.com/Themes/Theme1/downloads/Average%20Market%20Capitalisation%20of%20Listed%20Companies%20during%20Jul%20-%20Dec%202021.xlsx",
+    "filename": "amfi_avg_mcap_dec2021_for_2022.xlsx",
+    "bytes": 512327,
+    "sha256": "fee038800ac0a597767b265659077d3f28c6cc40045e4691c926b7c60733fcfa"
+  },
+  {
+    "effective_year": 2023,
+    "amfi_period": "Jul - Dec 2022",
+    "source_url": "https://www.amfiindia.com/Themes/Theme1/downloads/AverageMarketCapitalizationoflistedcompaniesduringthesixmonthsended31Dec2022.xlsx",
+    "filename": "amfi_avg_mcap_dec2022_for_2023.xlsx",
+    "bytes": 534097,
+    "sha256": "3ea38c30142f062eaf011e87bd3e695bc5a3b317e83829ed8660cd64b1c67cc4"
+  },
+  {
+    "effective_year": 2024,
+    "amfi_period": "Jul - Dec 2023",
+    "source_url": "https://www.amfiindia.com/Themes/Theme1/downloads/AverageMarketCapitalizationoflistedcompaniesduringthesixmonthsended31Dec2023.xlsx",
+    "filename": "amfi_avg_mcap_dec2023_for_2024.xlsx",
+    "bytes": 465592,
+    "sha256": "6bb48ee253c7dcd3e591f99c04eaef1eca6c2f788fb00dd0ca5b479e59da33a1"
+  },
+  {
+    "effective_year": 2025,
+    "amfi_period": "Jul - Dec 2024",
+    "source_url": "https://www.amfiindia.com/Themes/Theme1/downloads/AverageMarketCapitalizationoflistedcompaniesduringthesixmonthsended31Dec2024.xlsx",
+    "filename": "amfi_avg_mcap_dec2024_for_2025.xlsx",
+    "bytes": 771930,
+    "sha256": "b8f284584ca5a8c29f902befa63b6268846aecd6ae94e2603b1380aa5d3b9b6f"
+  },
+  {
+    "effective_year": 2026,
+    "amfi_period": "Jul - Dec 2025",
+    "source_url": "https://www.amfiindia.com/Themes/Theme1/downloads/AverageMarketCapitalization31Dec2025.xlsx",
+    "filename": "amfi_avg_mcap_dec2025_for_2026.xlsx",
+    "bytes": 536389,
+    "sha256": "2257c50a74fe0e6610d121c9e02187358383ceb5fec0aee241c2426ce166c0af"
+  }
+]

@@ -1,0 +1,6 @@
+Strategy,Raw Deduped Signals,Pass Universe,Rej Universe,Pass Chartink Scanner,Rej Chartink Scanner,Pass V8 Approved Additional Checks,Scanner-Pass Rej by V8 Additional Checks,Pass M5 Architecture Gates (BUY_ELIGIBLE),Scanner+V8 Pass Rej by M5 Architecture,Blocked by M6 max_positions=2,Final V8 Executed Trades,Other Execution/Chase Skips,CI-Pass Fail ATR5<ATR14,CI-Pass Fail Range5<=8%,CI-Pass Fail Range10<=11.5%,CI-Pass Fail Single Upper Wick>4%,CI-Pass Fail >=4 Upper Wicks,CI-Pass Fail 15d Return<-5.5%,CI-Pass Fail 15d Bar Range>12%
+VCP,560,492,68,10,482,3,7,1,2,0,1,0,0,0,0,1,5,2,5
+POLE_AND_FLAG,1830,1662,168,470,1192,230,240,54,176,21,31,2,68,65,0,42,103,32,29
+IPO_BASE,515,491,24,38,453,8,30,0,8,0,0,0,14,20,24,6,0,3,8
+FLAT_BASE_SHELF,2695,1628,1067,509,1119,249,260,59,190,22,36,1,123,0,2,28,137,9,15
+CONVENTIONAL_CONSOLIDATION,20498,17192,3306,1075,16117,411,664,78,333,29,35,14,304,219,28,110,212,74,109

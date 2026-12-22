@@ -1,0 +1,59 @@
+{
+  "system_version": "V8_CHARTINK_FAITHFUL",
+  "entry_anchor": "ORIGINAL_M4_M5_ACTIONABLE_PIVOT_ONLY (no max(pivot, MAX10H) / no 1.01*MAX10H override)",
+  "chartink_scanners": {
+    "VCP": "ULTIMATE_SETUPS_COMMON + VCP_GOD",
+    "POLE_AND_FLAG": "ULTIMATE_SETUPS_COMMON",
+    "FLAT_BASE_SHELF": "ULTIMATE_SETUPS_COMMON",
+    "CONVENTIONAL_CONSOLIDATION": "ULTIMATE_SETUPS_COMMON",
+    "IPO_BASE": "IPO_BASE_GOD_STANDALONE (never stacked with Ultimate Common)"
+  },
+  "approved_additional_checks": {
+    "max_atr5_to_atr14_ratio": 1.0,
+    "max_range_5d_pct": 8.0,
+    "max_range_10d_pct": 11.5,
+    "wick_lookback": 10,
+    "near_high_ratio": 0.97,
+    "max_single_upper_wick_pct": 4.0,
+    "max_rejection_candle_count": 4,
+    "rejection_candle_min_bar_range_pct": 1.5,
+    "rejection_candle_min_wick_ratio": 0.4,
+    "anti_shock_lookback": 15,
+    "min_daily_return_15d_pct": -5.5,
+    "max_daily_bar_range_15d_pct": 12.0
+  },
+  "removed_v7_filters": [
+    "V7_INITIAL_SL_GT_8PCT (Initial SL <= 8% setup & fill rejection)",
+    "V7_BREAKOUT_PROXIMITY_GT_4_5PCT (Breakout proximity <= 4.50%)",
+    "V7_OP_CIRCUIT_DOWNGRADE (Historical 45d circuit-band downgrade)",
+    "V7_OP_CHRONIC_WHIPSAW (Chronic 60d volatility/whipsaw filter)",
+    "V7_OP_LOW_DELIVERY_COMBO (Low 20d delivery < 42% exclusion)",
+    "V7_CONSOLIDATION_HIGH_ANCHOR (max(actionable_pivot, MAX10_H) / 1.01*MAX10_H shift)",
+    "V6/V7 Trailing & Profit-Lock Exit Configs (1:1 trail, ATR/EMA/Swing/Hybrid trail, +2.5R partial)"
+  ],
+  "exit_strategy": {
+    "method": "COST_STOP_S_NET_BE_AND_EMA20_RUNNER",
+    "initial_stop": "FROZEN_M4_STRUCTURAL_STOP",
+    "partial_booking": "50% at fee-inclusive +2.0R net",
+    "post_partial_stop": "Fee-inclusive net breakeven S_net_be (NOT trailing)",
+    "runner_exit": "EOD Close < EMA20 -> next session Open",
+    "trailing_stops_permitted": false,
+    "second_target_permitted": false
+  },
+  "portfolio_constraints": {
+    "fixed_risk_per_trade_pct": 0.25,
+    "daily_new_risk_budget_pct": 0.75,
+    "max_portfolio_heat_pct": 0.75,
+    "max_open_positions": 2,
+    "max_gross_exposure_pct": 25.0,
+    "min_cash_reserve_pct": 75.0,
+    "max_single_stock_capital_pct": 15.0,
+    "max_single_stock_exceptional_pct": 20.0,
+    "max_sector_capital_pct": 25.0,
+    "max_industry_cluster_positions": 2,
+    "max_adto_participation_pct": 1.0,
+    "disable_tier_and_stage_haircuts": true
+  },
+  "universe_snapshot_date": "2026-12-18",
+  "market_cap_ceiling_cr": 70000.0
+}

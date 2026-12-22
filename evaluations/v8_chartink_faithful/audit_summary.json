@@ -1,0 +1,1392 @@
+{
+  "evaluation_window": {
+    "start": "2024-01-01",
+    "end": "2026-12-08"
+  },
+  "controlled_risk_envelope": {
+    "fixed_risk_per_trade_pct": 0.25,
+    "daily_new_risk_budget_pct": 0.75,
+    "max_portfolio_heat_pct": 0.75,
+    "max_open_positions": 2,
+    "max_gross_exposure_pct": 25.0,
+    "min_cash_reserve_pct": 75.0,
+    "max_single_stock_capital_pct": 15.0,
+    "max_single_stock_exceptional_pct": 20.0,
+    "max_sector_capital_pct": 25.0,
+    "max_industry_cluster_positions": 2,
+    "max_adto_participation_pct": 1.0,
+    "disable_tier_and_stage_haircuts": true
+  },
+  "code_provenance": {
+    "research_backtest_modules": {
+      "__init__.py": {
+        "sha256": "2b09d190e8ad3365a9af1d2d2020baae8d02247ba110f68d35bbb39a1c4450b3",
+        "bytes": 5051,
+        "mtime_iso": "2026-12-19T18:17:00"
+      },
+      "adaptive_risk.py": {
+        "sha256": "a943f10dbcfd132e48294ed5bfcf58ecce517e51ed5716e0e661f70961eab753",
+        "bytes": 26127,
+        "mtime_iso": "2026-12-16T00:47:59"
+      },
+      "chartink_quality.py": {
+        "sha256": "4da523bb72fd16215abb0f322d897999952036258d9f5abd15ec1db1d4252e4b",
+        "bytes": 20064,
+        "mtime_iso": "2026-12-17T22:53:27"
+      },
+      "comparative_reporting.py": {
+        "sha256": "c1ad39cd65026f0a96f19ae670f60897ddbe009f4f7d9a9157aa77c5fe037174",
+        "bytes": 50039,
+        "mtime_iso": "2026-12-15T02:28:10"
+      },
+      "config.py": {
+        "sha256": "f6fbd7fa566ce461d051533d065ff1ba02021ceb32d2d82bd3115570bc66ad65",
+        "bytes": 13526,
+        "mtime_iso": "2026-12-19T18:15:48"
+      },
+      "controlled_reporting.py": {
+        "sha256": "acd92206a1e0b25a74787e9b3381940313575f1b1446bfc448f947ee7275a1ef",
+        "bytes": 131892,
+        "mtime_iso": "2026-12-18T14:26:16"
+      },
+      "data_loader.py": {
+        "sha256": "f06365e00d79740225f13af62195550306d9ae938331d609500e3c7307cf7c75",
+        "bytes": 32556,
+        "mtime_iso": "2026-12-18T14:20:22"
+      },
+      "kite_gtt.py": {
+        "sha256": "0f0a8a5ce14b4d94bbcd9feb4b38edbbd6022d208cf19efc0ec515ed662c7d51",
+        "bytes": 23077,
+        "mtime_iso": "2026-12-15T01:18:08"
+      },
+      "reporting.py": {
+        "sha256": "55d9f38e5d4988f49bcda8be88c1a673bc29776685c5ed42610afe74cf096af7",
+        "bytes": 34613,
+        "mtime_iso": "2026-12-17T00:36:00"
+      },
+      "run_v6_evaluation.py": {
+        "sha256": "8f955eababc7984e6cbc005eb5c886810beff90b38150bf982bae5c3670ff8d2",
+        "bytes": 4075,
+        "mtime_iso": "2026-12-17T22:53:27"
+      },
+      "run_v7_evaluation.py": {
+        "sha256": "bfc66f79fc62a5838a0cb60a5b15243ddf0a181e1ed22a8256d3f224cfbe014a",
+        "bytes": 4852,
+        "mtime_iso": "2026-12-18T14:30:12"
+      },
+      "run_v7_universe_cleanup.py": {
+        "sha256": "482327c23819fa79cdfeecc1fd0370b468fe95288693f16a5f23654d1b2a82cb",
+        "bytes": 7411,
+        "mtime_iso": "2026-12-19T14:40:50"
+      },
+      "run_v8_evaluation.py": {
+        "sha256": "5e8adb7819de96a983334f9b1e80a61eba9121c48fd1fab7c11fd0d6727e74e0",
+        "bytes": 5726,
+        "mtime_iso": "2026-12-19T18:17:00"
+      },
+      "signal_scanner.py": {
+        "sha256": "d46191fd57b4af4c9f4de266af8e631418336bdd7fc7803f7d8f7810069a9783",
+        "bytes": 61974,
+        "mtime_iso": "2026-12-19T18:15:48"
+      },
+      "simulator.py": {
+        "sha256": "970bc0680ba68120ebee012e96f2ab02d3f8510608a7e7567c100a71c3f9ecd8",
+        "bytes": 106687,
+        "mtime_iso": "2026-12-19T18:33:59"
+      },
+      "trailing_stop.py": {
+        "sha256": "1aa3a49f23156ab4bd1e8c3b7955a9acb0349fc2f152f39ee8689be64000341b",
+        "bytes": 28347,
+        "mtime_iso": "2026-12-19T14:43:22"
+      },
+      "universe_cleanup.py": {
+        "sha256": "425a84ecc6864bb6fbb0958e646b7fd56c979124e6649eb807cd728c1e8d1e2d",
+        "bytes": 22196,
+        "mtime_iso": "2026-12-19T14:38:53"
+      },
+      "v7_quality.py": {
+        "sha256": "a65c855bd8dccb902d35a684a71e81f3aa6f9f24928a471e1d075f405576f639",
+        "bytes": 18568,
+        "mtime_iso": "2026-12-18T14:30:12"
+      },
+      "v7_universe_cleanup_reporting.py": {
+        "sha256": "bea4e60a6a4d2c15e846914d40d742324bf36210c0b8c36c9adf3884834886db",
+        "bytes": 38548,
+        "mtime_iso": "2026-12-19T14:42:51"
+      },
+      "v8_quality.py": {
+        "sha256": "90ae3493832d16a145804e92ec68209edda0bfecd276b7f470bdad7f2c6dcfea",
+        "bytes": 17063,
+        "mtime_iso": "2026-12-19T18:15:32"
+      },
+      "v8_reporting.py": {
+        "sha256": "c83f758dd31a67d84cb72b82107e2009cc46c69e9c4c9cce648e32fac4f18df5",
+        "bytes": 32883,
+        "mtime_iso": "2026-12-19T18:17:00"
+      }
+    },
+    "frozen_m1_m7_latest_mtime": "2026-12-05T23:00:25",
+    "hf_db_path": "/Users/snehpatel/Desktop/SwingAutomate/evaluations/historical_foundation.db",
+    "hf_db_readonly_enforced": true
+  },
+  "reconciliation": {
+    "passed": true,
+    "mismatches": 0,
+    "tranche_mismatches": 0,
+    "breakout_list_mismatches": 0,
+    "trades_csv_rows": 229,
+    "tranche_csv_rows": 252,
+    "pair_checks": [
+      {
+        "variant": "V8_CHARTINK_FAITHFUL",
+        "strategy": "VCP",
+        "ok": true,
+        "executed": {
+          "overall": 1,
+          "trades_csv": 1,
+          "monthly_sum": 1
+        },
+        "closed": {
+          "overall": 1,
+          "trades_csv": 1,
+          "yearly_sum": 1,
+          "monthly_sum": 1
+        },
+        "realized_pnl": {
+          "overall": -1073.9,
+          "trades_csv": -1073.9
+        },
+        "fees": {
+          "overall": 41.1,
+          "yearly_sum": 41.1
+        },
+        "dp": {
+          "overall": 15.34,
+          "trades_csv": 15.34
+        }
+      },
+      {
+        "variant": "V8_CHARTINK_FAITHFUL",
+        "strategy": "POLE_AND_FLAG",
+        "ok": true,
+        "executed": {
+          "overall": 20,
+          "trades_csv": 20,
+          "monthly_sum": 20
+        },
+        "closed": {
+          "overall": 19,
+          "trades_csv": 19,
+          "yearly_sum": 19,
+          "monthly_sum": 19
+        },
+        "realized_pnl": {
+          "overall": -7532.08,
+          "trades_csv": -7532.08
+        },
+        "fees": {
+          "overall": 837.9,
+          "yearly_sum": 837.9
+        },
+        "dp": {
+          "overall": 352.82,
+          "trades_csv": 352.82
+        }
+      },
+      {
+        "variant": "V8_CHARTINK_FAITHFUL",
+        "strategy": "IPO_BASE",
+        "ok": true,
+        "executed": {
+          "overall": 0,
+          "trades_csv": 0,
+          "monthly_sum": 0
+        },
+        "closed": {
+          "overall": 0,
+          "trades_csv": 0,
+          "yearly_sum": 0,
+          "monthly_sum": 0
+        },
+        "realized_pnl": {
+          "overall": 0.0,
+          "trades_csv": 0
+        },
+        "fees": {
+          "overall": 0.0,
+          "yearly_sum": 0.0
+        },
+        "dp": {
+          "overall": 0.0,
+          "trades_csv": 0
+        }
+      },
+      {
+        "variant": "V8_CHARTINK_FAITHFUL",
+        "strategy": "FLAT_BASE_SHELF",
+        "ok": true,
+        "executed": {
+          "overall": 18,
+          "trades_csv": 18,
+          "monthly_sum": 18
+        },
+        "closed": {
+          "overall": 17,
+          "trades_csv": 17,
+          "yearly_sum": 17,
+          "monthly_sum": 17
+        },
+        "realized_pnl": {
+          "overall": -3639.95,
+          "trades_csv": -3639.95
+        },
+        "fees": {
+          "overall": 814.96,
+          "yearly_sum": 814.96
+        },
+        "dp": {
+          "overall": 306.8,
+          "trades_csv": 306.8
+        }
+      },
+      {
+        "variant": "V8_CHARTINK_FAITHFUL",
+        "strategy": "CONVENTIONAL_CONSOLIDATION",
+        "ok": true,
+        "executed": {
+          "overall": 19,
+          "trades_csv": 19,
+          "monthly_sum": 19
+        },
+        "closed": {
+          "overall": 18,
+          "trades_csv": 18,
+          "yearly_sum": 18,
+          "monthly_sum": 18
+        },
+        "realized_pnl": {
+          "overall": -6128.51,
+          "trades_csv": -6128.51
+        },
+        "fees": {
+          "overall": 897.97,
+          "yearly_sum": 897.97
+        },
+        "dp": {
+          "overall": 337.48,
+          "trades_csv": 337.48
+        }
+      },
+      {
+        "variant": "V6_CHARTINK_2R_1TO1",
+        "strategy": "VCP",
+        "ok": true,
+        "executed": {
+          "overall": 3,
+          "trades_csv": 3,
+          "monthly_sum": 3
+        },
+        "closed": {
+          "overall": 3,
+          "trades_csv": 3,
+          "yearly_sum": 3,
+          "monthly_sum": 3
+        },
+        "realized_pnl": {
+          "overall": -2622.37,
+          "trades_csv": -2622.37
+        },
+        "fees": {
+          "overall": 123.02,
+          "yearly_sum": 123.02
+        },
+        "dp": {
+          "overall": 46.02,
+          "trades_csv": 46.02
+        }
+      },
+      {
+        "variant": "V6_CHARTINK_2R_1TO1",
+        "strategy": "POLE_AND_FLAG",
+        "ok": true,
+        "executed": {
+          "overall": 38,
+          "trades_csv": 38,
+          "monthly_sum": 38
+        },
+        "closed": {
+          "overall": 37,
+          "trades_csv": 37,
+          "yearly_sum": 37,
+          "monthly_sum": 37
+        },
+        "realized_pnl": {
+          "overall": -5727.0,
+          "trades_csv": -5727.0
+        },
+        "fees": {
+          "overall": 1573.78,
+          "yearly_sum": 1573.78
+        },
+        "dp": {
+          "overall": 628.94,
+          "trades_csv": 628.94
+        }
+      },
+      {
+        "variant": "V6_CHARTINK_2R_1TO1",
+        "strategy": "IPO_BASE",
+        "ok": true,
+        "executed": {
+          "overall": 0,
+          "trades_csv": 0,
+          "monthly_sum": 0
+        },
+        "closed": {
+          "overall": 0,
+          "trades_csv": 0,
+          "yearly_sum": 0,
+          "monthly_sum": 0
+        },
+        "realized_pnl": {
+          "overall": 0.0,
+          "trades_csv": 0
+        },
+        "fees": {
+          "overall": 0.0,
+          "yearly_sum": 0.0
+        },
+        "dp": {
+          "overall": 0.0,
+          "trades_csv": 0
+        }
+      },
+      {
+        "variant": "V6_CHARTINK_2R_1TO1",
+        "strategy": "FLAT_BASE_SHELF",
+        "ok": true,
+        "executed": {
+          "overall": 43,
+          "trades_csv": 43,
+          "monthly_sum": 43
+        },
+        "closed": {
+          "overall": 42,
+          "trades_csv": 42,
+          "yearly_sum": 42,
+          "monthly_sum": 42
+        },
+        "realized_pnl": {
+          "overall": -3401.64,
+          "trades_csv": -3401.64
+        },
+        "fees": {
+          "overall": 1980.94,
+          "yearly_sum": 1980.94
+        },
+        "dp": {
+          "overall": 720.98,
+          "trades_csv": 720.98
+        }
+      },
+      {
+        "variant": "V6_CHARTINK_2R_1TO1",
+        "strategy": "CONVENTIONAL_CONSOLIDATION",
+        "ok": true,
+        "executed": {
+          "overall": 37,
+          "trades_csv": 37,
+          "monthly_sum": 37
+        },
+        "closed": {
+          "overall": 36,
+          "trades_csv": 36,
+          "yearly_sum": 36,
+          "monthly_sum": 36
+        },
+        "realized_pnl": {
+          "overall": -5805.96,
+          "trades_csv": -5805.96
+        },
+        "fees": {
+          "overall": 1734.63,
+          "yearly_sum": 1734.63
+        },
+        "dp": {
+          "overall": 628.94,
+          "trades_csv": 628.94
+        }
+      },
+      {
+        "variant": "V7_ORIG_2_5R",
+        "strategy": "VCP",
+        "ok": true,
+        "executed": {
+          "overall": 0,
+          "trades_csv": 0,
+          "monthly_sum": 0
+        },
+        "closed": {
+          "overall": 0,
+          "trades_csv": 0,
+          "yearly_sum": 0,
+          "monthly_sum": 0
+        },
+        "realized_pnl": {
+          "overall": 0.0,
+          "trades_csv": 0
+        },
+        "fees": {
+          "overall": 0.0,
+          "yearly_sum": 0.0
+        },
+        "dp": {
+          "overall": 0.0,
+          "trades_csv": 0
+        }
+      },
+      {
+        "variant": "V7_ORIG_2_5R",
+        "strategy": "POLE_AND_FLAG",
+        "ok": true,
+        "executed": {
+          "overall": 2,
+          "trades_csv": 2,
+          "monthly_sum": 2
+        },
+        "closed": {
+          "overall": 2,
+          "trades_csv": 2,
+          "yearly_sum": 2,
+          "monthly_sum": 2
+        },
+        "realized_pnl": {
+          "overall": 1459.36,
+          "trades_csv": 1459.36
+        },
+        "fees": {
+          "overall": 97.14,
+          "yearly_sum": 97.14
+        },
+        "dp": {
+          "overall": 30.68,
+          "trades_csv": 30.68
+        }
+      },
+      {
+        "variant": "V7_ORIG_2_5R",
+        "strategy": "IPO_BASE",
+        "ok": true,
+        "executed": {
+          "overall": 0,
+          "trades_csv": 0,
+          "monthly_sum": 0
+        },
+        "closed": {
+          "overall": 0,
+          "trades_csv": 0,
+          "yearly_sum": 0,
+          "monthly_sum": 0
+        },
+        "realized_pnl": {
+          "overall": 0.0,
+          "trades_csv": 0
+        },
+        "fees": {
+          "overall": 0.0,
+          "yearly_sum": 0.0
+        },
+        "dp": {
+          "overall": 0.0,
+          "trades_csv": 0
+        }
+      },
+      {
+        "variant": "V7_ORIG_2_5R",
+        "strategy": "FLAT_BASE_SHELF",
+        "ok": true,
+        "executed": {
+          "overall": 13,
+          "trades_csv": 13,
+          "monthly_sum": 13
+        },
+        "closed": {
+          "overall": 11,
+          "trades_csv": 11,
+          "yearly_sum": 11,
+          "monthly_sum": 11
+        },
+        "realized_pnl": {
+          "overall": -3529.92,
+          "trades_csv": -3529.92
+        },
+        "fees": {
+          "overall": 576.36,
+          "yearly_sum": 576.36
+        },
+        "dp": {
+          "overall": 199.42,
+          "trades_csv": 199.42
+        }
+      },
+      {
+        "variant": "V7_ORIG_2_5R",
+        "strategy": "CONVENTIONAL_CONSOLIDATION",
+        "ok": true,
+        "executed": {
+          "overall": 12,
+          "trades_csv": 12,
+          "monthly_sum": 12
+        },
+        "closed": {
+          "overall": 11,
+          "trades_csv": 11,
+          "yearly_sum": 11,
+          "monthly_sum": 11
+        },
+        "realized_pnl": {
+          "overall": -5150.0,
+          "trades_csv": -5150.0
+        },
+        "fees": {
+          "overall": 559.79,
+          "yearly_sum": 559.79
+        },
+        "dp": {
+          "overall": 199.42,
+          "trades_csv": 199.42
+        }
+      },
+      {
+        "variant": "V7_UNIVERSE_CLEANUP_2_0R",
+        "strategy": "VCP",
+        "ok": true,
+        "executed": {
+          "overall": 0,
+          "trades_csv": 0,
+          "monthly_sum": 0
+        },
+        "closed": {
+          "overall": 0,
+          "trades_csv": 0,
+          "yearly_sum": 0,
+          "monthly_sum": 0
+        },
+        "realized_pnl": {
+          "overall": 0.0,
+          "trades_csv": 0
+        },
+        "fees": {
+          "overall": 0.0,
+          "yearly_sum": 0.0
+        },
+        "dp": {
+          "overall": 0.0,
+          "trades_csv": 0
+        }
+      },
+      {
+        "variant": "V7_UNIVERSE_CLEANUP_2_0R",
+        "strategy": "POLE_AND_FLAG",
+        "ok": true,
+        "executed": {
+          "overall": 1,
+          "trades_csv": 1,
+          "monthly_sum": 1
+        },
+        "closed": {
+          "overall": 1,
+          "trades_csv": 1,
+          "yearly_sum": 1,
+          "monthly_sum": 1
+        },
+        "realized_pnl": {
+          "overall": 2227.89,
+          "trades_csv": 2227.89
+        },
+        "fees": {
+          "overall": 51.11,
+          "yearly_sum": 51.11
+        },
+        "dp": {
+          "overall": 15.34,
+          "trades_csv": 15.34
+        }
+      },
+      {
+        "variant": "V7_UNIVERSE_CLEANUP_2_0R",
+        "strategy": "IPO_BASE",
+        "ok": true,
+        "executed": {
+          "overall": 0,
+          "trades_csv": 0,
+          "monthly_sum": 0
+        },
+        "closed": {
+          "overall": 0,
+          "trades_csv": 0,
+          "yearly_sum": 0,
+          "monthly_sum": 0
+        },
+        "realized_pnl": {
+          "overall": 0.0,
+          "trades_csv": 0
+        },
+        "fees": {
+          "overall": 0.0,
+          "yearly_sum": 0.0
+        },
+        "dp": {
+          "overall": 0.0,
+          "trades_csv": 0
+        }
+      },
+      {
+        "variant": "V7_UNIVERSE_CLEANUP_2_0R",
+        "strategy": "FLAT_BASE_SHELF",
+        "ok": true,
+        "executed": {
+          "overall": 12,
+          "trades_csv": 12,
+          "monthly_sum": 12
+        },
+        "closed": {
+          "overall": 11,
+          "trades_csv": 11,
+          "yearly_sum": 11,
+          "monthly_sum": 11
+        },
+        "realized_pnl": {
+          "overall": 2009.77,
+          "trades_csv": 2009.77
+        },
+        "fees": {
+          "overall": 588.1,
+          "yearly_sum": 588.1
+        },
+        "dp": {
+          "overall": 214.76,
+          "trades_csv": 214.76
+        }
+      },
+      {
+        "variant": "V7_UNIVERSE_CLEANUP_2_0R",
+        "strategy": "CONVENTIONAL_CONSOLIDATION",
+        "ok": true,
+        "executed": {
+          "overall": 10,
+          "trades_csv": 10,
+          "monthly_sum": 10
+        },
+        "closed": {
+          "overall": 10,
+          "trades_csv": 10,
+          "yearly_sum": 10,
+          "monthly_sum": 10
+        },
+        "realized_pnl": {
+          "overall": -7393.87,
+          "trades_csv": -7393.87
+        },
+        "fees": {
+          "overall": 480.17,
+          "yearly_sum": 480.17
+        },
+        "dp": {
+          "overall": 168.74,
+          "trades_csv": 168.74
+        }
+      }
+    ]
+  },
+  "limitations": [
+    "Daily OHLCV cannot prove intraday volume >= 1.5x ADV20 at the exact pre-breakout stop-limit trigger instant.",
+    "If Open_D < trigger <= High_D and Close_D > max_chase_limit, daily OHLCV cannot verify intraday stop-limit fill inside [trigger, max_chase].",
+    "Same-bar trigger + stop spanning fails closed (SKIPPED_AMBIGUOUS_DAILY_BAR_STOP); same-bar exit spans hit stop before target.",
+    "All fills are ASSUMED_SIMULATION_FILL (verified fills = 0); full M6 PIT Nifty 500 breadth awaits commercial constituent history.",
+    "Unmapped GICS/NIC industry metadata assigns sector='General', industry='General', capping open concurrent slots at 2 via M6 cluster limit across all variants.",
+    "v6 Chartink Quality Filters omit/defer Market Cap checks (historical shares outstanding / market cap unavailable in historical_foundation.db; zero current-MCap lookahead substitution)."
+  ],
+  "variants_summary": {
+    "V8_CHARTINK_FAITHFUL": {
+      "VCP": {
+        "terminal_equity": 498926.1,
+        "return_pct": -0.21,
+        "cagr_pct": -0.07,
+        "max_dd_pct": 0.21,
+        "profit_factor": "0.0000",
+        "expectancy_r": -1.0,
+        "win_rate_pct": 0.0,
+        "executed": 1,
+        "closed": 1,
+        "max_simultaneous_positions": 1,
+        "avg_deployed_capital_rupees": 158.18,
+        "avg_exposure_pct": 0.03,
+        "avg_delay_sessions": 0.0,
+        "avg_chase_pct": 1.73,
+        "skip_reason_counts": {
+          "SKIPPED_CHARTINK_QUALITY:ULT_CLOSE_GT_EMA20": 17,
+          "SKIPPED_CHARTINK_QUALITY:ULT_CONTRACTION_MOMENTUM_OR_GROUPS": 185,
+          "SKIPPED_CHARTINK_QUALITY:ULT_EMA20_GT_EMA50": 1,
+          "SKIPPED_CHARTINK_QUALITY:ULT_MAXVOL30_GT_2X_SMAVOL60": 3,
+          "SKIPPED_CHARTINK_QUALITY:ULT_VOL_GT_10000": 3,
+          "SKIPPED_CHARTINK_QUALITY:VCP_ATR7_LT_ATR14": 4,
+          "SKIPPED_CHARTINK_QUALITY:VCP_RSI14_55_85": 1,
+          "SKIPPED_CHARTINK_QUALITY:VCP_SMA150_GT_SMA200": 1,
+          "SKIPPED_CHARTINK_QUALITY:VCP_SMAVOL5_LT_SMAVOL10": 4,
+          "SKIPPED_CHARTINK_QUALITY:VCP_VOL_GT_50000": 2,
+          "SKIPPED_CHARTINK_QUALITY:VCP_VOL_LT_SMAVOL20": 5,
+          "SKIPPED_UNIVERSE:EXCL_ETF_INF_ISIN": 4,
+          "SKIPPED_UNIVERSE:EXCL_MCAP_GT_70000CR": 20,
+          "SKIPPED_UNIVERSE:EXCL_MF_OR_NON_EQUITY_INF_ISIN": 3,
+          "SKIPPED_UNIVERSE:EXCL_MISSING_MARKET_CAP": 2,
+          "SKIPPED_V8_QUALITY:V8_ANTISHOCK_BAR_RNG_GT_12PCT": 1,
+          "SKIPPED_V8_QUALITY:V8_UPPER_WICK_REPEATED_4PLUS": 2
+        },
+        "rolling_tier_transitions_count": 0
+      },
+      "POLE_AND_FLAG": {
+        "terminal_equity": 492367.7,
+        "return_pct": -1.53,
+        "cagr_pct": -0.53,
+        "max_dd_pct": 2.11,
+        "profit_factor": "0.4810",
+        "expectancy_r": -0.4171,
+        "win_rate_pct": 21.05,
+        "executed": 20,
+        "closed": 19,
+        "max_simultaneous_positions": 2,
+        "avg_deployed_capital_rupees": 4405.42,
+        "avg_exposure_pct": 0.88,
+        "avg_delay_sessions": 0.0,
+        "avg_chase_pct": 1.21,
+        "skip_reason_counts": {
+          "SKIPPED_CHARTINK_QUALITY:ULT_CLOSE_GT_EMA20": 48,
+          "SKIPPED_CHARTINK_QUALITY:ULT_CONTRACTION_MOMENTUM_OR_GROUPS": 382,
+          "SKIPPED_CHARTINK_QUALITY:ULT_MAXVOL30_GT_2X_SMAVOL60": 54,
+          "SKIPPED_CHARTINK_QUALITY:ULT_SMAVOL5_LT_SMAVOL20": 125,
+          "SKIPPED_CHARTINK_QUALITY:ULT_VOL_GT_10000": 27,
+          "SKIPPED_M6_MAX_POSITIONS_REACHED": 6,
+          "SKIPPED_M6_RISK_BUDGET_INSUFFICIENT_FOR_SINGLE_SHARE": 1,
+          "SKIPPED_UNIVERSE:EXCL_ETF_INF_ISIN": 3,
+          "SKIPPED_UNIVERSE:EXCL_MCAP_GT_70000CR": 59,
+          "SKIPPED_UNIVERSE:EXCL_MF_OR_NON_EQUITY_INF_ISIN": 2,
+          "SKIPPED_UNIVERSE:EXCL_MISSING_MARKET_CAP": 10,
+          "SKIPPED_V8_QUALITY:V8_ANTISHOCK_DROP_LT_NEG5_5PCT": 6,
+          "SKIPPED_V8_QUALITY:V8_ATR5_NOT_LT_ATR14": 34,
+          "SKIPPED_V8_QUALITY:V8_RANGE5_GT_8PCT": 16,
+          "SKIPPED_V8_QUALITY:V8_UPPER_WICK_REPEATED_4PLUS": 33,
+          "SKIPPED_V8_QUALITY:V8_UPPER_WICK_SINGLE_GT_4PCT": 10,
+          "UNFILLED_AMBIGUOUS_DAILY_BAR_STOP": 1
+        },
+        "rolling_tier_transitions_count": 0
+      },
+      "IPO_BASE": {
+        "terminal_equity": 500000.0,
+        "return_pct": 0.0,
+        "cagr_pct": 0.0,
+        "max_dd_pct": 0.0,
+        "profit_factor": "N/A",
+        "expectancy_r": null,
+        "win_rate_pct": null,
+        "executed": 0,
+        "closed": 0,
+        "max_simultaneous_positions": 0,
+        "avg_deployed_capital_rupees": 0.0,
+        "avg_exposure_pct": 0.0,
+        "avg_delay_sessions": null,
+        "avg_chase_pct": null,
+        "skip_reason_counts": {
+          "SKIPPED_CHARTINK_QUALITY:IPO_CLOSE_60D_AGO_NOT_GT_0": 155,
+          "SKIPPED_CHARTINK_QUALITY:IPO_RANGE10_LT_20PCT_MAX10H": 30,
+          "SKIPPED_CHARTINK_QUALITY:IPO_SMAVOL5_LT_SMAVOL10": 50,
+          "SKIPPED_CHARTINK_QUALITY:IPO_VOL_GT_50000": 9,
+          "SKIPPED_UNIVERSE:EXCL_MCAP_GT_70000CR": 14,
+          "SKIPPED_V8_QUALITY:V8_ATR5_NOT_LT_ATR14": 8,
+          "SKIPPED_V8_QUALITY:V8_RANGE10_GT_11_5PCT": 3,
+          "SKIPPED_V8_QUALITY:V8_RANGE5_GT_8PCT": 5,
+          "SKIPPED_V8_QUALITY:V8_UPPER_WICK_SINGLE_GT_4PCT": 2
+        },
+        "rolling_tier_transitions_count": 0
+      },
+      "FLAT_BASE_SHELF": {
+        "terminal_equity": 496381.13,
+        "return_pct": -0.72,
+        "cagr_pct": -0.25,
+        "max_dd_pct": 1.81,
+        "profit_factor": "0.7128",
+        "expectancy_r": -0.2441,
+        "win_rate_pct": 17.65,
+        "executed": 18,
+        "closed": 17,
+        "max_simultaneous_positions": 2,
+        "avg_deployed_capital_rupees": 6572.78,
+        "avg_exposure_pct": 1.33,
+        "avg_delay_sessions": 0.0,
+        "avg_chase_pct": 1.21,
+        "skip_reason_counts": {
+          "SKIPPED_CHARTINK_QUALITY:ULT_CLOSE_GT_EMA20": 9,
+          "SKIPPED_CHARTINK_QUALITY:ULT_CONTRACTION_MOMENTUM_OR_GROUPS": 238,
+          "SKIPPED_CHARTINK_QUALITY:ULT_MAXVOL30_GT_2X_SMAVOL60": 58,
+          "SKIPPED_CHARTINK_QUALITY:ULT_SMAVOL5_LT_SMAVOL20": 143,
+          "SKIPPED_CHARTINK_QUALITY:ULT_VOL_GT_10000": 20,
+          "SKIPPED_M6_MAX_POSITIONS_REACHED": 7,
+          "SKIPPED_UNIVERSE:EXCL_DVR_NON_STANDARD_IN9_ISIN": 2,
+          "SKIPPED_UNIVERSE:EXCL_ETF_INF_ISIN": 77,
+          "SKIPPED_UNIVERSE:EXCL_MCAP_GT_70000CR": 426,
+          "SKIPPED_UNIVERSE:EXCL_MF_OR_NON_EQUITY_INF_ISIN": 46,
+          "SKIPPED_UNIVERSE:EXCL_MISSING_MARKET_CAP": 14,
+          "SKIPPED_V8_QUALITY:V8_ANTISHOCK_BAR_RNG_GT_12PCT": 6,
+          "SKIPPED_V8_QUALITY:V8_ANTISHOCK_DROP_LT_NEG5_5PCT": 1,
+          "SKIPPED_V8_QUALITY:V8_ATR5_NOT_LT_ATR14": 60,
+          "SKIPPED_V8_QUALITY:V8_UPPER_WICK_REPEATED_4PLUS": 36,
+          "SKIPPED_V8_QUALITY:V8_UPPER_WICK_SINGLE_GT_4PCT": 8
+        },
+        "rolling_tier_transitions_count": 0
+      },
+      "CONVENTIONAL_CONSOLIDATION": {
+        "terminal_equity": 495100.65,
+        "return_pct": -0.98,
+        "cagr_pct": -0.34,
+        "max_dd_pct": 2.0,
+        "profit_factor": "0.5614",
+        "expectancy_r": -0.2901,
+        "win_rate_pct": 22.22,
+        "executed": 19,
+        "closed": 18,
+        "max_simultaneous_positions": 2,
+        "avg_deployed_capital_rupees": 6931.34,
+        "avg_exposure_pct": 1.39,
+        "avg_delay_sessions": 0.16,
+        "avg_chase_pct": 1.22,
+        "skip_reason_counts": {
+          "SKIPPED_CHARTINK_QUALITY:ULT_CLOSE_GT_EMA20": 380,
+          "SKIPPED_CHARTINK_QUALITY:ULT_CONTRACTION_MOMENTUM_OR_GROUPS": 3309,
+          "SKIPPED_CHARTINK_QUALITY:ULT_EMA20_GT_EMA50": 28,
+          "SKIPPED_CHARTINK_QUALITY:ULT_EMA50_GT_EMA100": 11,
+          "SKIPPED_CHARTINK_QUALITY:ULT_MAXVOL30_GT_2X_SMAVOL60": 667,
+          "SKIPPED_CHARTINK_QUALITY:ULT_RSI14_50_90": 40,
+          "SKIPPED_CHARTINK_QUALITY:ULT_SMAVOL5_LT_SMAVOL20": 6164,
+          "SKIPPED_CHARTINK_QUALITY:ULT_VOL_GT_10000": 133,
+          "SKIPPED_M6_MAX_POSITIONS_REACHED": 8,
+          "SKIPPED_M6_RISK_BUDGET_INSUFFICIENT_FOR_SINGLE_SHARE": 1,
+          "SKIPPED_MOVED_BEYOND_MAX_CHASE": 3,
+          "SKIPPED_UNIVERSE:EXCL_DVR_NON_STANDARD_IN9_ISIN": 5,
+          "SKIPPED_UNIVERSE:EXCL_ETF_INF_ISIN": 128,
+          "SKIPPED_UNIVERSE:EXCL_MCAP_GT_70000CR": 1609,
+          "SKIPPED_UNIVERSE:EXCL_MF_OR_NON_EQUITY_INF_ISIN": 190,
+          "SKIPPED_UNIVERSE:EXCL_MISSING_MARKET_CAP": 152,
+          "SKIPPED_V8_QUALITY:V8_ANTISHOCK_BAR_RNG_GT_12PCT": 7,
+          "SKIPPED_V8_QUALITY:V8_ANTISHOCK_DROP_LT_NEG5_5PCT": 22,
+          "SKIPPED_V8_QUALITY:V8_ATR5_NOT_LT_ATR14": 154,
+          "SKIPPED_V8_QUALITY:V8_RANGE10_GT_11_5PCT": 10,
+          "SKIPPED_V8_QUALITY:V8_RANGE5_GT_8PCT": 45,
+          "SKIPPED_V8_QUALITY:V8_UPPER_WICK_REPEATED_4PLUS": 63,
+          "SKIPPED_V8_QUALITY:V8_UPPER_WICK_SINGLE_GT_4PCT": 26,
+          "UNFILLED_GAP_BEYOND_MAX_CHASE": 1
+        },
+        "rolling_tier_transitions_count": 0
+      }
+    },
+    "V6_CHARTINK_2R_1TO1": {
+      "VCP": {
+        "terminal_equity": 497377.63,
+        "return_pct": -0.52,
+        "cagr_pct": -0.18,
+        "max_dd_pct": 0.52,
+        "profit_factor": "0.0000",
+        "expectancy_r": -0.8501,
+        "win_rate_pct": 0.0,
+        "executed": 3,
+        "closed": 3,
+        "max_simultaneous_positions": 1,
+        "avg_deployed_capital_rupees": 238.65,
+        "avg_exposure_pct": 0.05,
+        "avg_delay_sessions": 0.0,
+        "avg_chase_pct": 1.38,
+        "skip_reason_counts": {
+          "SKIPPED_CHARTINK_QUALITY:ULT_CLOSE_GT_EMA20": 22,
+          "SKIPPED_CHARTINK_QUALITY:ULT_CONTRACTION_MOMENTUM_OR_GROUPS": 201,
+          "SKIPPED_CHARTINK_QUALITY:ULT_EMA20_GT_EMA50": 1,
+          "SKIPPED_CHARTINK_QUALITY:ULT_MAXVOL30_GT_2X_SMAVOL60": 3,
+          "SKIPPED_CHARTINK_QUALITY:ULT_VOL_GT_10000": 4,
+          "SKIPPED_CHARTINK_QUALITY:VCP_ATR7_LT_ATR14": 5,
+          "SKIPPED_CHARTINK_QUALITY:VCP_RSI14_55_85": 1,
+          "SKIPPED_CHARTINK_QUALITY:VCP_SMA150_GT_SMA200": 2,
+          "SKIPPED_CHARTINK_QUALITY:VCP_SMAVOL5_LT_SMAVOL10": 5,
+          "SKIPPED_CHARTINK_QUALITY:VCP_VOL_GT_50000": 3,
+          "SKIPPED_CHARTINK_QUALITY:VCP_VOL_LT_SMAVOL20": 6
+        },
+        "rolling_tier_transitions_count": 0
+      },
+      "POLE_AND_FLAG": {
+        "terminal_equity": 494175.58,
+        "return_pct": -1.16,
+        "cagr_pct": -0.4,
+        "max_dd_pct": 2.15,
+        "profit_factor": "0.6576",
+        "expectancy_r": -0.1424,
+        "win_rate_pct": 27.03,
+        "executed": 38,
+        "closed": 37,
+        "max_simultaneous_positions": 2,
+        "avg_deployed_capital_rupees": 4596.0,
+        "avg_exposure_pct": 0.92,
+        "avg_delay_sessions": 0.03,
+        "avg_chase_pct": 1.18,
+        "skip_reason_counts": {
+          "SKIPPED_CHARTINK_QUALITY:ULT_CLOSE_GT_EMA20": 50,
+          "SKIPPED_CHARTINK_QUALITY:ULT_CONTRACTION_MOMENTUM_OR_GROUPS": 397,
+          "SKIPPED_CHARTINK_QUALITY:ULT_MAXVOL30_GT_2X_SMAVOL60": 66,
+          "SKIPPED_CHARTINK_QUALITY:ULT_SMAVOL5_LT_SMAVOL20": 138,
+          "SKIPPED_CHARTINK_QUALITY:ULT_VOL_GT_10000": 27,
+          "SKIPPED_M6_MAX_POSITIONS_REACHED": 12,
+          "SKIPPED_M6_RISK_BUDGET_INSUFFICIENT_FOR_SINGLE_SHARE": 1,
+          "UNFILLED_AMBIGUOUS_DAILY_BAR_STOP": 2
+        },
+        "rolling_tier_transitions_count": 0
+      },
+      "IPO_BASE": {
+        "terminal_equity": 500000.0,
+        "return_pct": 0.0,
+        "cagr_pct": 0.0,
+        "max_dd_pct": 0.0,
+        "profit_factor": "N/A",
+        "expectancy_r": null,
+        "win_rate_pct": null,
+        "executed": 0,
+        "closed": 0,
+        "max_simultaneous_positions": 0,
+        "avg_deployed_capital_rupees": 0.0,
+        "avg_exposure_pct": 0.0,
+        "avg_delay_sessions": null,
+        "avg_chase_pct": null,
+        "skip_reason_counts": {
+          "SKIPPED_CHARTINK_QUALITY:IPO_CLOSE_60D_AGO_NOT_GT_0": 166,
+          "SKIPPED_CHARTINK_QUALITY:IPO_RANGE10_LT_20PCT_MAX10H": 31,
+          "SKIPPED_CHARTINK_QUALITY:IPO_SMAVOL5_LT_SMAVOL10": 52,
+          "SKIPPED_CHARTINK_QUALITY:IPO_VOL_GT_50000": 9
+        },
+        "rolling_tier_transitions_count": 0
+      },
+      "FLAT_BASE_SHELF": {
+        "terminal_equity": 496630.19,
+        "return_pct": -0.67,
+        "cagr_pct": -0.23,
+        "max_dd_pct": 1.8,
+        "profit_factor": "0.7956",
+        "expectancy_r": -0.0438,
+        "win_rate_pct": 33.33,
+        "executed": 43,
+        "closed": 42,
+        "max_simultaneous_positions": 2,
+        "avg_deployed_capital_rupees": 9023.31,
+        "avg_exposure_pct": 1.8,
+        "avg_delay_sessions": 0.0,
+        "avg_chase_pct": 1.22,
+        "skip_reason_counts": {
+          "SKIPPED_CHARTINK_QUALITY:ULT_CLOSE_GT_EMA20": 19,
+          "SKIPPED_CHARTINK_QUALITY:ULT_CONTRACTION_MOMENTUM_OR_GROUPS": 384,
+          "SKIPPED_CHARTINK_QUALITY:ULT_MAXVOL30_GT_2X_SMAVOL60": 138,
+          "SKIPPED_CHARTINK_QUALITY:ULT_SMAVOL5_LT_SMAVOL20": 302,
+          "SKIPPED_CHARTINK_QUALITY:ULT_VOL_GT_10000": 22,
+          "SKIPPED_M6_MAX_POSITIONS_REACHED": 33
+        },
+        "rolling_tier_transitions_count": 0
+      },
+      "CONVENTIONAL_CONSOLIDATION": {
+        "terminal_equity": 495460.4,
+        "return_pct": -0.91,
+        "cagr_pct": -0.31,
+        "max_dd_pct": 2.1,
+        "profit_factor": "0.6496",
+        "expectancy_r": -0.1556,
+        "win_rate_pct": 27.78,
+        "executed": 37,
+        "closed": 36,
+        "max_simultaneous_positions": 2,
+        "avg_deployed_capital_rupees": 8145.92,
+        "avg_exposure_pct": 1.63,
+        "avg_delay_sessions": 0.14,
+        "avg_chase_pct": 1.22,
+        "skip_reason_counts": {
+          "SKIPPED_CHARTINK_QUALITY:ULT_CLOSE_GT_EMA20": 508,
+          "SKIPPED_CHARTINK_QUALITY:ULT_CONTRACTION_MOMENTUM_OR_GROUPS": 3769,
+          "SKIPPED_CHARTINK_QUALITY:ULT_EMA20_GT_EMA50": 43,
+          "SKIPPED_CHARTINK_QUALITY:ULT_EMA50_GT_EMA100": 14,
+          "SKIPPED_CHARTINK_QUALITY:ULT_MAXVOL30_GT_2X_SMAVOL60": 886,
+          "SKIPPED_CHARTINK_QUALITY:ULT_RSI14_50_90": 55,
+          "SKIPPED_CHARTINK_QUALITY:ULT_SMAVOL5_LT_SMAVOL20": 7204,
+          "SKIPPED_CHARTINK_QUALITY:ULT_VOL_GT_10000": 140,
+          "SKIPPED_M6_MAX_POSITIONS_REACHED": 31,
+          "SKIPPED_M6_RISK_BUDGET_INSUFFICIENT_FOR_SINGLE_SHARE": 1,
+          "SKIPPED_MOVED_BEYOND_MAX_CHASE": 5,
+          "UNFILLED_GAP_BEYOND_MAX_CHASE": 1
+        },
+        "rolling_tier_transitions_count": 0
+      }
+    },
+    "V7_ORIG_2_5R": {
+      "VCP": {
+        "terminal_equity": 500000.0,
+        "return_pct": 0.0,
+        "cagr_pct": 0.0,
+        "max_dd_pct": 0.0,
+        "profit_factor": "N/A",
+        "expectancy_r": null,
+        "win_rate_pct": null,
+        "executed": 0,
+        "closed": 0,
+        "max_simultaneous_positions": 0,
+        "avg_deployed_capital_rupees": 0.0,
+        "avg_exposure_pct": 0.0,
+        "avg_delay_sessions": null,
+        "avg_chase_pct": null,
+        "skip_reason_counts": {
+          "SKIPPED_CHARTINK_QUALITY:ULT_CLOSE_GT_EMA20": 6,
+          "SKIPPED_CHARTINK_QUALITY:ULT_CONTRACTION_MOMENTUM_OR_GROUPS": 166,
+          "SKIPPED_CHARTINK_QUALITY:ULT_EMA20_GT_EMA50": 1,
+          "SKIPPED_CHARTINK_QUALITY:ULT_MAXVOL30_GT_2X_SMAVOL60": 3,
+          "SKIPPED_CHARTINK_QUALITY:ULT_VOL_GT_10000": 5,
+          "SKIPPED_CHARTINK_QUALITY:VCP_ATR7_LT_ATR14": 2,
+          "SKIPPED_CHARTINK_QUALITY:VCP_ROC63_GT_10": 1,
+          "SKIPPED_CHARTINK_QUALITY:VCP_RSI14_55_85": 2,
+          "SKIPPED_CHARTINK_QUALITY:VCP_SMA150_GT_SMA200": 2,
+          "SKIPPED_CHARTINK_QUALITY:VCP_SMAVOL5_LT_SMAVOL10": 4,
+          "SKIPPED_CHARTINK_QUALITY:VCP_VOL_GT_50000": 2,
+          "SKIPPED_CHARTINK_QUALITY:VCP_VOL_LT_SMAVOL20": 2,
+          "SKIPPED_V7_QUALITY:V7_ANTISHOCK_BAR_RNG_GT_12PCT": 1,
+          "SKIPPED_V7_QUALITY:V7_ANTISHOCK_DROP_LT_NEG5_5PCT": 1,
+          "SKIPPED_V7_QUALITY:V7_INITIAL_SL_GT_8PCT": 2,
+          "SKIPPED_V7_QUALITY:V7_RANGE10_GT_11_5PCT": 1,
+          "SKIPPED_V7_QUALITY:V7_RANGE5_GT_8PCT": 1
+        },
+        "rolling_tier_transitions_count": 0
+      },
+      "POLE_AND_FLAG": {
+        "terminal_equity": 501459.36,
+        "return_pct": 0.29,
+        "cagr_pct": 0.1,
+        "max_dd_pct": 0.54,
+        "profit_factor": "2.1014",
+        "expectancy_r": 0.6143,
+        "win_rate_pct": 50.0,
+        "executed": 2,
+        "closed": 2,
+        "max_simultaneous_positions": 1,
+        "avg_deployed_capital_rupees": 1145.97,
+        "avg_exposure_pct": 0.23,
+        "avg_delay_sessions": 1.0,
+        "avg_chase_pct": 0.08,
+        "skip_reason_counts": {
+          "SKIPPED_CHARTINK_QUALITY:ULT_CLOSE_GT_EMA20": 35,
+          "SKIPPED_CHARTINK_QUALITY:ULT_CONTRACTION_MOMENTUM_OR_GROUPS": 343,
+          "SKIPPED_CHARTINK_QUALITY:ULT_MAXVOL30_GT_2X_SMAVOL60": 65,
+          "SKIPPED_CHARTINK_QUALITY:ULT_SMAVOL5_LT_SMAVOL20": 148,
+          "SKIPPED_CHARTINK_QUALITY:ULT_VOL_GT_10000": 20,
+          "SKIPPED_V7_QUALITY:V7_ANTISHOCK_BAR_RNG_GT_12PCT": 3,
+          "SKIPPED_V7_QUALITY:V7_ANTISHOCK_DROP_LT_NEG5_5PCT": 11,
+          "SKIPPED_V7_QUALITY:V7_ATR5_GT_ATR14": 32,
+          "SKIPPED_V7_QUALITY:V7_BREAKOUT_PROXIMITY_GT_4_5PCT": 21,
+          "SKIPPED_V7_QUALITY:V7_INITIAL_SL_GT_8PCT": 91,
+          "SKIPPED_V7_QUALITY:V7_RANGE5_GT_8PCT": 35,
+          "SKIPPED_V7_QUALITY:V7_UPPER_WICK_REPEATED_4PLUS": 31,
+          "SKIPPED_V7_QUALITY:V7_UPPER_WICK_SINGLE_GT_4PCT": 8
+        },
+        "rolling_tier_transitions_count": 0
+      },
+      "IPO_BASE": {
+        "terminal_equity": 500000.0,
+        "return_pct": 0.0,
+        "cagr_pct": 0.0,
+        "max_dd_pct": 0.0,
+        "profit_factor": "N/A",
+        "expectancy_r": null,
+        "win_rate_pct": null,
+        "executed": 0,
+        "closed": 0,
+        "max_simultaneous_positions": 0,
+        "avg_deployed_capital_rupees": 0.0,
+        "avg_exposure_pct": 0.0,
+        "avg_delay_sessions": null,
+        "avg_chase_pct": null,
+        "skip_reason_counts": {
+          "SKIPPED_CHARTINK_QUALITY:IPO_CLOSE_60D_AGO_NOT_GT_0": 164,
+          "SKIPPED_CHARTINK_QUALITY:IPO_RANGE10_LT_20PCT_MAX10H": 31,
+          "SKIPPED_CHARTINK_QUALITY:IPO_SMAVOL5_LT_SMAVOL10": 53,
+          "SKIPPED_CHARTINK_QUALITY:IPO_VOL_GT_50000": 9,
+          "SKIPPED_V7_QUALITY:V7_ATR5_GT_ATR14": 1,
+          "SKIPPED_V7_QUALITY:V7_INITIAL_SL_GT_8PCT": 2,
+          "SKIPPED_V7_QUALITY:V7_RANGE10_GT_11_5PCT": 2,
+          "SKIPPED_V7_QUALITY:V7_RANGE5_GT_8PCT": 12,
+          "SKIPPED_V7_QUALITY:V7_UPPER_WICK_SINGLE_GT_4PCT": 2
+        },
+        "rolling_tier_transitions_count": 0
+      },
+      "FLAT_BASE_SHELF": {
+        "terminal_equity": 497069.05,
+        "return_pct": -0.59,
+        "cagr_pct": -0.2,
+        "max_dd_pct": 1.31,
+        "profit_factor": "0.5712",
+        "expectancy_r": -0.3783,
+        "win_rate_pct": 18.18,
+        "executed": 13,
+        "closed": 11,
+        "max_simultaneous_positions": 2,
+        "avg_deployed_capital_rupees": 16193.96,
+        "avg_exposure_pct": 3.24,
+        "avg_delay_sessions": 0.0,
+        "avg_chase_pct": 1.26,
+        "skip_reason_counts": {
+          "SKIPPED_CHARTINK_QUALITY:ULT_CLOSE_GT_EMA20": 21,
+          "SKIPPED_CHARTINK_QUALITY:ULT_CONTRACTION_MOMENTUM_OR_GROUPS": 419,
+          "SKIPPED_CHARTINK_QUALITY:ULT_MAXVOL30_GT_2X_SMAVOL60": 151,
+          "SKIPPED_CHARTINK_QUALITY:ULT_SMAVOL5_LT_SMAVOL20": 346,
+          "SKIPPED_CHARTINK_QUALITY:ULT_VOL_GT_10000": 24,
+          "SKIPPED_M6_MAX_POSITIONS_REACHED": 28,
+          "SKIPPED_V7_QUALITY:V7_ANTISHOCK_BAR_RNG_GT_12PCT": 7,
+          "SKIPPED_V7_QUALITY:V7_ANTISHOCK_DROP_LT_NEG5_5PCT": 4,
+          "SKIPPED_V7_QUALITY:V7_ATR5_GT_ATR14": 132,
+          "SKIPPED_V7_QUALITY:V7_BREAKOUT_PROXIMITY_GT_4_5PCT": 7,
+          "SKIPPED_V7_QUALITY:V7_INITIAL_SL_GT_8PCT": 49,
+          "SKIPPED_V7_QUALITY:V7_OP_CHRONIC_WHIPSAW": 4,
+          "SKIPPED_V7_QUALITY:V7_OP_CIRCUIT_DOWNGRADE": 21,
+          "SKIPPED_V7_QUALITY:V7_RANGE10_GT_11_5PCT": 4,
+          "SKIPPED_V7_QUALITY:V7_UPPER_WICK_REPEATED_4PLUS": 44,
+          "SKIPPED_V7_QUALITY:V7_UPPER_WICK_SINGLE_GT_4PCT": 9
+        },
+        "rolling_tier_transitions_count": 0
+      },
+      "CONVENTIONAL_CONSOLIDATION": {
+        "terminal_equity": 495892.11,
+        "return_pct": -0.82,
+        "cagr_pct": -0.28,
+        "max_dd_pct": 1.26,
+        "profit_factor": "0.4365",
+        "expectancy_r": -0.4182,
+        "win_rate_pct": 18.18,
+        "executed": 12,
+        "closed": 11,
+        "max_simultaneous_positions": 2,
+        "avg_deployed_capital_rupees": 9691.64,
+        "avg_exposure_pct": 1.95,
+        "avg_delay_sessions": 0.33,
+        "avg_chase_pct": 1.24,
+        "skip_reason_counts": {
+          "SKIPPED_CHARTINK_QUALITY:ULT_CLOSE_GT_EMA20": 215,
+          "SKIPPED_CHARTINK_QUALITY:ULT_CONTRACTION_MOMENTUM_OR_GROUPS": 3711,
+          "SKIPPED_CHARTINK_QUALITY:ULT_EMA20_GT_EMA50": 43,
+          "SKIPPED_CHARTINK_QUALITY:ULT_EMA50_GT_EMA100": 13,
+          "SKIPPED_CHARTINK_QUALITY:ULT_MAXVOL30_GT_2X_SMAVOL60": 946,
+          "SKIPPED_CHARTINK_QUALITY:ULT_RSI14_50_90": 67,
+          "SKIPPED_CHARTINK_QUALITY:ULT_SMAVOL5_LT_SMAVOL20": 7359,
+          "SKIPPED_CHARTINK_QUALITY:ULT_VOL_GT_10000": 137,
+          "SKIPPED_M6_MAX_POSITIONS_REACHED": 4,
+          "SKIPPED_V7_QUALITY:V7_ANTISHOCK_BAR_RNG_GT_12PCT": 18,
+          "SKIPPED_V7_QUALITY:V7_ANTISHOCK_DROP_LT_NEG5_5PCT": 42,
+          "SKIPPED_V7_QUALITY:V7_ATR5_GT_ATR14": 143,
+          "SKIPPED_V7_QUALITY:V7_BREAKOUT_PROXIMITY_GT_4_5PCT": 26,
+          "SKIPPED_V7_QUALITY:V7_INITIAL_SL_GT_8PCT": 222,
+          "SKIPPED_V7_QUALITY:V7_OP_CHRONIC_WHIPSAW": 2,
+          "SKIPPED_V7_QUALITY:V7_OP_CIRCUIT_DOWNGRADE": 9,
+          "SKIPPED_V7_QUALITY:V7_RANGE10_GT_11_5PCT": 17,
+          "SKIPPED_V7_QUALITY:V7_RANGE5_GT_8PCT": 142,
+          "SKIPPED_V7_QUALITY:V7_UPPER_WICK_REPEATED_4PLUS": 61,
+          "SKIPPED_V7_QUALITY:V7_UPPER_WICK_SINGLE_GT_4PCT": 23
+        },
+        "rolling_tier_transitions_count": 0
+      }
+    },
+    "V7_UNIVERSE_CLEANUP_2_0R": {
+      "VCP": {
+        "terminal_equity": 500000.0,
+        "return_pct": 0.0,
+        "cagr_pct": 0.0,
+        "max_dd_pct": 0.0,
+        "profit_factor": "N/A",
+        "expectancy_r": null,
+        "win_rate_pct": null,
+        "executed": 0,
+        "closed": 0,
+        "max_simultaneous_positions": 0,
+        "avg_deployed_capital_rupees": 0.0,
+        "avg_exposure_pct": 0.0,
+        "avg_delay_sessions": null,
+        "avg_chase_pct": null,
+        "skip_reason_counts": {
+          "SKIPPED_CHARTINK_QUALITY:ULT_CLOSE_GT_EMA20": 5,
+          "SKIPPED_CHARTINK_QUALITY:ULT_CONTRACTION_MOMENTUM_OR_GROUPS": 153,
+          "SKIPPED_CHARTINK_QUALITY:ULT_EMA20_GT_EMA50": 1,
+          "SKIPPED_CHARTINK_QUALITY:ULT_MAXVOL30_GT_2X_SMAVOL60": 2,
+          "SKIPPED_CHARTINK_QUALITY:ULT_VOL_GT_10000": 3,
+          "SKIPPED_CHARTINK_QUALITY:VCP_ATR7_LT_ATR14": 2,
+          "SKIPPED_CHARTINK_QUALITY:VCP_ROC63_GT_10": 1,
+          "SKIPPED_CHARTINK_QUALITY:VCP_RSI14_55_85": 2,
+          "SKIPPED_CHARTINK_QUALITY:VCP_SMA150_GT_SMA200": 1,
+          "SKIPPED_CHARTINK_QUALITY:VCP_SMAVOL5_LT_SMAVOL10": 3,
+          "SKIPPED_CHARTINK_QUALITY:VCP_VOL_GT_50000": 2,
+          "SKIPPED_CHARTINK_QUALITY:VCP_VOL_LT_SMAVOL20": 2,
+          "SKIPPED_UNIVERSE:EXCL_ETF_INF_ISIN": 3,
+          "SKIPPED_UNIVERSE:EXCL_MCAP_GT_70000CR": 13,
+          "SKIPPED_UNIVERSE:EXCL_MF_OR_NON_EQUITY_INF_ISIN": 3,
+          "SKIPPED_UNIVERSE:EXCL_MISSING_MARKET_CAP": 2,
+          "SKIPPED_V7_QUALITY:V7_ANTISHOCK_BAR_RNG_GT_12PCT": 1,
+          "SKIPPED_V7_QUALITY:V7_ANTISHOCK_DROP_LT_NEG5_5PCT": 1,
+          "SKIPPED_V7_QUALITY:V7_INITIAL_SL_GT_8PCT": 1,
+          "SKIPPED_V7_QUALITY:V7_RANGE5_GT_8PCT": 1
+        },
+        "rolling_tier_transitions_count": 0
+      },
+      "POLE_AND_FLAG": {
+        "terminal_equity": 502227.89,
+        "return_pct": 0.45,
+        "cagr_pct": 0.15,
+        "max_dd_pct": 0.29,
+        "profit_factor": "INF",
+        "expectancy_r": 2.0005,
+        "win_rate_pct": 100.0,
+        "executed": 1,
+        "closed": 1,
+        "max_simultaneous_positions": 1,
+        "avg_deployed_capital_rupees": 640.22,
+        "avg_exposure_pct": 0.13,
+        "avg_delay_sessions": 1.0,
+        "avg_chase_pct": 0.11,
+        "skip_reason_counts": {
+          "SKIPPED_CHARTINK_QUALITY:ULT_CLOSE_GT_EMA20": 34,
+          "SKIPPED_CHARTINK_QUALITY:ULT_CONTRACTION_MOMENTUM_OR_GROUPS": 328,
+          "SKIPPED_CHARTINK_QUALITY:ULT_MAXVOL30_GT_2X_SMAVOL60": 53,
+          "SKIPPED_CHARTINK_QUALITY:ULT_SMAVOL5_LT_SMAVOL20": 133,
+          "SKIPPED_CHARTINK_QUALITY:ULT_VOL_GT_10000": 20,
+          "SKIPPED_UNIVERSE:EXCL_ETF_INF_ISIN": 3,
+          "SKIPPED_UNIVERSE:EXCL_MCAP_GT_70000CR": 61,
+          "SKIPPED_UNIVERSE:EXCL_MF_OR_NON_EQUITY_INF_ISIN": 2,
+          "SKIPPED_UNIVERSE:EXCL_MISSING_MARKET_CAP": 8,
+          "SKIPPED_V7_QUALITY:V7_ANTISHOCK_BAR_RNG_GT_12PCT": 3,
+          "SKIPPED_V7_QUALITY:V7_ANTISHOCK_DROP_LT_NEG5_5PCT": 8,
+          "SKIPPED_V7_QUALITY:V7_ATR5_GT_ATR14": 28,
+          "SKIPPED_V7_QUALITY:V7_BREAKOUT_PROXIMITY_GT_4_5PCT": 21,
+          "SKIPPED_V7_QUALITY:V7_INITIAL_SL_GT_8PCT": 71,
+          "SKIPPED_V7_QUALITY:V7_RANGE5_GT_8PCT": 33,
+          "SKIPPED_V7_QUALITY:V7_UPPER_WICK_REPEATED_4PLUS": 30,
+          "SKIPPED_V7_QUALITY:V7_UPPER_WICK_SINGLE_GT_4PCT": 8
+        },
+        "rolling_tier_transitions_count": 0
+      },
+      "IPO_BASE": {
+        "terminal_equity": 500000.0,
+        "return_pct": 0.0,
+        "cagr_pct": 0.0,
+        "max_dd_pct": 0.0,
+        "profit_factor": "N/A",
+        "expectancy_r": null,
+        "win_rate_pct": null,
+        "executed": 0,
+        "closed": 0,
+        "max_simultaneous_positions": 0,
+        "avg_deployed_capital_rupees": 0.0,
+        "avg_exposure_pct": 0.0,
+        "avg_delay_sessions": null,
+        "avg_chase_pct": null,
+        "skip_reason_counts": {
+          "SKIPPED_CHARTINK_QUALITY:IPO_CLOSE_60D_AGO_NOT_GT_0": 153,
+          "SKIPPED_CHARTINK_QUALITY:IPO_RANGE10_LT_20PCT_MAX10H": 30,
+          "SKIPPED_CHARTINK_QUALITY:IPO_SMAVOL5_LT_SMAVOL10": 51,
+          "SKIPPED_CHARTINK_QUALITY:IPO_VOL_GT_50000": 9,
+          "SKIPPED_UNIVERSE:EXCL_MCAP_GT_70000CR": 14,
+          "SKIPPED_V7_QUALITY:V7_ATR5_GT_ATR14": 1,
+          "SKIPPED_V7_QUALITY:V7_INITIAL_SL_GT_8PCT": 2,
+          "SKIPPED_V7_QUALITY:V7_RANGE10_GT_11_5PCT": 2,
+          "SKIPPED_V7_QUALITY:V7_RANGE5_GT_8PCT": 12,
+          "SKIPPED_V7_QUALITY:V7_UPPER_WICK_SINGLE_GT_4PCT": 2
+        },
+        "rolling_tier_transitions_count": 0
+      },
+      "FLAT_BASE_SHELF": {
+        "terminal_equity": 501893.1,
+        "return_pct": 0.38,
+        "cagr_pct": 0.13,
+        "max_dd_pct": 1.16,
+        "profit_factor": "1.2742",
+        "expectancy_r": 0.1976,
+        "win_rate_pct": 27.27,
+        "executed": 12,
+        "closed": 11,
+        "max_simultaneous_positions": 2,
+        "avg_deployed_capital_rupees": 4039.68,
+        "avg_exposure_pct": 0.81,
+        "avg_delay_sessions": 0.0,
+        "avg_chase_pct": 1.21,
+        "skip_reason_counts": {
+          "SKIPPED_CHARTINK_QUALITY:ULT_CLOSE_GT_EMA20": 10,
+          "SKIPPED_CHARTINK_QUALITY:ULT_CONTRACTION_MOMENTUM_OR_GROUPS": 261,
+          "SKIPPED_CHARTINK_QUALITY:ULT_MAXVOL30_GT_2X_SMAVOL60": 62,
+          "SKIPPED_CHARTINK_QUALITY:ULT_SMAVOL5_LT_SMAVOL20": 170,
+          "SKIPPED_CHARTINK_QUALITY:ULT_VOL_GT_10000": 21,
+          "SKIPPED_M6_MAX_POSITIONS_REACHED": 4,
+          "SKIPPED_UNIVERSE:EXCL_DVR_NON_STANDARD_IN9_ISIN": 2,
+          "SKIPPED_UNIVERSE:EXCL_ETF_INF_ISIN": 82,
+          "SKIPPED_UNIVERSE:EXCL_MCAP_GT_70000CR": 470,
+          "SKIPPED_UNIVERSE:EXCL_MF_OR_NON_EQUITY_INF_ISIN": 51,
+          "SKIPPED_UNIVERSE:EXCL_MISSING_MARKET_CAP": 18,
+          "SKIPPED_V7_QUALITY:V7_ANTISHOCK_BAR_RNG_GT_12PCT": 7,
+          "SKIPPED_V7_QUALITY:V7_ANTISHOCK_DROP_LT_NEG5_5PCT": 4,
+          "SKIPPED_V7_QUALITY:V7_ATR5_GT_ATR14": 63,
+          "SKIPPED_V7_QUALITY:V7_BREAKOUT_PROXIMITY_GT_4_5PCT": 6,
+          "SKIPPED_V7_QUALITY:V7_INITIAL_SL_GT_8PCT": 32,
+          "SKIPPED_V7_QUALITY:V7_OP_CHRONIC_WHIPSAW": 3,
+          "SKIPPED_V7_QUALITY:V7_OP_CIRCUIT_DOWNGRADE": 9,
+          "SKIPPED_V7_QUALITY:V7_RANGE10_GT_11_5PCT": 2,
+          "SKIPPED_V7_QUALITY:V7_UPPER_WICK_REPEATED_4PLUS": 36,
+          "SKIPPED_V7_QUALITY:V7_UPPER_WICK_SINGLE_GT_4PCT": 8
+        },
+        "rolling_tier_transitions_count": 0
+      },
+      "CONVENTIONAL_CONSOLIDATION": {
+        "terminal_equity": 492606.13,
+        "return_pct": -1.48,
+        "cagr_pct": -0.51,
+        "max_dd_pct": 1.62,
+        "profit_factor": "0.1909",
+        "expectancy_r": -0.7034,
+        "win_rate_pct": 10.0,
+        "executed": 10,
+        "closed": 10,
+        "max_simultaneous_positions": 2,
+        "avg_deployed_capital_rupees": 3731.64,
+        "avg_exposure_pct": 0.75,
+        "avg_delay_sessions": 0.3,
+        "avg_chase_pct": 1.26,
+        "skip_reason_counts": {
+          "SKIPPED_CHARTINK_QUALITY:ULT_CLOSE_GT_EMA20": 173,
+          "SKIPPED_CHARTINK_QUALITY:ULT_CONTRACTION_MOMENTUM_OR_GROUPS": 3255,
+          "SKIPPED_CHARTINK_QUALITY:ULT_EMA20_GT_EMA50": 29,
+          "SKIPPED_CHARTINK_QUALITY:ULT_EMA50_GT_EMA100": 11,
+          "SKIPPED_CHARTINK_QUALITY:ULT_MAXVOL30_GT_2X_SMAVOL60": 710,
+          "SKIPPED_CHARTINK_QUALITY:ULT_RSI14_50_90": 57,
+          "SKIPPED_CHARTINK_QUALITY:ULT_SMAVOL5_LT_SMAVOL20": 6318,
+          "SKIPPED_CHARTINK_QUALITY:ULT_VOL_GT_10000": 133,
+          "SKIPPED_M6_RISK_BUDGET_INSUFFICIENT_FOR_SINGLE_SHARE": 1,
+          "SKIPPED_UNIVERSE:EXCL_DVR_NON_STANDARD_IN9_ISIN": 5,
+          "SKIPPED_UNIVERSE:EXCL_ETF_INF_ISIN": 114,
+          "SKIPPED_UNIVERSE:EXCL_MCAP_GT_70000CR": 1542,
+          "SKIPPED_UNIVERSE:EXCL_MF_OR_NON_EQUITY_INF_ISIN": 198,
+          "SKIPPED_UNIVERSE:EXCL_MISSING_MARKET_CAP": 140,
+          "SKIPPED_V7_QUALITY:V7_ANTISHOCK_BAR_RNG_GT_12PCT": 17,
+          "SKIPPED_V7_QUALITY:V7_ANTISHOCK_DROP_LT_NEG5_5PCT": 30,
+          "SKIPPED_V7_QUALITY:V7_ATR5_GT_ATR14": 95,
+          "SKIPPED_V7_QUALITY:V7_BREAKOUT_PROXIMITY_GT_4_5PCT": 23,
+          "SKIPPED_V7_QUALITY:V7_INITIAL_SL_GT_8PCT": 148,
+          "SKIPPED_V7_QUALITY:V7_OP_CHRONIC_WHIPSAW": 2,
+          "SKIPPED_V7_QUALITY:V7_OP_CIRCUIT_DOWNGRADE": 4,
+          "SKIPPED_V7_QUALITY:V7_RANGE10_GT_11_5PCT": 13,
+          "SKIPPED_V7_QUALITY:V7_RANGE5_GT_8PCT": 126,
+          "SKIPPED_V7_QUALITY:V7_UPPER_WICK_REPEATED_4PLUS": 51,
+          "SKIPPED_V7_QUALITY:V7_UPPER_WICK_SINGLE_GT_4PCT": 21
+        },
+        "rolling_tier_transitions_count": 0
+      }
+    }
+  }
+}

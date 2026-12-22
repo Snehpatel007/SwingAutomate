@@ -1,0 +1,7 @@
+Year,AMFI Period (6M Ended),Source XLSX,SHA256,Total AMFI Rows,NSE Common Rows in DB,Yearly Min Floor X (INR Cr),Excluded Large Cap (1-100),Below Yearly Floor X,Above Max MCap,Eligible Companies (Mid+Small >= X),Smallcap Eligible (251+ -> CNX_SMALLCAP),Midcap Eligible (101-250 -> CNX_MIDCAP),Largecap Eligible (1-100 -> NIFTY_500),Full AMFI Midcap Total,Midcap Min MCap (INR Cr),Midcap Max MCap (INR Cr),Full AMFI Smallcap Total,Smallcap Min MCap (INR Cr),Smallcap Max MCap (INR Cr)
+2021,Jul - Dec 2020,amfi_avg_mcap_dec2020_for_2021.xlsx,802613e5d03dbfd4,4985,1664,1000,98,1019,0,547,398,149,0,149,8389.14,28141.42,1417,0.85,8354.31
+2022,Jul - Dec 2021,amfi_avg_mcap_dec2021_for_2022.xlsx,fee038800ac0a597,5046,1779,2000,99,1072,0,608,460,148,0,148,16164.71,47297.08,1532,0.77,16088.40
+2023,Jul - Dec 2022,amfi_avg_mcap_dec2022_for_2023.xlsx,3ea38c30142f062e,5072,1860,3000,99,1239,0,522,374,148,0,148,16813.68,48686.90,1613,2.47,16474.18
+2024,Jul - Dec 2023,amfi_avg_mcap_dec2023_for_2024.xlsx,6bb48ee253c7dcd3,5012,1958,4000,100,1289,0,569,421,148,0,148,21994.01,64425.15,1710,2.03,21975.95
+2025,Jul - Dec 2024,amfi_avg_mcap_dec2024_for_2025.xlsx,b8f284584ca5a8c2,5097,2084,5000,100,1339,0,645,496,149,0,149,33220.50,99488.74,1835,3.12,32798.88
+2026,Jul - Dec 2025,amfi_avg_mcap_dec2025_for_2026.xlsx,2257c50a74fe0e66,5372,2238,6000,100,1515,0,623,475,148,0,148,34758.38,104515.81,1990,2.02,34699.19

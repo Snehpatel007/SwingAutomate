@@ -1,0 +1,72 @@
+{
+  "blocking_failures": [
+    "[NIFTY_50] MISSING_PROCURED_EOD_AND_JAN2022_BASELINE: Neither commercial historical EOD constituent history (/Users/snehpatel/Desktop/SwingAutomate/evaluations/historical_vault/pit_universe/vendor_eod) nor audited Jan-2022 baseline exists for NIFTY_50. Zero synthetic intervals created.",
+    "[NIFTY_500] MISSING_PROCURED_EOD_AND_JAN2022_BASELINE: Neither commercial historical EOD constituent history (/Users/snehpatel/Desktop/SwingAutomate/evaluations/historical_vault/pit_universe/vendor_eod) nor audited Jan-2022 baseline exists for NIFTY_500. Zero synthetic intervals created."
+  ],
+  "checksum_verification": {
+    "checked": 2,
+    "failed": 0,
+    "failures": [],
+    "verified_ok": 2
+  },
+  "coverage_window": {
+    "end": "2026-12-08",
+    "start": "2022-01-01"
+  },
+  "dataset_name": "PHASE5_PIT_MEMBERSHIP",
+  "exceptions_count": 2,
+  "generated_at_utc": "2026-12-13T14:10:04.978667+00:00",
+  "indices": {
+    "NIFTY_50": {
+      "anchor_parity_ok": false,
+      "anchor_row_count": 50,
+      "blocker_exceptions_count": 1,
+      "expected_constituent_count": 50,
+      "intervals_reconstructed": 0,
+      "is_pit_complete": false,
+      "jan2022_baseline_count": 0,
+      "merger_checks": {
+        "HDFC": "ISIN=INE001A01036, status=ACTIVE, delist_date=None, raw_ohlcv_bars=383 (2022-01-03..2023-07-12), pit_merger_exit_events=0",
+        "IDFC": "ISIN=INE043D01016, status=ACTIVE, delist_date=None, raw_ohlcv_bars=688 (2022-01-03..2024-10-09), pit_merger_exit_events=0",
+        "MINDTREE": "ISIN=INE018I01017, status=ACTIVE, delist_date=None, raw_ohlcv_bars=224 (2022-01-03..2022-11-22), pit_merger_exit_events=0"
+      },
+      "status": "INCOMPLETE_PROCUREMENT_OR_MANUAL_AUDIT_REQUIRED",
+      "trading_dates_evaluated": 1216,
+      "trading_dates_matching_exact_count": 0,
+      "verified_events_count": 0,
+      "warning_exceptions_count": 0
+    },
+    "NIFTY_500": {
+      "anchor_parity_ok": false,
+      "anchor_row_count": 500,
+      "blocker_exceptions_count": 1,
+      "expected_constituent_count": 500,
+      "intervals_reconstructed": 0,
+      "is_pit_complete": false,
+      "jan2022_baseline_count": 0,
+      "merger_checks": {
+        "HDFC": "ISIN=INE001A01036, status=ACTIVE, delist_date=None, raw_ohlcv_bars=383 (2022-01-03..2023-07-12), pit_merger_exit_events=0",
+        "IDFC": "ISIN=INE043D01016, status=ACTIVE, delist_date=None, raw_ohlcv_bars=688 (2022-01-03..2024-10-09), pit_merger_exit_events=0",
+        "MINDTREE": "ISIN=INE018I01017, status=ACTIVE, delist_date=None, raw_ohlcv_bars=224 (2022-01-03..2022-11-22), pit_merger_exit_events=0"
+      },
+      "status": "INCOMPLETE_PROCUREMENT_OR_MANUAL_AUDIT_REQUIRED",
+      "trading_dates_evaluated": 1216,
+      "trading_dates_matching_exact_count": 0,
+      "verified_events_count": 0,
+      "warning_exceptions_count": 0
+    }
+  },
+  "overall_status": "FAIL",
+  "pit_membership_complete": false,
+  "procurement_status": {
+    "available": false,
+    "files": [],
+    "notes": "No commercial NSE/Nifty Indices historical EOD constituent history found locally; official reconstruction requires either vendor procurement or manual download of Jan-2022 baseline + all 2022-2026 semi-annual/ad-hoc reconstitution circulars.",
+    "status": "UNAVAILABLE_PROCUREMENT_REQUIRED",
+    "vendor_dir": "/Users/snehpatel/Desktop/SwingAutomate/evaluations/historical_vault/pit_universe/vendor_eod"
+  },
+  "quality_score": 15.0,
+  "report_id": "p5b_qr_5bde890b5f7741dd",
+  "status": "PARTIAL",
+  "warnings": []
+}

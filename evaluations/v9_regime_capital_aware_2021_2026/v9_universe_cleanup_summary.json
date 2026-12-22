@@ -1,0 +1,26 @@
+{
+  "snapshot_date": "2026-12-18",
+  "max_market_cap_cr": 70000.0,
+  "total_securities_before_filter": 3891,
+  "removed_etf_count": 387,
+  "removed_mf_non_equity_count": 58,
+  "removed_dvr_non_standard_count": 3,
+  "removed_non_eq_series_count": 0,
+  "removed_missing_mcap_count": 505,
+  "removed_mcap_above_ceiling_count": 183,
+  "securities_remaining": 2755,
+  "inconsistency_counts": {
+    "EXCHANGE_ETF_NOT_FLAGGED_IS_ETF_IN_DB": 252,
+    "IN9_DVR_IN_SECURITY_MASTER_WITH_IS_ETF_0": 3,
+    "INF_ISIN_NOT_FLAGGED_IS_ETF_IN_DB": 313,
+    "SYMBOL_RENAMED": 1
+  },
+  "disclosures": [
+    "Snapshot Source: Official NSE PR181226.zip (mcap18122026.csv, etf18122026.csv) + EQUITY_L_latest.csv, snapshot_date=2026-12-18.",
+    "Intentional Lookahead & Survivorship Bias Disclosure: Current market capitalization from 2026-12-18 is applied retrospectively across 2024-01-01..2026-12-08; merged/delisted securities absent from the 2026-12-18 snapshot are excluded under missing-MCap exclusion.",
+    "No Paid-Up/Face Value Substitution: Nominal face/paid-up values were never substituted for Market Cap(Rs.).",
+    "Prefix Safeguards: INF* and IN9* ISINs are excluded independently of incomplete security_master.is_etf flags."
+  ],
+  "system_version": "V9_INDEX_REGIME_ADAPTIVE",
+  "executed_universe_violations_in_v9": []
+}

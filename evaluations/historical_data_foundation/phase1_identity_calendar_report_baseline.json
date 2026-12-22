@@ -1,0 +1,2002 @@
+{
+  "report_id": "p1_qr_76170124fc20437a",
+  "generated_at_utc": "2026-12-08T19:50:48.899876+00:00",
+  "coverage_window": {
+    "start": "2022-01-01",
+    "end": "2026-12-31"
+  },
+  "raw_artifacts": [
+    {
+      "source_name": "NIFTY_INDICES_HISTORICAL_API",
+      "status": "INGESTED",
+      "count": 1
+    },
+    {
+      "source_name": "NSE_BHAVCOPY_LEGACY",
+      "status": "INGESTED",
+      "count": 3
+    },
+    {
+      "source_name": "NSE_BHAVCOPY_UDIFF",
+      "status": "INGESTED",
+      "count": 3
+    },
+    {
+      "source_name": "NSE_DELISTED",
+      "status": "INGESTED",
+      "count": 1
+    },
+    {
+      "source_name": "NSE_EQUITY_L",
+      "status": "INGESTED",
+      "count": 1
+    },
+    {
+      "source_name": "NSE_HOLIDAY_MASTER",
+      "status": "INGESTED",
+      "count": 1
+    },
+    {
+      "source_name": "NSE_SYMBOLCHANGE",
+      "status": "INGESTED",
+      "count": 1
+    }
+  ],
+  "security_master": {
+    "total": 4767,
+    "by_status": {
+      "ACTIVE": 4540,
+      "DELISTED_EXTINCT": 1,
+      "MIGRATED_SUPERSEDED": 226
+    },
+    "with_listing_date": 2641,
+    "with_fin_instrm_id": 4320,
+    "symbol_history_intervals": 5963,
+    "entity_lineage_rows": 786,
+    "isin_lineage_rows": 0,
+    "overlapping_symbol_series_conflicts": 0
+  },
+  "trading_calendar": {
+    "total_days": 1826,
+    "confirmed_days": 1775,
+    "unconfirmed_unknown_weekdays": 51,
+    "confirmed_pct": 97.21,
+    "by_year": {
+      "2022": {
+        "CONFIRMED_HOLIDAY": 105,
+        "CONFIRMED_TRADING": 248,
+        "UNCONFIRMED_UNKNOWN": 12
+      },
+      "2023": {
+        "CONFIRMED_HOLIDAY": 104,
+        "CONFIRMED_TRADING": 245,
+        "EXCEPTIONAL_TRADING": 1,
+        "UNCONFIRMED_UNKNOWN": 15
+      },
+      "2024": {
+        "CONFIRMED_HOLIDAY": 116,
+        "CONFIRMED_TRADING": 245,
+        "EXCEPTIONAL_TRADING": 4,
+        "UNCONFIRMED_UNKNOWN": 1
+      },
+      "2025": {
+        "CONFIRMED_HOLIDAY": 116,
+        "CONFIRMED_TRADING": 247,
+        "EXCEPTIONAL_TRADING": 2
+      },
+      "2026": {
+        "CONFIRMED_HOLIDAY": 118,
+        "CONFIRMED_TRADING": 222,
+        "EXCEPTIONAL_TRADING": 2,
+        "UNCONFIRMED_UNKNOWN": 23
+      }
+    },
+    "special_sessions": {
+      "BUDGET_SESSION": 2,
+      "DR_SESSION": 3,
+      "MUHURAT_SESSION": 4
+    }
+  },
+  "exceptions_summary": [
+    {
+      "exception_kind": "CALENDAR_SOURCE_DISCREPANCY",
+      "resolution_status": "INFORMATIONAL",
+      "count": 1
+    },
+    {
+      "exception_kind": "CALENDAR_UNCONFIRMED_WEEKDAY",
+      "resolution_status": "UNRESOLVED",
+      "count": 51
+    },
+    {
+      "exception_kind": "DELISTED_OUTSIDE_BHAVCOPY_COVERAGE",
+      "resolution_status": "INFORMATIONAL",
+      "count": 327
+    },
+    {
+      "exception_kind": "SYMBOLCHANGE_AMBIGUOUS",
+      "resolution_status": "AMBIGUOUS",
+      "count": 84
+    },
+    {
+      "exception_kind": "SYMBOLCHANGE_UNMATCHED_IN_SECURITY_MASTER",
+      "resolution_status": "UNRESOLVED",
+      "count": 462
+    },
+    {
+      "exception_kind": "UNCONFIRMED_EXIT_MISSING_CIRCULAR",
+      "resolution_status": "UNRESOLVED",
+      "count": 341
+    }
+  ],
+  "spotcheck_lifecycle_entities": [
+    {
+      "canonical_isin": "INE001A01036",
+      "security_master": {
+        "canonical_isin": "INE001A01036",
+        "fin_instrm_id": null,
+        "current_symbol": "HDFC",
+        "company_name": "HDFC",
+        "primary_series": "EQ",
+        "isin_status": "ACTIVE",
+        "listing_date": null,
+        "delisting_date": null,
+        "delisting_reason": null,
+        "successor_isin": null,
+        "is_etf": 0,
+        "first_seen_bhav_date": "2022-01-03",
+        "last_seen_bhav_date": "2023-06-15",
+        "source_artifact_id": "art_af33c30411b64574a7474ac6a032b854"
+      },
+      "symbol_history": [
+        {
+          "symbol": "HDFC",
+          "series": "EQ",
+          "effective_from": "2022-01-03",
+          "effective_to": null,
+          "change_reason": "BHAVCOPY_OBSERVATION",
+          "circular_ref": null
+        }
+      ]
+    },
+    {
+      "canonical_isin": "INE040A01034",
+      "security_master": {
+        "canonical_isin": "INE040A01034",
+        "fin_instrm_id": "1333",
+        "current_symbol": "HDFCBANK",
+        "company_name": "HDFC Bank Limited",
+        "primary_series": "EQ",
+        "isin_status": "ACTIVE",
+        "listing_date": "1995-11-08",
+        "delisting_date": null,
+        "delisting_reason": null,
+        "successor_isin": null,
+        "is_etf": 0,
+        "first_seen_bhav_date": "2022-01-03",
+        "last_seen_bhav_date": "2026-11-27",
+        "source_artifact_id": "art_16c673649e6e41509d2f72d26830edcb"
+      },
+      "symbol_history": [
+        {
+          "symbol": "HDFCBANK",
+          "series": "EQ",
+          "effective_from": "2022-01-03",
+          "effective_to": null,
+          "change_reason": "BHAVCOPY_OBSERVATION",
+          "circular_ref": null
+        }
+      ]
+    },
+    {
+      "canonical_isin": "INE043D01016",
+      "security_master": {
+        "canonical_isin": "INE043D01016",
+        "fin_instrm_id": "11957",
+        "current_symbol": "IDFC",
+        "company_name": "IDFC LIMITED",
+        "primary_series": "EQ",
+        "isin_status": "ACTIVE",
+        "listing_date": null,
+        "delisting_date": null,
+        "delisting_reason": null,
+        "successor_isin": null,
+        "is_etf": 0,
+        "first_seen_bhav_date": "2022-01-03",
+        "last_seen_bhav_date": "2024-07-08",
+        "source_artifact_id": "art_c2cf7a19fac84f90b08217d286d6b281"
+      },
+      "symbol_history": [
+        {
+          "symbol": "IDFC",
+          "series": "EQ",
+          "effective_from": "2022-01-03",
+          "effective_to": null,
+          "change_reason": "BHAVCOPY_OBSERVATION",
+          "circular_ref": null
+        }
+      ]
+    },
+    {
+      "canonical_isin": "INE092T01019",
+      "security_master": {
+        "canonical_isin": "INE092T01019",
+        "fin_instrm_id": "11184",
+        "current_symbol": "IDFCFIRSTB",
+        "company_name": "IDFC First Bank Limited",
+        "primary_series": "EQ",
+        "isin_status": "ACTIVE",
+        "listing_date": "2015-11-06",
+        "delisting_date": null,
+        "delisting_reason": null,
+        "successor_isin": null,
+        "is_etf": 0,
+        "first_seen_bhav_date": "2022-01-03",
+        "last_seen_bhav_date": "2026-11-27",
+        "source_artifact_id": "art_16c673649e6e41509d2f72d26830edcb"
+      },
+      "symbol_history": [
+        {
+          "symbol": "IDFCFIRSTB",
+          "series": "EQ",
+          "effective_from": "2022-01-03",
+          "effective_to": null,
+          "change_reason": "BHAVCOPY_OBSERVATION",
+          "circular_ref": null
+        }
+      ]
+    },
+    {
+      "canonical_isin": "INE018I01017",
+      "security_master": {
+        "canonical_isin": "INE018I01017",
+        "fin_instrm_id": null,
+        "current_symbol": "MINDTREE",
+        "company_name": "MINDTREE",
+        "primary_series": "EQ",
+        "isin_status": "ACTIVE",
+        "listing_date": null,
+        "delisting_date": null,
+        "delisting_reason": null,
+        "successor_isin": null,
+        "is_etf": 0,
+        "first_seen_bhav_date": "2022-01-03",
+        "last_seen_bhav_date": "2022-01-03",
+        "source_artifact_id": "art_3a1270c9bdcf41d2a3cc6231effae8d3"
+      },
+      "symbol_history": [
+        {
+          "symbol": "MINDTREE",
+          "series": "EQ",
+          "effective_from": "2022-01-03",
+          "effective_to": null,
+          "change_reason": "BHAVCOPY_OBSERVATION",
+          "circular_ref": null
+        }
+      ]
+    },
+    {
+      "canonical_isin": "INE214T01019",
+      "security_master": {
+        "canonical_isin": "INE214T01019",
+        "fin_instrm_id": "17818",
+        "current_symbol": "LTM",
+        "company_name": "LTM Limited",
+        "primary_series": "EQ",
+        "isin_status": "ACTIVE",
+        "listing_date": "2016-07-21",
+        "delisting_date": null,
+        "delisting_reason": null,
+        "successor_isin": null,
+        "is_etf": 0,
+        "first_seen_bhav_date": "2022-01-03",
+        "last_seen_bhav_date": "2026-11-27",
+        "source_artifact_id": "art_16c673649e6e41509d2f72d26830edcb"
+      },
+      "symbol_history": [
+        {
+          "symbol": "LTI",
+          "series": "EQ",
+          "effective_from": "2022-01-03",
+          "effective_to": "2022-12-05",
+          "change_reason": "SYMBOLCHANGE_CORROBORATED",
+          "circular_ref": "symbolchange.csv:2022-12-05"
+        },
+        {
+          "symbol": "LTIM",
+          "series": "EQ",
+          "effective_from": "2022-12-05",
+          "effective_to": "2026-02-27",
+          "change_reason": "SYMBOLCHANGE_CORROBORATED",
+          "circular_ref": "symbolchange.csv:2026-02-27"
+        },
+        {
+          "symbol": "LTM",
+          "series": "EQ",
+          "effective_from": "2026-02-27",
+          "effective_to": null,
+          "change_reason": "SYMBOLCHANGE_CORROBORATED",
+          "circular_ref": "symbolchange.csv:2026-02-27"
+        }
+      ]
+    }
+  ],
+  "unresolved_calendar_dates": [
+    "2022-01-26",
+    "2022-03-01",
+    "2022-03-18",
+    "2022-04-14",
+    "2022-04-15",
+    "2022-05-03",
+    "2022-08-09",
+    "2022-08-15",
+    "2022-08-31",
+    "2022-10-05",
+    "2022-10-26",
+    "2022-11-08",
+    "2023-01-26",
+    "2023-03-07",
+    "2023-03-30",
+    "2023-04-04",
+    "2023-04-07",
+    "2023-04-14",
+    "2023-05-01",
+    "2023-06-29",
+    "2023-08-15",
+    "2023-09-19",
+    "2023-10-02",
+    "2023-10-24",
+    "2023-11-14",
+    "2023-11-27",
+    "2023-12-25",
+    "2024-11-20",
+    "2026-11-30",
+    "2026-12-01",
+    "2026-12-02",
+    "2026-12-03",
+    "2026-12-04",
+    "2026-12-07",
+    "2026-12-08",
+    "2026-12-09",
+    "2026-12-10",
+    "2026-12-11",
+    "2026-12-14",
+    "2026-12-15",
+    "2026-12-16",
+    "2026-12-17",
+    "2026-12-18",
+    "2026-12-21",
+    "2026-12-22",
+    "2026-12-23",
+    "2026-12-24",
+    "2026-12-28",
+    "2026-12-29",
+    "2026-12-30",
+    "2026-12-31"
+  ],
+  "sample_unresolved_identity_exceptions": [
+    {
+      "exception_kind": "SYMBOLCHANGE_UNMATCHED_IN_SECURITY_MASTER",
+      "source_name": "NSE_SYMBOLCHANGE",
+      "logical_date": "1999-09-15",
+      "symbol": "RATNABLDG->ROOFITIND",
+      "series": null,
+      "reported_isin": null,
+      "company_name": "Roofit Industries Limited",
+      "resolution_status": "UNRESOLVED",
+      "details": {
+        "old_symbol": "RATNABLDG",
+        "new_symbol": "ROOFITIND",
+        "effective_date": "1999-09-15",
+        "reason": "No matching canonical ISIN found in Bhavcopy-derived security_master"
+      }
+    },
+    {
+      "exception_kind": "SYMBOLCHANGE_UNMATCHED_IN_SECURITY_MASTER",
+      "source_name": "NSE_SYMBOLCHANGE",
+      "logical_date": "2000-08-09",
+      "symbol": "KRAFTIND->NETVISTAIT",
+      "series": null,
+      "reported_isin": null,
+      "company_name": "Netvista Information Technology Limited",
+      "resolution_status": "UNRESOLVED",
+      "details": {
+        "old_symbol": "KRAFTIND",
+        "new_symbol": "NETVISTAIT",
+        "effective_date": "2000-08-09",
+        "reason": "No matching canonical ISIN found in Bhavcopy-derived security_master"
+      }
+    },
+    {
+      "exception_kind": "SYMBOLCHANGE_UNMATCHED_IN_SECURITY_MASTER",
+      "source_name": "NSE_SYMBOLCHANGE",
+      "logical_date": "2000-09-20",
+      "symbol": "WARTDEISEL->WARTSILA",
+      "series": null,
+      "reported_isin": null,
+      "company_name": "Wartsila India Limited",
+      "resolution_status": "UNRESOLVED",
+      "details": {
+        "old_symbol": "WARTDEISEL",
+        "new_symbol": "WARTSILA",
+        "effective_date": "2000-09-20",
+        "reason": "No matching canonical ISIN found in Bhavcopy-derived security_master"
+      }
+    },
+    {
+      "exception_kind": "SYMBOLCHANGE_AMBIGUOUS",
+      "source_name": "NSE_SYMBOLCHANGE",
+      "logical_date": "2001-08-20",
+      "symbol": "GRAMOPHONE->SAREGAMA",
+      "series": null,
+      "reported_isin": null,
+      "company_name": "Saregama India Limited",
+      "resolution_status": "AMBIGUOUS",
+      "details": {
+        "old_isins": [],
+        "new_isins": [
+          "INE979A01017",
+          "INE979A01025"
+        ],
+        "effective_date": "2001-08-20"
+      }
+    },
+    {
+      "exception_kind": "SYMBOLCHANGE_UNMATCHED_IN_SECURITY_MASTER",
+      "source_name": "NSE_SYMBOLCHANGE",
+      "logical_date": "2001-08-20",
+      "symbol": "BABABUSERV->VATSMUSC",
+      "series": null,
+      "reported_isin": null,
+      "company_name": "Vatsa Music Limited",
+      "resolution_status": "UNRESOLVED",
+      "details": {
+        "old_symbol": "BABABUSERV",
+        "new_symbol": "VATSMUSC",
+        "effective_date": "2001-08-20",
+        "reason": "No matching canonical ISIN found in Bhavcopy-derived security_master"
+      }
+    },
+    {
+      "exception_kind": "SYMBOLCHANGE_UNMATCHED_IN_SECURITY_MASTER",
+      "source_name": "NSE_SYMBOLCHANGE",
+      "logical_date": "2001-08-20",
+      "symbol": "DLFCEMENT->AMBUJARAJN",
+      "series": null,
+      "reported_isin": null,
+      "company_name": "Ambuja Cement Rajasthan Limited",
+      "resolution_status": "UNRESOLVED",
+      "details": {
+        "old_symbol": "DLFCEMENT",
+        "new_symbol": "AMBUJARAJN",
+        "effective_date": "2001-08-20",
+        "reason": "No matching canonical ISIN found in Bhavcopy-derived security_master"
+      }
+    },
+    {
+      "exception_kind": "SYMBOLCHANGE_UNMATCHED_IN_SECURITY_MASTER",
+      "source_name": "NSE_SYMBOLCHANGE",
+      "logical_date": "2001-08-20",
+      "symbol": "FAGPRECISN->FAGBEARING",
+      "series": null,
+      "reported_isin": null,
+      "company_name": "Schaeffler India Limited",
+      "resolution_status": "UNRESOLVED",
+      "details": {
+        "old_symbol": "FAGPRECISN",
+        "new_symbol": "FAGBEARING",
+        "effective_date": "2001-08-20",
+        "reason": "No matching canonical ISIN found in Bhavcopy-derived security_master"
+      }
+    },
+    {
+      "exception_kind": "SYMBOLCHANGE_UNMATCHED_IN_SECURITY_MASTER",
+      "source_name": "NSE_SYMBOLCHANGE",
+      "logical_date": "2001-08-20",
+      "symbol": "PRESSMAN->NUCENTFIN",
+      "series": null,
+      "reported_isin": null,
+      "company_name": "NuCent Finance Limited",
+      "resolution_status": "UNRESOLVED",
+      "details": {
+        "old_symbol": "PRESSMAN",
+        "new_symbol": "NUCENTFIN",
+        "effective_date": "2001-08-20",
+        "reason": "No matching canonical ISIN found in Bhavcopy-derived security_master"
+      }
+    },
+    {
+      "exception_kind": "SYMBOLCHANGE_UNMATCHED_IN_SECURITY_MASTER",
+      "source_name": "NSE_SYMBOLCHANGE",
+      "logical_date": "2001-10-15",
+      "symbol": "COREBIO->COREEMBLG",
+      "series": null,
+      "reported_isin": null,
+      "company_name": "Ausom Enterprise Limited",
+      "resolution_status": "UNRESOLVED",
+      "details": {
+        "old_symbol": "COREBIO",
+        "new_symbol": "COREEMBLG",
+        "effective_date": "2001-10-15",
+        "reason": "No matching canonical ISIN found in Bhavcopy-derived security_master"
+      }
+    },
+    {
+      "exception_kind": "SYMBOLCHANGE_UNMATCHED_IN_SECURITY_MASTER",
+      "source_name": "NSE_SYMBOLCHANGE",
+      "logical_date": "2002-11-29",
+      "symbol": "COATVIYELA->MADURACOAT",
+      "series": null,
+      "reported_isin": null,
+      "company_name": "Madura Coats Limited",
+      "resolution_status": "UNRESOLVED",
+      "details": {
+        "old_symbol": "COATVIYELA",
+        "new_symbol": "MADURACOAT",
+        "effective_date": "2002-11-29",
+        "reason": "No matching canonical ISIN found in Bhavcopy-derived security_master"
+      }
+    },
+    {
+      "exception_kind": "SYMBOLCHANGE_UNMATCHED_IN_SECURITY_MASTER",
+      "source_name": "NSE_SYMBOLCHANGE",
+      "logical_date": "2003-01-13",
+      "symbol": "HINDUJAFIN->HTMT",
+      "series": null,
+      "reported_isin": null,
+      "company_name": "Hinduja TMT Limited",
+      "resolution_status": "UNRESOLVED",
+      "details": {
+        "old_symbol": "HINDUJAFIN",
+        "new_symbol": "HTMT",
+        "effective_date": "2003-01-13",
+        "reason": "No matching canonical ISIN found in Bhavcopy-derived security_master"
+      }
+    },
+    {
+      "exception_kind": "SYMBOLCHANGE_UNMATCHED_IN_SECURITY_MASTER",
+      "source_name": "NSE_SYMBOLCHANGE",
+      "logical_date": "2003-03-24",
+      "symbol": "ABBOTTLAB->PHARMACIA",
+      "series": null,
+      "reported_isin": null,
+      "company_name": "Pharmacia Healthcare Limited",
+      "resolution_status": "UNRESOLVED",
+      "details": {
+        "old_symbol": "ABBOTTLAB",
+        "new_symbol": "PHARMACIA",
+        "effective_date": "2003-03-24",
+        "reason": "No matching canonical ISIN found in Bhavcopy-derived security_master"
+      }
+    },
+    {
+      "exception_kind": "SYMBOLCHANGE_AMBIGUOUS",
+      "source_name": "NSE_SYMBOLCHANGE",
+      "logical_date": "2003-04-21",
+      "symbol": "KOTAKMAH->KOTAKBANK",
+      "series": null,
+      "reported_isin": null,
+      "company_name": "Kotak Mahindra Bank Limited",
+      "resolution_status": "AMBIGUOUS",
+      "details": {
+        "old_isins": [],
+        "new_isins": [
+          "INE237A01028",
+          "INE237A01036"
+        ],
+        "effective_date": "2003-04-21"
+      }
+    },
+    {
+      "exception_kind": "SYMBOLCHANGE_UNMATCHED_IN_SECURITY_MASTER",
+      "source_name": "NSE_SYMBOLCHANGE",
+      "logical_date": "2003-05-19",
+      "symbol": "ABBALPO->APIL",
+      "series": null,
+      "reported_isin": null,
+      "company_name": "GE Power India Limited",
+      "resolution_status": "UNRESOLVED",
+      "details": {
+        "old_symbol": "ABBALPO",
+        "new_symbol": "APIL",
+        "effective_date": "2003-05-19",
+        "reason": "No matching canonical ISIN found in Bhavcopy-derived security_master"
+      }
+    },
+    {
+      "exception_kind": "SYMBOLCHANGE_UNMATCHED_IN_SECURITY_MASTER",
+      "source_name": "NSE_SYMBOLCHANGE",
+      "logical_date": "2003-05-19",
+      "symbol": "HOECHST->AVENTIS",
+      "series": null,
+      "reported_isin": null,
+      "company_name": "Sanofi India Limited",
+      "resolution_status": "UNRESOLVED",
+      "details": {
+        "old_symbol": "HOECHST",
+        "new_symbol": "AVENTIS",
+        "effective_date": "2003-05-19",
+        "reason": "No matching canonical ISIN found in Bhavcopy-derived security_master"
+      }
+    },
+    {
+      "exception_kind": "SYMBOLCHANGE_UNMATCHED_IN_SECURITY_MASTER",
+      "source_name": "NSE_SYMBOLCHANGE",
+      "logical_date": "2003-05-19",
+      "symbol": "PSLHOLD->PSL",
+      "series": null,
+      "reported_isin": null,
+      "company_name": "PSL Limited",
+      "resolution_status": "UNRESOLVED",
+      "details": {
+        "old_symbol": "PSLHOLD",
+        "new_symbol": "PSL",
+        "effective_date": "2003-05-19",
+        "reason": "No matching canonical ISIN found in Bhavcopy-derived security_master"
+      }
+    },
+    {
+      "exception_kind": "SYMBOLCHANGE_UNMATCHED_IN_SECURITY_MASTER",
+      "source_name": "NSE_SYMBOLCHANGE",
+      "logical_date": "2003-06-25",
+      "symbol": "HUGHESTELE->TATATELSER",
+      "series": null,
+      "reported_isin": null,
+      "company_name": "Tata Teleservices (Maharashtra) Limited",
+      "resolution_status": "UNRESOLVED",
+      "details": {
+        "old_symbol": "HUGHESTELE",
+        "new_symbol": "TATATELSER",
+        "effective_date": "2003-06-25",
+        "reason": "No matching canonical ISIN found in Bhavcopy-derived security_master"
+      }
+    },
+    {
+      "exception_kind": "SYMBOLCHANGE_UNMATCHED_IN_SECURITY_MASTER",
+      "source_name": "NSE_SYMBOLCHANGE",
+      "logical_date": "2003-07-09",
+      "symbol": "CITICORSEC->E-SERVEINT",
+      "series": null,
+      "reported_isin": null,
+      "company_name": "e-Serve International Limited",
+      "resolution_status": "UNRESOLVED",
+      "details": {
+        "old_symbol": "CITICORSEC",
+        "new_symbol": "E-SERVEINT",
+        "effective_date": "2003-07-09",
+        "reason": "No matching canonical ISIN found in Bhavcopy-derived security_master"
+      }
+    },
+    {
+      "exception_kind": "SYMBOLCHANGE_UNMATCHED_IN_SECURITY_MASTER",
+      "source_name": "NSE_SYMBOLCHANGE",
+      "logical_date": "2003-07-09",
+      "symbol": "STERLINTEA->STERLINBIO",
+      "series": null,
+      "reported_isin": null,
+      "company_name": "Sterling Biotech Limited",
+      "resolution_status": "UNRESOLVED",
+      "details": {
+        "old_symbol": "STERLINTEA",
+        "new_symbol": "STERLINBIO",
+        "effective_date": "2003-07-09",
+        "reason": "No matching canonical ISIN found in Bhavcopy-derived security_master"
+      }
+    },
+    {
+      "exception_kind": "SYMBOLCHANGE_UNMATCHED_IN_SECURITY_MASTER",
+      "source_name": "NSE_SYMBOLCHANGE",
+      "logical_date": "2003-07-29",
+      "symbol": "SMITKLBECH->GSKCONS",
+      "series": null,
+      "reported_isin": null,
+      "company_name": "GlaxoSmithKline Consumer Healthcare Limited",
+      "resolution_status": "UNRESOLVED",
+      "details": {
+        "old_symbol": "SMITKLBECH",
+        "new_symbol": "GSKCONS",
+        "effective_date": "2003-07-29",
+        "reason": "No matching canonical ISIN found in Bhavcopy-derived security_master"
+      }
+    },
+    {
+      "exception_kind": "SYMBOLCHANGE_UNMATCHED_IN_SECURITY_MASTER",
+      "source_name": "NSE_SYMBOLCHANGE",
+      "logical_date": "2003-08-07",
+      "symbol": "MASCOT->IGS",
+      "series": null,
+      "reported_isin": null,
+      "company_name": "iGate Global Solutions Limited",
+      "resolution_status": "UNRESOLVED",
+      "details": {
+        "old_symbol": "MASCOT",
+        "new_symbol": "IGS",
+        "effective_date": "2003-08-07",
+        "reason": "No matching canonical ISIN found in Bhavcopy-derived security_master"
+      }
+    },
+    {
+      "exception_kind": "SYMBOLCHANGE_UNMATCHED_IN_SECURITY_MASTER",
+      "source_name": "NSE_SYMBOLCHANGE",
+      "logical_date": "2003-09-17",
+      "symbol": "ARIHANTCRE->ATNINT",
+      "series": null,
+      "reported_isin": null,
+      "company_name": "ATN International Limited",
+      "resolution_status": "UNRESOLVED",
+      "details": {
+        "old_symbol": "ARIHANTCRE",
+        "new_symbol": "ATNINT",
+        "effective_date": "2003-09-17",
+        "reason": "No matching canonical ISIN found in Bhavcopy-derived security_master"
+      }
+    },
+    {
+      "exception_kind": "SYMBOLCHANGE_UNMATCHED_IN_SECURITY_MASTER",
+      "source_name": "NSE_SYMBOLCHANGE",
+      "logical_date": "2003-09-17",
+      "symbol": "TATAPRESS->TATAINFO",
+      "series": null,
+      "reported_isin": null,
+      "company_name": "Infomedia India Limited",
+      "resolution_status": "UNRESOLVED",
+      "details": {
+        "old_symbol": "TATAPRESS",
+        "new_symbol": "TATAINFO",
+        "effective_date": "2003-09-17",
+        "reason": "No matching canonical ISIN found in Bhavcopy-derived security_master"
+      }
+    },
+    {
+      "exception_kind": "SYMBOLCHANGE_UNMATCHED_IN_SECURITY_MASTER",
+      "source_name": "NSE_SYMBOLCHANGE",
+      "logical_date": "2003-09-30",
+      "symbol": "VAMORGANIC->JUBILANT",
+      "series": null,
+      "reported_isin": null,
+      "company_name": "Jubilant Pharmova Limited",
+      "resolution_status": "UNRESOLVED",
+      "details": {
+        "old_symbol": "VAMORGANIC",
+        "new_symbol": "JUBILANT",
+        "effective_date": "2003-09-30",
+        "reason": "No matching canonical ISIN found in Bhavcopy-derived security_master"
+      }
+    },
+    {
+      "exception_kind": "SYMBOLCHANGE_UNMATCHED_IN_SECURITY_MASTER",
+      "source_name": "NSE_SYMBOLCHANGE",
+      "logical_date": "2004-01-22",
+      "symbol": "ANAMALFIN->SHIVTEX",
+      "series": null,
+      "reported_isin": null,
+      "company_name": "Shiva Texyarn Limited",
+      "resolution_status": "UNRESOLVED",
+      "details": {
+        "old_symbol": "ANAMALFIN",
+        "new_symbol": "SHIVTEX",
+        "effective_date": "2004-01-22",
+        "reason": "No matching canonical ISIN found in Bhavcopy-derived security_master"
+      }
+    },
+    {
+      "exception_kind": "SYMBOLCHANGE_UNMATCHED_IN_SECURITY_MASTER",
+      "source_name": "NSE_SYMBOLCHANGE",
+      "logical_date": "2004-02-11",
+      "symbol": "IPITATASPO->TATASPONGE",
+      "series": null,
+      "reported_isin": null,
+      "company_name": "Tata Steel Long Products Limited",
+      "resolution_status": "UNRESOLVED",
+      "details": {
+        "old_symbol": "IPITATASPO",
+        "new_symbol": "TATASPONGE",
+        "effective_date": "2004-02-11",
+        "reason": "No matching canonical ISIN found in Bhavcopy-derived security_master"
+      }
+    },
+    {
+      "exception_kind": "SYMBOLCHANGE_UNMATCHED_IN_SECURITY_MASTER",
+      "source_name": "NSE_SYMBOLCHANGE",
+      "logical_date": "2004-03-12",
+      "symbol": "BSELINFO->BSELINFRA",
+      "series": null,
+      "reported_isin": null,
+      "company_name": "BSEL Infrastructure Realty Limited",
+      "resolution_status": "UNRESOLVED",
+      "details": {
+        "old_symbol": "BSELINFO",
+        "new_symbol": "BSELINFRA",
+        "effective_date": "2004-03-12",
+        "reason": "No matching canonical ISIN found in Bhavcopy-derived security_master"
+      }
+    },
+    {
+      "exception_kind": "SYMBOLCHANGE_UNMATCHED_IN_SECURITY_MASTER",
+      "source_name": "NSE_SYMBOLCHANGE",
+      "logical_date": "2004-03-12",
+      "symbol": "BSES->REL",
+      "series": null,
+      "reported_isin": null,
+      "company_name": "Reliance Infrastructure Limited",
+      "resolution_status": "UNRESOLVED",
+      "details": {
+        "old_symbol": "BSES",
+        "new_symbol": "REL",
+        "effective_date": "2004-03-12",
+        "reason": "No matching canonical ISIN found in Bhavcopy-derived security_master"
+      }
+    },
+    {
+      "exception_kind": "SYMBOLCHANGE_UNMATCHED_IN_SECURITY_MASTER",
+      "source_name": "NSE_SYMBOLCHANGE",
+      "logical_date": "2004-03-12",
+      "symbol": "MTAL->PAVCI",
+      "series": null,
+      "reported_isin": null,
+      "company_name": "Panasonic AVC Networks India Company Limited.",
+      "resolution_status": "UNRESOLVED",
+      "details": {
+        "old_symbol": "MTAL",
+        "new_symbol": "PAVCI",
+        "effective_date": "2004-03-12",
+        "reason": "No matching canonical ISIN found in Bhavcopy-derived security_master"
+      }
+    },
+    {
+      "exception_kind": "SYMBOLCHANGE_UNMATCHED_IN_SECURITY_MASTER",
+      "source_name": "NSE_SYMBOLCHANGE",
+      "logical_date": "2004-03-26",
+      "symbol": "HINDINKS->MICRO",
+      "series": null,
+      "reported_isin": null,
+      "company_name": "Micro Inks Limited",
+      "resolution_status": "UNRESOLVED",
+      "details": {
+        "old_symbol": "HINDINKS",
+        "new_symbol": "MICRO",
+        "effective_date": "2004-03-26",
+        "reason": "No matching canonical ISIN found in Bhavcopy-derived security_master"
+      }
+    },
+    {
+      "exception_kind": "SYMBOLCHANGE_UNMATCHED_IN_SECURITY_MASTER",
+      "source_name": "NSE_SYMBOLCHANGE",
+      "logical_date": "2004-04-29",
+      "symbol": "ATCOIND->ATCOM",
+      "series": null,
+      "reported_isin": null,
+      "company_name": "Atcom Technologies Limited",
+      "resolution_status": "UNRESOLVED",
+      "details": {
+        "old_symbol": "ATCOIND",
+        "new_symbol": "ATCOM",
+        "effective_date": "2004-04-29",
+        "reason": "No matching canonical ISIN found in Bhavcopy-derived security_master"
+      }
+    },
+    {
+      "exception_kind": "SYMBOLCHANGE_UNMATCHED_IN_SECURITY_MASTER",
+      "source_name": "NSE_SYMBOLCHANGE",
+      "logical_date": "2004-06-15",
+      "symbol": "BFLSOFTWAR->MPHASISBFL",
+      "series": null,
+      "reported_isin": null,
+      "company_name": "MphasiS Limited",
+      "resolution_status": "UNRESOLVED",
+      "details": {
+        "old_symbol": "BFLSOFTWAR",
+        "new_symbol": "MPHASISBFL",
+        "effective_date": "2004-06-15",
+        "reason": "No matching canonical ISIN found in Bhavcopy-derived security_master"
+      }
+    },
+    {
+      "exception_kind": "SYMBOLCHANGE_UNMATCHED_IN_SECURITY_MASTER",
+      "source_name": "NSE_SYMBOLCHANGE",
+      "logical_date": "2004-09-13",
+      "symbol": "JAYSYNTDYE->JDORGO",
+      "series": null,
+      "reported_isin": null,
+      "company_name": "JD Orgochem Limited",
+      "resolution_status": "UNRESOLVED",
+      "details": {
+        "old_symbol": "JAYSYNTDYE",
+        "new_symbol": "JDORGO",
+        "effective_date": "2004-09-13",
+        "reason": "No matching canonical ISIN found in Bhavcopy-derived security_master"
+      }
+    },
+    {
+      "exception_kind": "SYMBOLCHANGE_UNMATCHED_IN_SECURITY_MASTER",
+      "source_name": "NSE_SYMBOLCHANGE",
+      "logical_date": "2004-09-15",
+      "symbol": "ORISSACEM->OCL",
+      "series": null,
+      "reported_isin": null,
+      "company_name": "OCL India Limited",
+      "resolution_status": "UNRESOLVED",
+      "details": {
+        "old_symbol": "ORISSACEM",
+        "new_symbol": "OCL",
+        "effective_date": "2004-09-15",
+        "reason": "No matching canonical ISIN found in Bhavcopy-derived security_master"
+      }
+    },
+    {
+      "exception_kind": "SYMBOLCHANGE_UNMATCHED_IN_SECURITY_MASTER",
+      "source_name": "NSE_SYMBOLCHANGE",
+      "logical_date": "2004-09-20",
+      "symbol": "KINHONDA->KINETICMOT",
+      "series": null,
+      "reported_isin": null,
+      "company_name": "Kinetic Motor Company Limited",
+      "resolution_status": "UNRESOLVED",
+      "details": {
+        "old_symbol": "KINHONDA",
+        "new_symbol": "KINETICMOT",
+        "effective_date": "2004-09-20",
+        "reason": "No matching canonical ISIN found in Bhavcopy-derived security_master"
+      }
+    },
+    {
+      "exception_kind": "SYMBOLCHANGE_UNMATCHED_IN_SECURITY_MASTER",
+      "source_name": "NSE_SYMBOLCHANGE",
+      "logical_date": "2004-09-21",
+      "symbol": "VDOLEASE->VIDEOIND",
+      "series": null,
+      "reported_isin": null,
+      "company_name": "Videocon Industries Limited",
+      "resolution_status": "UNRESOLVED",
+      "details": {
+        "old_symbol": "VDOLEASE",
+        "new_symbol": "VIDEOIND",
+        "effective_date": "2004-09-21",
+        "reason": "No matching canonical ISIN found in Bhavcopy-derived security_master"
+      }
+    },
+    {
+      "exception_kind": "SYMBOLCHANGE_UNMATCHED_IN_SECURITY_MASTER",
+      "source_name": "NSE_SYMBOLCHANGE",
+      "logical_date": "2004-09-27",
+      "symbol": "WOCKLIFE->CAROLINFO",
+      "series": null,
+      "reported_isin": null,
+      "company_name": "Carol Info Services Limited",
+      "resolution_status": "UNRESOLVED",
+      "details": {
+        "old_symbol": "WOCKLIFE",
+        "new_symbol": "CAROLINFO",
+        "effective_date": "2004-09-27",
+        "reason": "No matching canonical ISIN found in Bhavcopy-derived security_master"
+      }
+    },
+    {
+      "exception_kind": "SYMBOLCHANGE_UNMATCHED_IN_SECURITY_MASTER",
+      "source_name": "NSE_SYMBOLCHANGE",
+      "logical_date": "2004-10-15",
+      "symbol": "MORARJESPG->MORAREALTY",
+      "series": null,
+      "reported_isin": null,
+      "company_name": "Peninsula Land Limited",
+      "resolution_status": "UNRESOLVED",
+      "details": {
+        "old_symbol": "MORARJESPG",
+        "new_symbol": "MORAREALTY",
+        "effective_date": "2004-10-15",
+        "reason": "No matching canonical ISIN found in Bhavcopy-derived security_master"
+      }
+    },
+    {
+      "exception_kind": "SYMBOLCHANGE_UNMATCHED_IN_SECURITY_MASTER",
+      "source_name": "NSE_SYMBOLCHANGE",
+      "logical_date": "2004-11-01",
+      "symbol": "TATATELECM->AVAYAGCL",
+      "series": null,
+      "reported_isin": null,
+      "company_name": "Black Box Limited",
+      "resolution_status": "UNRESOLVED",
+      "details": {
+        "old_symbol": "TATATELECM",
+        "new_symbol": "AVAYAGCL",
+        "effective_date": "2004-11-01",
+        "reason": "No matching canonical ISIN found in Bhavcopy-derived security_master"
+      }
+    },
+    {
+      "exception_kind": "SYMBOLCHANGE_UNMATCHED_IN_SECURITY_MASTER",
+      "source_name": "NSE_SYMBOLCHANGE",
+      "logical_date": "2004-12-17",
+      "symbol": "PARRYSCON->LOTTEINDIA",
+      "series": null,
+      "reported_isin": null,
+      "company_name": "Lotte India Corporation Limited",
+      "resolution_status": "UNRESOLVED",
+      "details": {
+        "old_symbol": "PARRYSCON",
+        "new_symbol": "LOTTEINDIA",
+        "effective_date": "2004-12-17",
+        "reason": "No matching canonical ISIN found in Bhavcopy-derived security_master"
+      }
+    },
+    {
+      "exception_kind": "SYMBOLCHANGE_UNMATCHED_IN_SECURITY_MASTER",
+      "source_name": "NSE_SYMBOLCHANGE",
+      "logical_date": "2005-01-04",
+      "symbol": "CRESTCOMM->CRESTANI",
+      "series": null,
+      "reported_isin": null,
+      "company_name": "Crest Animation Studios Limited",
+      "resolution_status": "UNRESOLVED",
+      "details": {
+        "old_symbol": "CRESTCOMM",
+        "new_symbol": "CRESTANI",
+        "effective_date": "2005-01-04",
+        "reason": "No matching canonical ISIN found in Bhavcopy-derived security_master"
+      }
+    },
+    {
+      "exception_kind": "SYMBOLCHANGE_UNMATCHED_IN_SECURITY_MASTER",
+      "source_name": "NSE_SYMBOLCHANGE",
+      "logical_date": "2005-01-17",
+      "symbol": "ABANLLOYD->ABANLOYD",
+      "series": null,
+      "reported_isin": null,
+      "company_name": "Aban Offshore Limited",
+      "resolution_status": "UNRESOLVED",
+      "details": {
+        "old_symbol": "ABANLLOYD",
+        "new_symbol": "ABANLOYD",
+        "effective_date": "2005-01-17",
+        "reason": "No matching canonical ISIN found in Bhavcopy-derived security_master"
+      }
+    },
+    {
+      "exception_kind": "SYMBOLCHANGE_AMBIGUOUS",
+      "source_name": "NSE_SYMBOLCHANGE",
+      "logical_date": "2005-02-18",
+      "symbol": "SAWPIPES->JINDALSAW",
+      "series": null,
+      "reported_isin": null,
+      "company_name": "Jindal Saw Limited",
+      "resolution_status": "AMBIGUOUS",
+      "details": {
+        "old_isins": [],
+        "new_isins": [
+          "INE324A01024",
+          "INE324A01032"
+        ],
+        "effective_date": "2005-02-18"
+      }
+    },
+    {
+      "exception_kind": "SYMBOLCHANGE_UNMATCHED_IN_SECURITY_MASTER",
+      "source_name": "NSE_SYMBOLCHANGE",
+      "logical_date": "2005-03-10",
+      "symbol": "IOL->BOC",
+      "series": null,
+      "reported_isin": null,
+      "company_name": "Linde India Limited",
+      "resolution_status": "UNRESOLVED",
+      "details": {
+        "old_symbol": "IOL",
+        "new_symbol": "BOC",
+        "effective_date": "2005-03-10",
+        "reason": "No matching canonical ISIN found in Bhavcopy-derived security_master"
+      }
+    },
+    {
+      "exception_kind": "SYMBOLCHANGE_UNMATCHED_IN_SECURITY_MASTER",
+      "source_name": "NSE_SYMBOLCHANGE",
+      "logical_date": "2005-03-17",
+      "symbol": "HUGHESSOFT->FSS",
+      "series": null,
+      "reported_isin": null,
+      "company_name": "Flextronics Software Systems Limited",
+      "resolution_status": "UNRESOLVED",
+      "details": {
+        "old_symbol": "HUGHESSOFT",
+        "new_symbol": "FSS",
+        "effective_date": "2005-03-17",
+        "reason": "No matching canonical ISIN found in Bhavcopy-derived security_master"
+      }
+    },
+    {
+      "exception_kind": "SYMBOLCHANGE_UNMATCHED_IN_SECURITY_MASTER",
+      "source_name": "NSE_SYMBOLCHANGE",
+      "logical_date": "2005-04-05",
+      "symbol": "DGPWINDSOR->WINDSOR",
+      "series": null,
+      "reported_isin": null,
+      "company_name": "Windsor Machines Limited",
+      "resolution_status": "UNRESOLVED",
+      "details": {
+        "old_symbol": "DGPWINDSOR",
+        "new_symbol": "WINDSOR",
+        "effective_date": "2005-04-05",
+        "reason": "No matching canonical ISIN found in Bhavcopy-derived security_master"
+      }
+    },
+    {
+      "exception_kind": "SYMBOLCHANGE_UNMATCHED_IN_SECURITY_MASTER",
+      "source_name": "NSE_SYMBOLCHANGE",
+      "logical_date": "2005-06-07",
+      "symbol": "SURATELEC->TORRENTSEC",
+      "series": null,
+      "reported_isin": null,
+      "company_name": "Torrent Power SEC Limited",
+      "resolution_status": "UNRESOLVED",
+      "details": {
+        "old_symbol": "SURATELEC",
+        "new_symbol": "TORRENTSEC",
+        "effective_date": "2005-06-07",
+        "reason": "No matching canonical ISIN found in Bhavcopy-derived security_master"
+      }
+    },
+    {
+      "exception_kind": "SYMBOLCHANGE_UNMATCHED_IN_SECURITY_MASTER",
+      "source_name": "NSE_SYMBOLCHANGE",
+      "logical_date": "2005-06-14",
+      "symbol": "ABSIND->LANABS",
+      "series": null,
+      "reported_isin": null,
+      "company_name": "INEOS Styrolution India Limited",
+      "resolution_status": "UNRESOLVED",
+      "details": {
+        "old_symbol": "ABSIND",
+        "new_symbol": "LANABS",
+        "effective_date": "2005-06-14",
+        "reason": "No matching canonical ISIN found in Bhavcopy-derived security_master"
+      }
+    },
+    {
+      "exception_kind": "SYMBOLCHANGE_UNMATCHED_IN_SECURITY_MASTER",
+      "source_name": "NSE_SYMBOLCHANGE",
+      "logical_date": "2005-06-17",
+      "symbol": "AHMEDELEC->TORRENTAEC",
+      "series": null,
+      "reported_isin": null,
+      "company_name": "Torrent Power AEC Limited",
+      "resolution_status": "UNRESOLVED",
+      "details": {
+        "old_symbol": "AHMEDELEC",
+        "new_symbol": "TORRENTAEC",
+        "effective_date": "2005-06-17",
+        "reason": "No matching canonical ISIN found in Bhavcopy-derived security_master"
+      }
+    },
+    {
+      "exception_kind": "SYMBOLCHANGE_AMBIGUOUS",
+      "source_name": "NSE_SYMBOLCHANGE",
+      "logical_date": "2005-07-07",
+      "symbol": "INVESTCORP->TATAINVEST",
+      "series": null,
+      "reported_isin": null,
+      "company_name": "Tata Investment Corporation Limited",
+      "resolution_status": "AMBIGUOUS",
+      "details": {
+        "old_isins": [],
+        "new_isins": [
+          "INE672A01018",
+          "INE672A01026"
+        ],
+        "effective_date": "2005-07-07"
+      }
+    },
+    {
+      "exception_kind": "SYMBOLCHANGE_UNMATCHED_IN_SECURITY_MASTER",
+      "source_name": "NSE_SYMBOLCHANGE",
+      "logical_date": "2005-08-16",
+      "symbol": "IT&T->AXIS-IT&T",
+      "series": null,
+      "reported_isin": null,
+      "company_name": "AXISCADES Technologies Limited",
+      "resolution_status": "UNRESOLVED",
+      "details": {
+        "old_symbol": "IT&T",
+        "new_symbol": "AXIS-IT&T",
+        "effective_date": "2005-08-16",
+        "reason": "No matching canonical ISIN found in Bhavcopy-derived security_master"
+      }
+    },
+    {
+      "exception_kind": "SYMBOLCHANGE_UNMATCHED_IN_SECURITY_MASTER",
+      "source_name": "NSE_SYMBOLCHANGE",
+      "logical_date": "2005-08-16",
+      "symbol": "PREMINSTR->PRICOL",
+      "series": null,
+      "reported_isin": null,
+      "company_name": "Pricol Limited",
+      "resolution_status": "UNRESOLVED",
+      "details": {
+        "old_symbol": "PREMINSTR",
+        "new_symbol": "PRICOL",
+        "effective_date": "2005-08-16",
+        "reason": "No matching canonical ISIN found in Bhavcopy-derived security_master"
+      }
+    },
+    {
+      "exception_kind": "SYMBOLCHANGE_UNMATCHED_IN_SECURITY_MASTER",
+      "source_name": "NSE_SYMBOLCHANGE",
+      "logical_date": "2005-08-16",
+      "symbol": "VYSYABANK->INGVYSYABK",
+      "series": null,
+      "reported_isin": null,
+      "company_name": "ING Vysya Bank Limited",
+      "resolution_status": "UNRESOLVED",
+      "details": {
+        "old_symbol": "VYSYABANK",
+        "new_symbol": "INGVYSYABK",
+        "effective_date": "2005-08-16",
+        "reason": "No matching canonical ISIN found in Bhavcopy-derived security_master"
+      }
+    },
+    {
+      "exception_kind": "SYMBOLCHANGE_AMBIGUOUS",
+      "source_name": "NSE_SYMBOLCHANGE",
+      "logical_date": "2005-10-17",
+      "symbol": "TISCO->TATASTEEL",
+      "series": null,
+      "reported_isin": null,
+      "company_name": "Tata Steel Limited",
+      "resolution_status": "AMBIGUOUS",
+      "details": {
+        "old_isins": [],
+        "new_isins": [
+          "INE081A01012",
+          "INE081A01020"
+        ],
+        "effective_date": "2005-10-17"
+      }
+    },
+    {
+      "exception_kind": "SYMBOLCHANGE_UNMATCHED_IN_SECURITY_MASTER",
+      "source_name": "NSE_SYMBOLCHANGE",
+      "logical_date": "2005-11-23",
+      "symbol": "BAJAJPLAST->WOPOLIN",
+      "series": null,
+      "reported_isin": null,
+      "company_name": "Wopolin Plastics Limited",
+      "resolution_status": "UNRESOLVED",
+      "details": {
+        "old_symbol": "BAJAJPLAST",
+        "new_symbol": "WOPOLIN",
+        "effective_date": "2005-11-23",
+        "reason": "No matching canonical ISIN found in Bhavcopy-derived security_master"
+      }
+    },
+    {
+      "exception_kind": "SYMBOLCHANGE_UNMATCHED_IN_SECURITY_MASTER",
+      "source_name": "NSE_SYMBOLCHANGE",
+      "logical_date": "2005-12-05",
+      "symbol": "BIHARCAUST->BCCL",
+      "series": null,
+      "reported_isin": null,
+      "company_name": "Aditya Birla Chemicals (India) Limited",
+      "resolution_status": "UNRESOLVED",
+      "details": {
+        "old_symbol": "BIHARCAUST",
+        "new_symbol": "BCCL",
+        "effective_date": "2005-12-05",
+        "reason": "No matching canonical ISIN found in Bhavcopy-derived security_master"
+      }
+    },
+    {
+      "exception_kind": "SYMBOLCHANGE_UNMATCHED_IN_SECURITY_MASTER",
+      "source_name": "NSE_SYMBOLCHANGE",
+      "logical_date": "2005-12-06",
+      "symbol": "CENBNK->CENTBOP",
+      "series": null,
+      "reported_isin": null,
+      "company_name": "Centurion Bank of Punjab Limited",
+      "resolution_status": "UNRESOLVED",
+      "details": {
+        "old_symbol": "CENBNK",
+        "new_symbol": "CENTBOP",
+        "effective_date": "2005-12-06",
+        "reason": "No matching canonical ISIN found in Bhavcopy-derived security_master"
+      }
+    },
+    {
+      "exception_kind": "SYMBOLCHANGE_UNMATCHED_IN_SECURITY_MASTER",
+      "source_name": "NSE_SYMBOLCHANGE",
+      "logical_date": "2005-12-07",
+      "symbol": "INDRAYON->ABIRLANUVO",
+      "series": null,
+      "reported_isin": null,
+      "company_name": "Aditya Birla Nuvo Limited",
+      "resolution_status": "UNRESOLVED",
+      "details": {
+        "old_symbol": "INDRAYON",
+        "new_symbol": "ABIRLANUVO",
+        "effective_date": "2005-12-07",
+        "reason": "No matching canonical ISIN found in Bhavcopy-derived security_master"
+      }
+    },
+    {
+      "exception_kind": "SYMBOLCHANGE_UNMATCHED_IN_SECURITY_MASTER",
+      "source_name": "NSE_SYMBOLCHANGE",
+      "logical_date": "2005-12-22",
+      "symbol": "NAGREKAEXP->NAGREEKA",
+      "series": null,
+      "reported_isin": null,
+      "company_name": "Nagreeka Exports Limited",
+      "resolution_status": "UNRESOLVED",
+      "details": {
+        "old_symbol": "NAGREKAEXP",
+        "new_symbol": "NAGREEKA",
+        "effective_date": "2005-12-22",
+        "reason": "No matching canonical ISIN found in Bhavcopy-derived security_master"
+      }
+    },
+    {
+      "exception_kind": "SYMBOLCHANGE_AMBIGUOUS",
+      "source_name": "NSE_SYMBOLCHANGE",
+      "logical_date": "2006-01-04",
+      "symbol": "JBMAUTOCOM->JBMA",
+      "series": null,
+      "reported_isin": null,
+      "company_name": "JBM Auto Limited",
+      "resolution_status": "AMBIGUOUS",
+      "details": {
+        "old_isins": [],
+        "new_isins": [
+          "INE927D01028",
+          "INE927D01044",
+          "INE927D01051"
+        ],
+        "effective_date": "2006-01-04"
+      }
+    },
+    {
+      "exception_kind": "SYMBOLCHANGE_UNMATCHED_IN_SECURITY_MASTER",
+      "source_name": "NSE_SYMBOLCHANGE",
+      "logical_date": "2006-01-27",
+      "symbol": "ANSALPROP->ANSALINFRA",
+      "series": null,
+      "reported_isin": null,
+      "company_name": "Ansal Properties & Infrastructure Limited",
+      "resolution_status": "UNRESOLVED",
+      "details": {
+        "old_symbol": "ANSALPROP",
+        "new_symbol": "ANSALINFRA",
+        "effective_date": "2006-01-27",
+        "reason": "No matching canonical ISIN found in Bhavcopy-derived security_master"
+      }
+    },
+    {
+      "exception_kind": "SYMBOLCHANGE_UNMATCHED_IN_SECURITY_MASTER",
+      "source_name": "NSE_SYMBOLCHANGE",
+      "logical_date": "2006-02-10",
+      "symbol": "KALYANBRAK->BOSCHCHASY",
+      "series": null,
+      "reported_isin": null,
+      "company_name": "Bosch Chassis Systems India Limited",
+      "resolution_status": "UNRESOLVED",
+      "details": {
+        "old_symbol": "KALYANBRAK",
+        "new_symbol": "BOSCHCHASY",
+        "effective_date": "2006-02-10",
+        "reason": "No matching canonical ISIN found in Bhavcopy-derived security_master"
+      }
+    },
+    {
+      "exception_kind": "SYMBOLCHANGE_UNMATCHED_IN_SECURITY_MASTER",
+      "source_name": "NSE_SYMBOLCHANGE",
+      "logical_date": "2006-02-21",
+      "symbol": "KECINTL->KECINFRA",
+      "series": null,
+      "reported_isin": null,
+      "company_name": "Summit Securities Limited",
+      "resolution_status": "UNRESOLVED",
+      "details": {
+        "old_symbol": "KECINTL",
+        "new_symbol": "KECINFRA",
+        "effective_date": "2006-02-21",
+        "reason": "No matching canonical ISIN found in Bhavcopy-derived security_master"
+      }
+    },
+    {
+      "exception_kind": "SYMBOLCHANGE_UNMATCHED_IN_SECURITY_MASTER",
+      "source_name": "NSE_SYMBOLCHANGE",
+      "logical_date": "2006-02-24",
+      "symbol": "GTNTEXT->GTNIND",
+      "series": null,
+      "reported_isin": null,
+      "company_name": "GTN Industries Limited",
+      "resolution_status": "UNRESOLVED",
+      "details": {
+        "old_symbol": "GTNTEXT",
+        "new_symbol": "GTNIND",
+        "effective_date": "2006-02-24",
+        "reason": "No matching canonical ISIN found in Bhavcopy-derived security_master"
+      }
+    },
+    {
+      "exception_kind": "SYMBOLCHANGE_UNMATCHED_IN_SECURITY_MASTER",
+      "source_name": "NSE_SYMBOLCHANGE",
+      "logical_date": "2006-04-04",
+      "symbol": "AMTREXAPPL->HITACHIHOM",
+      "series": null,
+      "reported_isin": null,
+      "company_name": "Johnson Controls - Hitachi Air Conditioning India Limited",
+      "resolution_status": "UNRESOLVED",
+      "details": {
+        "old_symbol": "AMTREXAPPL",
+        "new_symbol": "HITACHIHOM",
+        "effective_date": "2006-04-04",
+        "reason": "No matching canonical ISIN found in Bhavcopy-derived security_master"
+      }
+    },
+    {
+      "exception_kind": "SYMBOLCHANGE_UNMATCHED_IN_SECURITY_MASTER",
+      "source_name": "NSE_SYMBOLCHANGE",
+      "logical_date": "2006-04-04",
+      "symbol": "ARHAMFISCL->COLORCHIPS",
+      "series": null,
+      "reported_isin": null,
+      "company_name": "Adroit Infotech Limited",
+      "resolution_status": "UNRESOLVED",
+      "details": {
+        "old_symbol": "ARHAMFISCL",
+        "new_symbol": "COLORCHIPS",
+        "effective_date": "2006-04-04",
+        "reason": "No matching canonical ISIN found in Bhavcopy-derived security_master"
+      }
+    },
+    {
+      "exception_kind": "SYMBOLCHANGE_UNMATCHED_IN_SECURITY_MASTER",
+      "source_name": "NSE_SYMBOLCHANGE",
+      "logical_date": "2006-04-04",
+      "symbol": "HERDILCHEM->SCHENHERD",
+      "series": null,
+      "reported_isin": null,
+      "company_name": "SI Group - India Limited",
+      "resolution_status": "UNRESOLVED",
+      "details": {
+        "old_symbol": "HERDILCHEM",
+        "new_symbol": "SCHENHERD",
+        "effective_date": "2006-04-04",
+        "reason": "No matching canonical ISIN found in Bhavcopy-derived security_master"
+      }
+    },
+    {
+      "exception_kind": "SYMBOLCHANGE_UNMATCHED_IN_SECURITY_MASTER",
+      "source_name": "NSE_SYMBOLCHANGE",
+      "logical_date": "2006-04-04",
+      "symbol": "RPGTELECOM->RPGCABLES",
+      "series": null,
+      "reported_isin": null,
+      "company_name": "RPG Cables Limited",
+      "resolution_status": "UNRESOLVED",
+      "details": {
+        "old_symbol": "RPGTELECOM",
+        "new_symbol": "RPGCABLES",
+        "effective_date": "2006-04-04",
+        "reason": "No matching canonical ISIN found in Bhavcopy-derived security_master"
+      }
+    },
+    {
+      "exception_kind": "SYMBOLCHANGE_UNMATCHED_IN_SECURITY_MASTER",
+      "source_name": "NSE_SYMBOLCHANGE",
+      "logical_date": "2006-04-28",
+      "symbol": "GMRVASAVI->GMRINDSTRS",
+      "series": null,
+      "reported_isin": null,
+      "company_name": "GMR Industries Limited",
+      "resolution_status": "UNRESOLVED",
+      "details": {
+        "old_symbol": "GMRVASAVI",
+        "new_symbol": "GMRINDSTRS",
+        "effective_date": "2006-04-28",
+        "reason": "No matching canonical ISIN found in Bhavcopy-derived security_master"
+      }
+    },
+    {
+      "exception_kind": "SYMBOLCHANGE_UNMATCHED_IN_SECURITY_MASTER",
+      "source_name": "NSE_SYMBOLCHANGE",
+      "logical_date": "2006-06-01",
+      "symbol": "CHOLAINV->CHOLADBS",
+      "series": null,
+      "reported_isin": null,
+      "company_name": "Cholamandalam Investment and Finance Company Limited",
+      "resolution_status": "UNRESOLVED",
+      "details": {
+        "old_symbol": "CHOLAINV",
+        "new_symbol": "CHOLADBS",
+        "effective_date": "2006-06-01",
+        "reason": "No matching canonical ISIN found in Bhavcopy-derived security_master"
+      }
+    },
+    {
+      "exception_kind": "SYMBOLCHANGE_UNMATCHED_IN_SECURITY_MASTER",
+      "source_name": "NSE_SYMBOLCHANGE",
+      "logical_date": "2006-07-17",
+      "symbol": "SCANDENT->CAMBRIDGE",
+      "series": null,
+      "reported_isin": null,
+      "company_name": "Xchanging Solutions Limited",
+      "resolution_status": "UNRESOLVED",
+      "details": {
+        "old_symbol": "SCANDENT",
+        "new_symbol": "CAMBRIDGE",
+        "effective_date": "2006-07-17",
+        "reason": "No matching canonical ISIN found in Bhavcopy-derived security_master"
+      }
+    },
+    {
+      "exception_kind": "SYMBOLCHANGE_UNMATCHED_IN_SECURITY_MASTER",
+      "source_name": "NSE_SYMBOLCHANGE",
+      "logical_date": "2006-09-01",
+      "symbol": "WYETHLEDE->WYETH",
+      "series": null,
+      "reported_isin": null,
+      "company_name": "Wyeth Limited",
+      "resolution_status": "UNRESOLVED",
+      "details": {
+        "old_symbol": "WYETHLEDE",
+        "new_symbol": "WYETH",
+        "effective_date": "2006-09-01",
+        "reason": "No matching canonical ISIN found in Bhavcopy-derived security_master"
+      }
+    },
+    {
+      "exception_kind": "SYMBOLCHANGE_UNMATCHED_IN_SECURITY_MASTER",
+      "source_name": "NSE_SYMBOLCHANGE",
+      "logical_date": "2006-09-12",
+      "symbol": "BAGYAMETAL->BHAGYNAGAR",
+      "series": null,
+      "reported_isin": null,
+      "company_name": "Bhagyanagar India Limited",
+      "resolution_status": "UNRESOLVED",
+      "details": {
+        "old_symbol": "BAGYAMETAL",
+        "new_symbol": "BHAGYNAGAR",
+        "effective_date": "2006-09-12",
+        "reason": "No matching canonical ISIN found in Bhavcopy-derived security_master"
+      }
+    },
+    {
+      "exception_kind": "SYMBOLCHANGE_UNMATCHED_IN_SECURITY_MASTER",
+      "source_name": "NSE_SYMBOLCHANGE",
+      "logical_date": "2006-09-20",
+      "symbol": "AZTEC->AZTECSOFT",
+      "series": null,
+      "reported_isin": null,
+      "company_name": "Aztecsoft Limited",
+      "resolution_status": "UNRESOLVED",
+      "details": {
+        "old_symbol": "AZTEC",
+        "new_symbol": "AZTECSOFT",
+        "effective_date": "2006-09-20",
+        "reason": "No matching canonical ISIN found in Bhavcopy-derived security_master"
+      }
+    },
+    {
+      "exception_kind": "SYMBOLCHANGE_AMBIGUOUS",
+      "source_name": "NSE_SYMBOLCHANGE",
+      "logical_date": "2006-09-29",
+      "symbol": "ELECONENGG->ELECON",
+      "series": null,
+      "reported_isin": null,
+      "company_name": "Elecon Engineering Company Limited",
+      "resolution_status": "AMBIGUOUS",
+      "details": {
+        "old_isins": [],
+        "new_isins": [
+          "INE205B01023",
+          "INE205B01031"
+        ],
+        "effective_date": "2006-09-29"
+      }
+    },
+    {
+      "exception_kind": "SYMBOLCHANGE_AMBIGUOUS",
+      "source_name": "NSE_SYMBOLCHANGE",
+      "logical_date": "2006-10-11",
+      "symbol": "MAHAVIRSPG->VTL",
+      "series": null,
+      "reported_isin": null,
+      "company_name": "Vardhman Textiles Limited",
+      "resolution_status": "AMBIGUOUS",
+      "details": {
+        "old_isins": [],
+        "new_isins": [
+          "INE825A01012",
+          "INE825A01020"
+        ],
+        "effective_date": "2006-10-11"
+      }
+    },
+    {
+      "exception_kind": "SYMBOLCHANGE_AMBIGUOUS",
+      "source_name": "NSE_SYMBOLCHANGE",
+      "logical_date": "2006-11-21",
+      "symbol": "BARATBIJLE->BBL",
+      "series": null,
+      "reported_isin": null,
+      "company_name": "Bharat Bijlee Limited",
+      "resolution_status": "AMBIGUOUS",
+      "details": {
+        "old_isins": [],
+        "new_isins": [
+          "INE464A01028",
+          "INE464A01036"
+        ],
+        "effective_date": "2006-11-21"
+      }
+    },
+    {
+      "exception_kind": "SYMBOLCHANGE_UNMATCHED_IN_SECURITY_MASTER",
+      "source_name": "NSE_SYMBOLCHANGE",
+      "logical_date": "2006-11-27",
+      "symbol": "AFTEKINFO->AFTEK",
+      "series": null,
+      "reported_isin": null,
+      "company_name": "Aftek Limited",
+      "resolution_status": "UNRESOLVED",
+      "details": {
+        "old_symbol": "AFTEKINFO",
+        "new_symbol": "AFTEK",
+        "effective_date": "2006-11-27",
+        "reason": "No matching canonical ISIN found in Bhavcopy-derived security_master"
+      }
+    },
+    {
+      "exception_kind": "SYMBOLCHANGE_UNMATCHED_IN_SECURITY_MASTER",
+      "source_name": "NSE_SYMBOLCHANGE",
+      "logical_date": "2006-11-28",
+      "symbol": "SCHENHERD->SIGROUPIND",
+      "series": null,
+      "reported_isin": null,
+      "company_name": "SI Group - India Limited",
+      "resolution_status": "UNRESOLVED",
+      "details": {
+        "old_symbol": "SCHENHERD",
+        "new_symbol": "SIGROUPIND",
+        "effective_date": "2006-11-28",
+        "reason": "No matching canonical ISIN found in Bhavcopy-derived security_master"
+      }
+    },
+    {
+      "exception_kind": "SYMBOLCHANGE_UNMATCHED_IN_SECURITY_MASTER",
+      "source_name": "NSE_SYMBOLCHANGE",
+      "logical_date": "2006-12-05",
+      "symbol": "SAELTD->RPGTLTD",
+      "series": null,
+      "reported_isin": null,
+      "company_name": "RPG Transmission Limited",
+      "resolution_status": "UNRESOLVED",
+      "details": {
+        "old_symbol": "SAELTD",
+        "new_symbol": "RPGTLTD",
+        "effective_date": "2006-12-05",
+        "reason": "No matching canonical ISIN found in Bhavcopy-derived security_master"
+      }
+    },
+    {
+      "exception_kind": "SYMBOLCHANGE_UNMATCHED_IN_SECURITY_MASTER",
+      "source_name": "NSE_SYMBOLCHANGE",
+      "logical_date": "2006-12-05",
+      "symbol": "SEARLEIND->RPGLS",
+      "series": null,
+      "reported_isin": null,
+      "company_name": "Brabourne Enterprises Limited",
+      "resolution_status": "UNRESOLVED",
+      "details": {
+        "old_symbol": "SEARLEIND",
+        "new_symbol": "RPGLS",
+        "effective_date": "2006-12-05",
+        "reason": "No matching canonical ISIN found in Bhavcopy-derived security_master"
+      }
+    },
+    {
+      "exception_kind": "SYMBOLCHANGE_UNMATCHED_IN_SECURITY_MASTER",
+      "source_name": "NSE_SYMBOLCHANGE",
+      "logical_date": "2006-12-27",
+      "symbol": "SHARYANRES->SHARRESLTD",
+      "series": null,
+      "reported_isin": null,
+      "company_name": "Crest Ventures Limited",
+      "resolution_status": "UNRESOLVED",
+      "details": {
+        "old_symbol": "SHARYANRES",
+        "new_symbol": "SHARRESLTD",
+        "effective_date": "2006-12-27",
+        "reason": "No matching canonical ISIN found in Bhavcopy-derived security_master"
+      }
+    },
+    {
+      "exception_kind": "SYMBOLCHANGE_UNMATCHED_IN_SECURITY_MASTER",
+      "source_name": "NSE_SYMBOLCHANGE",
+      "logical_date": "2007-01-02",
+      "symbol": "KESARENTER->KESARENT",
+      "series": null,
+      "reported_isin": null,
+      "company_name": "Kesar Enterprises Limited",
+      "resolution_status": "UNRESOLVED",
+      "details": {
+        "old_symbol": "KESARENTER",
+        "new_symbol": "KESARENT",
+        "effective_date": "2007-01-02",
+        "reason": "No matching canonical ISIN found in Bhavcopy-derived security_master"
+      }
+    },
+    {
+      "exception_kind": "SYMBOLCHANGE_AMBIGUOUS",
+      "source_name": "NSE_SYMBOLCHANGE",
+      "logical_date": "2007-02-28",
+      "symbol": "ZEETELE->ZEEL",
+      "series": null,
+      "reported_isin": null,
+      "company_name": "Zee Entertainment Enterprises Limited",
+      "resolution_status": "AMBIGUOUS",
+      "details": {
+        "old_isins": [],
+        "new_isins": [
+          "INE256A01028",
+          "INE256A04022"
+        ],
+        "effective_date": "2007-02-28"
+      }
+    },
+    {
+      "exception_kind": "SYMBOLCHANGE_UNMATCHED_IN_SECURITY_MASTER",
+      "source_name": "NSE_SYMBOLCHANGE",
+      "logical_date": "2007-03-02",
+      "symbol": "HIMADCHEM->HCIL",
+      "series": null,
+      "reported_isin": null,
+      "company_name": "Himadri Speciality Chemical Limited",
+      "resolution_status": "UNRESOLVED",
+      "details": {
+        "old_symbol": "HIMADCHEM",
+        "new_symbol": "HCIL",
+        "effective_date": "2007-03-02",
+        "reason": "No matching canonical ISIN found in Bhavcopy-derived security_master"
+      }
+    },
+    {
+      "exception_kind": "SYMBOLCHANGE_UNMATCHED_IN_SECURITY_MASTER",
+      "source_name": "NSE_SYMBOLCHANGE",
+      "logical_date": "2007-04-12",
+      "symbol": "MADRASALMN->MALCO",
+      "series": null,
+      "reported_isin": null,
+      "company_name": "The Madras Aluminium Company Limited",
+      "resolution_status": "UNRESOLVED",
+      "details": {
+        "old_symbol": "MADRASALMN",
+        "new_symbol": "MALCO",
+        "effective_date": "2007-04-12",
+        "reason": "No matching canonical ISIN found in Bhavcopy-derived security_master"
+      }
+    },
+    {
+      "exception_kind": "SYMBOLCHANGE_UNMATCHED_IN_SECURITY_MASTER",
+      "source_name": "NSE_SYMBOLCHANGE",
+      "logical_date": "2007-04-25",
+      "symbol": "INDUJENERT->ENTEGRA",
+      "series": null,
+      "reported_isin": null,
+      "company_name": "Entegra Limited",
+      "resolution_status": "UNRESOLVED",
+      "details": {
+        "old_symbol": "INDUJENERT",
+        "new_symbol": "ENTEGRA",
+        "effective_date": "2007-04-25",
+        "reason": "No matching canonical ISIN found in Bhavcopy-derived security_master"
+      }
+    },
+    {
+      "exception_kind": "SYMBOLCHANGE_UNMATCHED_IN_SECURITY_MASTER",
+      "source_name": "NSE_SYMBOLCHANGE",
+      "logical_date": "2007-05-17",
+      "symbol": "CHETNADCEM->CHETTINAD",
+      "series": null,
+      "reported_isin": null,
+      "company_name": "Chettinad Cement Corporation Limited",
+      "resolution_status": "UNRESOLVED",
+      "details": {
+        "old_symbol": "CHETNADCEM",
+        "new_symbol": "CHETTINAD",
+        "effective_date": "2007-05-17",
+        "reason": "No matching canonical ISIN found in Bhavcopy-derived security_master"
+      }
+    },
+    {
+      "exception_kind": "SYMBOLCHANGE_UNMATCHED_IN_SECURITY_MASTER",
+      "source_name": "NSE_SYMBOLCHANGE",
+      "logical_date": "2007-06-04",
+      "symbol": "GUJAPOLEQP->GUJAPOLIND",
+      "series": null,
+      "reported_isin": null,
+      "company_name": "Gujarat Apollo Industries Limited",
+      "resolution_status": "UNRESOLVED",
+      "details": {
+        "old_symbol": "GUJAPOLEQP",
+        "new_symbol": "GUJAPOLIND",
+        "effective_date": "2007-06-04",
+        "reason": "No matching canonical ISIN found in Bhavcopy-derived security_master"
+      }
+    },
+    {
+      "exception_kind": "SYMBOLCHANGE_UNMATCHED_IN_SECURITY_MASTER",
+      "source_name": "NSE_SYMBOLCHANGE",
+      "logical_date": "2007-06-06",
+      "symbol": "BIRLAYAMAH->BIRLAPOWER",
+      "series": null,
+      "reported_isin": null,
+      "company_name": "Birla Power Solutions Limited",
+      "resolution_status": "UNRESOLVED",
+      "details": {
+        "old_symbol": "BIRLAYAMAH",
+        "new_symbol": "BIRLAPOWER",
+        "effective_date": "2007-06-06",
+        "reason": "No matching canonical ISIN found in Bhavcopy-derived security_master"
+      }
+    },
+    {
+      "exception_kind": "SYMBOLCHANGE_AMBIGUOUS",
+      "source_name": "NSE_SYMBOLCHANGE",
+      "logical_date": "2007-08-10",
+      "symbol": "BALASPONGE->JAIBALAJI",
+      "series": null,
+      "reported_isin": null,
+      "company_name": "Jai Balaji Industries Limited",
+      "resolution_status": "AMBIGUOUS",
+      "details": {
+        "old_isins": [],
+        "new_isins": [
+          "INE091G01018",
+          "INE091G01026"
+        ],
+        "effective_date": "2007-08-10"
+      }
+    },
+    {
+      "exception_kind": "SYMBOLCHANGE_UNMATCHED_IN_SECURITY_MASTER",
+      "source_name": "NSE_SYMBOLCHANGE",
+      "logical_date": "2007-08-28",
+      "symbol": "LANCOIND->LANCOIN",
+      "series": null,
+      "reported_isin": null,
+      "company_name": "Srikalahasthi Pipes Limited",
+      "resolution_status": "UNRESOLVED",
+      "details": {
+        "old_symbol": "LANCOIND",
+        "new_symbol": "LANCOIN",
+        "effective_date": "2007-08-28",
+        "reason": "No matching canonical ISIN found in Bhavcopy-derived security_master"
+      }
+    },
+    {
+      "exception_kind": "SYMBOLCHANGE_UNMATCHED_IN_SECURITY_MASTER",
+      "source_name": "NSE_SYMBOLCHANGE",
+      "logical_date": "2007-11-01",
+      "symbol": "NAHAREXPOT->NAHARINVST",
+      "series": null,
+      "reported_isin": null,
+      "company_name": "Nahar Poly Films Limited",
+      "resolution_status": "UNRESOLVED",
+      "details": {
+        "old_symbol": "NAHAREXPOT",
+        "new_symbol": "NAHARINVST",
+        "effective_date": "2007-11-01",
+        "reason": "No matching canonical ISIN found in Bhavcopy-derived security_master"
+      }
+    },
+    {
+      "exception_kind": "SYMBOLCHANGE_UNMATCHED_IN_SECURITY_MASTER",
+      "source_name": "NSE_SYMBOLCHANGE",
+      "logical_date": "2007-11-05",
+      "symbol": "EMERCK->MERCK",
+      "series": null,
+      "reported_isin": null,
+      "company_name": "Procter & Gamble Health Limited",
+      "resolution_status": "UNRESOLVED",
+      "details": {
+        "old_symbol": "EMERCK",
+        "new_symbol": "MERCK",
+        "effective_date": "2007-11-05",
+        "reason": "No matching canonical ISIN found in Bhavcopy-derived security_master"
+      }
+    },
+    {
+      "exception_kind": "SYMBOLCHANGE_UNMATCHED_IN_SECURITY_MASTER",
+      "source_name": "NSE_SYMBOLCHANGE",
+      "logical_date": "2007-11-08",
+      "symbol": "IDLCHEM->GULFOILCOR",
+      "series": null,
+      "reported_isin": null,
+      "company_name": "Gulf Oil Corporation Limited",
+      "resolution_status": "UNRESOLVED",
+      "details": {
+        "old_symbol": "IDLCHEM",
+        "new_symbol": "GULFOILCOR",
+        "effective_date": "2007-11-08",
+        "reason": "No matching canonical ISIN found in Bhavcopy-derived security_master"
+      }
+    },
+    {
+      "exception_kind": "SYMBOLCHANGE_UNMATCHED_IN_SECURITY_MASTER",
+      "source_name": "NSE_SYMBOLCHANGE",
+      "logical_date": "2007-11-19",
+      "symbol": "PARADYNE->GLODYNE",
+      "series": null,
+      "reported_isin": null,
+      "company_name": "Glodyne Technoserve Limited",
+      "resolution_status": "UNRESOLVED",
+      "details": {
+        "old_symbol": "PARADYNE",
+        "new_symbol": "GLODYNE",
+        "effective_date": "2007-11-19",
+        "reason": "No matching canonical ISIN found in Bhavcopy-derived security_master"
+      }
+    },
+    {
+      "exception_kind": "SYMBOLCHANGE_UNMATCHED_IN_SECURITY_MASTER",
+      "source_name": "NSE_SYMBOLCHANGE",
+      "logical_date": "2007-11-29",
+      "symbol": "HINDUJATMT->HINDUJAVEN",
+      "series": null,
+      "reported_isin": null,
+      "company_name": "NXTDIGITAL LIMITED",
+      "resolution_status": "UNRESOLVED",
+      "details": {
+        "old_symbol": "HINDUJATMT",
+        "new_symbol": "HINDUJAVEN",
+        "effective_date": "2007-11-29",
+        "reason": "No matching canonical ISIN found in Bhavcopy-derived security_master"
+      }
+    },
+    {
+      "exception_kind": "SYMBOLCHANGE_UNMATCHED_IN_SECURITY_MASTER",
+      "source_name": "NSE_SYMBOLCHANGE",
+      "logical_date": "2007-12-17",
+      "symbol": "STROPTICAL->STRTECH",
+      "series": null,
+      "reported_isin": null,
+      "company_name": "Sterlite Technologies Limited",
+      "resolution_status": "UNRESOLVED",
+      "details": {
+        "old_symbol": "STROPTICAL",
+        "new_symbol": "STRTECH",
+        "effective_date": "2007-12-17",
+        "reason": "No matching canonical ISIN found in Bhavcopy-derived security_master"
+      }
+    },
+    {
+      "exception_kind": "SYMBOLCHANGE_UNMATCHED_IN_SECURITY_MASTER",
+      "source_name": "NSE_SYMBOLCHANGE",
+      "logical_date": "2008-02-15",
+      "symbol": "SUPREMYARN->SUPREMETEX",
+      "series": null,
+      "reported_isin": null,
+      "company_name": "Supreme Tex Mart Limited",
+      "resolution_status": "UNRESOLVED",
+      "details": {
+        "old_symbol": "SUPREMYARN",
+        "new_symbol": "SUPREMETEX",
+        "effective_date": "2008-02-15",
+        "reason": "No matching canonical ISIN found in Bhavcopy-derived security_master"
+      }
+    },
+    {
+      "exception_kind": "SYMBOLCHANGE_UNMATCHED_IN_SECURITY_MASTER",
+      "source_name": "NSE_SYMBOLCHANGE",
+      "logical_date": "2008-02-18",
+      "symbol": "IOLB->IOLN",
+      "series": null,
+      "reported_isin": null,
+      "company_name": "IOL Netcom Limited",
+      "resolution_status": "UNRESOLVED",
+      "details": {
+        "old_symbol": "IOLB",
+        "new_symbol": "IOLN",
+        "effective_date": "2008-02-18",
+        "reason": "No matching canonical ISIN found in Bhavcopy-derived security_master"
+      }
+    }
+  ]
+}

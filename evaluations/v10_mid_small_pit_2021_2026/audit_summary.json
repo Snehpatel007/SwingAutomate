@@ -1,0 +1,29 @@
+{
+  "system_version": "V10_PIT_MCAP_2STRAT_REGIME",
+  "strategies_included": [
+    "POLE_AND_FLAG",
+    "CONVENTIONAL_CONSOLIDATION"
+  ],
+  "yearly_min_mcap_floors_cr": {
+    "2021": 1000.0,
+    "2022": 2000.0,
+    "2023": 3000.0,
+    "2024": 4000.0,
+    "2025": 5000.0,
+    "2026": 6000.0
+  },
+  "max_market_cap_cr": null,
+  "allowed_sebi_tiers": [
+    "MIDCAP",
+    "SMALLCAP"
+  ],
+  "reconciliation": {
+    "passed": true,
+    "mismatches": 0,
+    "trades_csv_rows": 162,
+    "tranche_csv_rows": 220,
+    "pit_mcap_violations": [],
+    "downtrend_violations": 0
+  },
+  "hf_db_path": "evaluations/historical_foundation_2019_2026.db"
+}

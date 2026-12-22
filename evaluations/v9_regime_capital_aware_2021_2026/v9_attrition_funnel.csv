@@ -1,0 +1,6 @@
+Strategy,Raw Deduped Signals,Pass Universe,Pass Chartink Scanner,Skipped Index Downtrend,Skipped Uptrend/Strict Quality+M5,Skipped Sideways Cooldown,Blocked Portfolio/Cash/Slot Cap,Final V9 Executed Trades,Executed via V9 M5 G6/G7 Relaxation
+VCP,560,492,10,0,0,0,0,2,0
+POLE_AND_FLAG,1830,1662,471,0,0,0,0,81,9
+IPO_BASE,515,491,38,0,0,0,0,0,0
+FLAT_BASE_SHELF,2695,1628,509,0,0,0,3,75,10
+CONVENTIONAL_CONSOLIDATION,20498,17192,1085,0,0,0,16,109,46

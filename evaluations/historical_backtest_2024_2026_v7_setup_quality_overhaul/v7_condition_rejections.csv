@@ -1,0 +1,60 @@
+Strategy,Condition Code,Description,Rejected (All V7 Signals),Rejected (Chartink Passed Signals),Previously Executed V6 Trades Blocked
+VCP,V7_INITIAL_SL_GT_8PCT,Initial SL% <= 8.00% at actual sim_entry (Option 1A),191,6,2
+VCP,V7_OP_CIRCUIT_DOWNGRADE,No downward circuit-band change in trailing 45 sessions,47,4,1
+VCP,V7_OP_LOW_DELIVERY_COMBO,Delivery < 42% paired with wick rejection / circuit downgrade / whipsaw,54,3,2
+VCP,V7_OP_CHRONIC_WHIPSAW,No chronic volatility/whipsaw in trailing 60 sessions,98,2,0
+VCP,V7_ANTISHOCK_BAR_RNG_GT_12PCT,Max (High-Low)/Close (15d ending D-1) <= 12.00%,78,2,2
+VCP,V7_ANTISHOCK_DROP_LT_NEG5_5PCT,Min 1d return (15d ending D-1) >= -5.50%,78,2,1
+VCP,V7_UPPER_WICK_REPEATED_4PLUS,< 4 qualifying upper-wick rejection candles in 10d near high,23,2,2
+VCP,V7_RANGE10_GT_11_5PCT,10-day range contraction <= 11.50%,106,1,0
+VCP,V7_RANGE5_GT_8PCT,5-day range contraction <= 8.00%,75,1,0
+VCP,V7_ATR5_GT_ATR14,Wilder ATR(5) / ATR(14) <= 1.00,61,0,0
+VCP,V7_BREAKOUT_PROXIMITY_GT_4_5PCT,Breakout proximity <= 4.50% vs 10d consolidation high,54,0,0
+VCP,V7_UPPER_WICK_SINGLE_GT_4PCT,No single upper wick > 4.00% near 10d high (ending D-1),32,0,0
+POLE_AND_FLAG,V7_INITIAL_SL_GT_8PCT,Initial SL% <= 8.00% at actual sim_entry (Option 1A),809,229,25
+POLE_AND_FLAG,V7_OP_CHRONIC_WHIPSAW,No chronic volatility/whipsaw in trailing 60 sessions,365,66,5
+POLE_AND_FLAG,V7_OP_CIRCUIT_DOWNGRADE,No downward circuit-band change in trailing 45 sessions,193,52,6
+POLE_AND_FLAG,V7_OP_LOW_DELIVERY_COMBO,Delivery < 42% paired with wick rejection / circuit downgrade / whipsaw,203,47,8
+POLE_AND_FLAG,V7_ATR5_GT_ATR14,Wilder ATR(5) / ATR(14) <= 1.00,246,46,7
+POLE_AND_FLAG,V7_UPPER_WICK_REPEATED_4PLUS,< 4 qualifying upper-wick rejection candles in 10d near high,121,42,4
+POLE_AND_FLAG,V7_BREAKOUT_PROXIMITY_GT_4_5PCT,Breakout proximity <= 4.50% vs 10d consolidation high,193,39,0
+POLE_AND_FLAG,V7_RANGE5_GT_8PCT,5-day range contraction <= 8.00%,293,35,3
+POLE_AND_FLAG,V7_UPPER_WICK_SINGLE_GT_4PCT,No single upper wick > 4.00% near 10d high (ending D-1),104,19,1
+POLE_AND_FLAG,V7_ANTISHOCK_DROP_LT_NEG5_5PCT,Min 1d return (15d ending D-1) >= -5.50%,115,18,0
+POLE_AND_FLAG,V7_ANTISHOCK_BAR_RNG_GT_12PCT,Max (High-Low)/Close (15d ending D-1) <= 12.00%,76,8,0
+POLE_AND_FLAG,V7_RANGE10_GT_11_5PCT,10-day range contraction <= 11.50%,218,0,0
+IPO_BASE,V7_INITIAL_SL_GT_8PCT,Initial SL% <= 8.00% at actual sim_entry (Option 1A),174,13,0
+IPO_BASE,V7_RANGE5_GT_8PCT,5-day range contraction <= 8.00%,219,12,0
+IPO_BASE,V7_RANGE10_GT_11_5PCT,10-day range contraction <= 11.50%,215,12,0
+IPO_BASE,V7_ATR5_GT_ATR14,Wilder ATR(5) / ATR(14) <= 1.00,179,8,0
+IPO_BASE,V7_OP_CHRONIC_WHIPSAW,No chronic volatility/whipsaw in trailing 60 sessions,142,6,0
+IPO_BASE,V7_ANTISHOCK_BAR_RNG_GT_12PCT,Max (High-Low)/Close (15d ending D-1) <= 12.00%,86,4,0
+IPO_BASE,V7_OP_LOW_DELIVERY_COMBO,Delivery < 42% paired with wick rejection / circuit downgrade / whipsaw,59,4,0
+IPO_BASE,V7_UPPER_WICK_SINGLE_GT_4PCT,No single upper wick > 4.00% near 10d high (ending D-1),45,4,0
+IPO_BASE,V7_BREAKOUT_PROXIMITY_GT_4_5PCT,Breakout proximity <= 4.50% vs 10d consolidation high,26,1,0
+IPO_BASE,V7_ANTISHOCK_DROP_LT_NEG5_5PCT,Min 1d return (15d ending D-1) >= -5.50%,60,0,0
+IPO_BASE,V7_OP_CIRCUIT_DOWNGRADE,No downward circuit-band change in trailing 45 sessions,46,0,0
+IPO_BASE,V7_UPPER_WICK_REPEATED_4PLUS,< 4 qualifying upper-wick rejection candles in 10d near high,3,0,0
+FLAT_BASE_SHELF,V7_ATR5_GT_ATR14,Wilder ATR(5) / ATR(14) <= 1.00,543,134,12
+FLAT_BASE_SHELF,V7_INITIAL_SL_GT_8PCT,Initial SL% <= 8.00% at actual sim_entry (Option 1A),405,118,8
+FLAT_BASE_SHELF,V7_OP_CIRCUIT_DOWNGRADE,No downward circuit-band change in trailing 45 sessions,219,67,8
+FLAT_BASE_SHELF,V7_UPPER_WICK_REPEATED_4PLUS,< 4 qualifying upper-wick rejection candles in 10d near high,195,66,4
+FLAT_BASE_SHELF,V7_OP_LOW_DELIVERY_COMBO,Delivery < 42% paired with wick rejection / circuit downgrade / whipsaw,115,33,4
+FLAT_BASE_SHELF,V7_OP_CHRONIC_WHIPSAW,No chronic volatility/whipsaw in trailing 60 sessions,101,31,2
+FLAT_BASE_SHELF,V7_UPPER_WICK_SINGLE_GT_4PCT,No single upper wick > 4.00% near 10d high (ending D-1),53,15,1
+FLAT_BASE_SHELF,V7_BREAKOUT_PROXIMITY_GT_4_5PCT,Breakout proximity <= 4.50% vs 10d consolidation high,44,14,0
+FLAT_BASE_SHELF,V7_ANTISHOCK_BAR_RNG_GT_12PCT,Max (High-Low)/Close (15d ending D-1) <= 12.00%,40,8,0
+FLAT_BASE_SHELF,V7_RANGE10_GT_11_5PCT,10-day range contraction <= 11.50%,196,4,0
+FLAT_BASE_SHELF,V7_ANTISHOCK_DROP_LT_NEG5_5PCT,Min 1d return (15d ending D-1) >= -5.50%,31,4,0
+CONVENTIONAL_CONSOLIDATION,V7_INITIAL_SL_GT_8PCT,Initial SL% <= 8.00% at actual sim_entry (Option 1A),12138,622,12
+CONVENTIONAL_CONSOLIDATION,V7_ATR5_GT_ATR14,Wilder ATR(5) / ATR(14) <= 1.00,7809,234,8
+CONVENTIONAL_CONSOLIDATION,V7_RANGE5_GT_8PCT,5-day range contraction <= 8.00%,7672,142,1
+CONVENTIONAL_CONSOLIDATION,V7_OP_CHRONIC_WHIPSAW,No chronic volatility/whipsaw in trailing 60 sessions,4996,127,0
+CONVENTIONAL_CONSOLIDATION,V7_OP_CIRCUIT_DOWNGRADE,No downward circuit-band change in trailing 45 sessions,2944,113,6
+CONVENTIONAL_CONSOLIDATION,V7_UPPER_WICK_REPEATED_4PLUS,< 4 qualifying upper-wick rejection candles in 10d near high,909,112,6
+CONVENTIONAL_CONSOLIDATION,V7_OP_LOW_DELIVERY_COMBO,Delivery < 42% paired with wick rejection / circuit downgrade / whipsaw,2492,103,3
+CONVENTIONAL_CONSOLIDATION,V7_BREAKOUT_PROXIMITY_GT_4_5PCT,Breakout proximity <= 4.50% vs 10d consolidation high,2788,71,4
+CONVENTIONAL_CONSOLIDATION,V7_ANTISHOCK_DROP_LT_NEG5_5PCT,Min 1d return (15d ending D-1) >= -5.50%,2265,66,3
+CONVENTIONAL_CONSOLIDATION,V7_ANTISHOCK_BAR_RNG_GT_12PCT,Max (High-Low)/Close (15d ending D-1) <= 12.00%,2772,59,1
+CONVENTIONAL_CONSOLIDATION,V7_UPPER_WICK_SINGLE_GT_4PCT,No single upper wick > 4.00% near 10d high (ending D-1),2374,59,2
+CONVENTIONAL_CONSOLIDATION,V7_RANGE10_GT_11_5PCT,10-day range contraction <= 11.50%,7368,20,0

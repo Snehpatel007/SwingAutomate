@@ -1,0 +1,28 @@
+{
+  "exceptions": [
+    {
+      "canonical_isin": null,
+      "details": "Neither commercial historical EOD constituent history (/Users/snehpatel/Desktop/SwingAutomate/evaluations/historical_vault/pit_universe/vendor_eod) nor audited Jan-2022 baseline exists for NIFTY_50. Zero synthetic intervals created.",
+      "exception_code": "MISSING_PROCURED_EOD_AND_JAN2022_BASELINE",
+      "exception_date": "2022-01-01",
+      "exception_id": "pit_exc_NIFTY_50_NO_PROCUREMENT_OR_BASELINE",
+      "expected_count": 50,
+      "index_name": "NIFTY_50",
+      "observed_count": 0,
+      "severity": "BLOCKER",
+      "symbol": null
+    },
+    {
+      "canonical_isin": null,
+      "details": "Neither commercial historical EOD constituent history (/Users/snehpatel/Desktop/SwingAutomate/evaluations/historical_vault/pit_universe/vendor_eod) nor audited Jan-2022 baseline exists for NIFTY_500. Zero synthetic intervals created.",
+      "exception_code": "MISSING_PROCURED_EOD_AND_JAN2022_BASELINE",
+      "exception_date": "2022-01-01",
+      "exception_id": "pit_exc_NIFTY_500_NO_PROCUREMENT_OR_BASELINE",
+      "expected_count": 500,
+      "index_name": "NIFTY_500",
+      "observed_count": 0,
+      "severity": "BLOCKER",
+      "symbol": null
+    }
+  ]
+}

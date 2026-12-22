@@ -1,0 +1,4 @@
+Variant,Scope,Executed Trades,Closed Trades,Win Rate (%),Net P&L (INR),Profit Factor,Total Return (%),CAGR (%),Max DD (%),Avg R / Expectancy,Avg Hold Days,Cap Util (%),Avg Initial SL (%),Trades With SL > 8%,Partial +2R Hits,EMA20 Runner Exits,Breakeven Stop Exits,Initial Stop Exits
+V10_PIT_MCAP_2STRAT_REGIME,POLE_AND_FLAG,25,23,17.39,-130197.01,0.39,-13.48,-2.45,15.50,-0.3987,21.7,3.97,8.08,24,4,4,0,19
+V10_PIT_MCAP_2STRAT_REGIME,CONVENTIONAL_CONSOLIDATION,65,65,33.85,-1742.43,1.00,0.37,0.06,11.47,-0.0145,44.2,22.35,8.41,23,22,21,1,43
+V10_PIT_MCAP_2STRAT_REGIME,COMBINED_2_STRATEGIES,90,88,29.55,-131939.44,0.80,-6.56,-1.15,15.50,-0.1149,38.3,13.16,8.32,47,26,25,1,62
