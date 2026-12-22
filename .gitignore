@@ -1,0 +1,34 @@
+# Environment and Secrets
+.env
+*.env
+*.pem
+*.key
+
+# Virtual Environment
+.venv/
+venv/
+ENV/
+
+# Python Cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Local Persistence & Cache Databases
+*.db
+*.db-shm
+*.db-wal
+*.sqlite3
+data_cache/
+
+# Generated Backtest Evaluations, Vaults & Heavy CSVs (~7.1 GB)
+evaluations/
+
+# Temporary staging / OS-specific
+.DS_Store
+Thumbs.db
+

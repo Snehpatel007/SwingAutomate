@@ -1,0 +1,1300 @@
+[
+  {
+    "symbol": "JINDALSAW",
+    "name": "Jindal Saw Limited",
+    "close": 262.9,
+    "chg": 1.02,
+    "volume": 1581060,
+    "scores": {
+      "proximity": 25,
+      "volume_contraction": 21,
+      "ema_stack": 15,
+      "range_tightness": 10,
+      "wick_quality": 15,
+      "total": 86,
+      "reasons": [
+        "Proximity: 2.6% below 10d high (25/25)",
+        "Vol contraction: SMA5/SMA20=0.61 (21/25)",
+        "EMA stack: 10=258.8 20=253.6 50=240.1 100=224.0 200=214.1 (15/25)",
+        "Range tightness (5d): 3.6% (10/15)",
+        "Wick quality: 1 rejection wick(s) in last 7 days (15/10)"
+      ]
+    },
+    "total": 86,
+    "reasons": [
+      "Proximity: 2.6% below 10d high (25/25)",
+      "Vol contraction: SMA5/SMA20=0.61 (21/25)",
+      "EMA stack: 10=258.8 20=253.6 50=240.1 100=224.0 200=214.1 (15/25)",
+      "Range tightness (5d): 3.6% (10/15)",
+      "Wick quality: 1 rejection wick(s) in last 7 days (15/10)"
+    ],
+    "breakout": 266.02,
+    "sl": 252.55
+  },
+  {
+    "symbol": "DEEPAKFERT",
+    "name": "Deepak Fertilizers And Petrochemicals Corporation Limited",
+    "close": 1664.3,
+    "chg": 3.72,
+    "volume": 340166,
+    "scores": {
+      "proximity": 25,
+      "volume_contraction": 21,
+      "ema_stack": 15,
+      "range_tightness": 0,
+      "wick_quality": 20,
+      "total": 81,
+      "reasons": [
+        "Proximity: 0.8% below 10d high (25/25)",
+        "Vol contraction: SMA5/SMA20=0.57 (21/25)",
+        "EMA stack: 10=1582.5 20=1542.6 50=1428.8 100=1334.4 200=1303.5 (15/25)",
+        "Range tightness (5d): 8.4% (0/15)",
+        "Wick quality: 0 rejection wick(s) in last 7 days (20/10)"
+      ]
+    },
+    "total": 81,
+    "reasons": [
+      "Proximity: 0.8% below 10d high (25/25)",
+      "Vol contraction: SMA5/SMA20=0.57 (21/25)",
+      "EMA stack: 10=1582.5 20=1542.6 50=1428.8 100=1334.4 200=1303.5 (15/25)",
+      "Range tightness (5d): 8.4% (0/15)",
+      "Wick quality: 0 rejection wick(s) in last 7 days (20/10)"
+    ],
+    "breakout": 1685.99,
+    "sl": 1521.73
+  },
+  {
+    "symbol": "SUDEEPPHRM",
+    "name": "Sudeep Pharma Ltd",
+    "close": 857.2,
+    "chg": 1.52,
+    "volume": 88921,
+    "scores": {
+      "proximity": 25,
+      "volume_contraction": 25,
+      "ema_stack": 15,
+      "range_tightness": 0,
+      "wick_quality": 15,
+      "total": 80,
+      "reasons": [
+        "Proximity: 1.4% below 10d high (25/25)",
+        "Vol contraction: SMA5/SMA20=0.43 (25/25)",
+        "EMA stack: 10=832.9 20=809.0 50=752.5 100=713.9 200=N/A (15/25)",
+        "Range tightness (5d): 6.9% (0/15)",
+        "Wick quality: 2 rejection wick(s) in last 7 days (15/10)"
+      ]
+    },
+    "total": 80,
+    "reasons": [
+      "Proximity: 1.4% below 10d high (25/25)",
+      "Vol contraction: SMA5/SMA20=0.43 (25/25)",
+      "EMA stack: 10=832.9 20=809.0 50=752.5 100=713.9 200=N/A (15/25)",
+      "Range tightness (5d): 6.9% (0/15)",
+      "Wick quality: 2 rejection wick(s) in last 7 days (15/10)"
+    ],
+    "breakout": 869.22,
+    "sl": 797.49
+  },
+  {
+    "symbol": "BANCOINDIA",
+    "name": "Banco Products (i) Limited",
+    "close": 679.75,
+    "chg": 0.97,
+    "volume": 158300,
+    "scores": {
+      "proximity": 25,
+      "volume_contraction": 25,
+      "ema_stack": 15,
+      "range_tightness": 0,
+      "wick_quality": 15,
+      "total": 80,
+      "reasons": [
+        "Proximity: 1.0% below 10d high (25/25)",
+        "Vol contraction: SMA5/SMA20=0.49 (25/25)",
+        "EMA stack: 10=668.2 20=662.7 50=643.9 100=633.7 200=621.6 (15/25)",
+        "Range tightness (5d): 5.4% (0/15)",
+        "Wick quality: 1 rejection wick(s) in last 7 days (15/10)"
+      ]
+    },
+    "total": 80,
+    "reasons": [
+      "Proximity: 1.0% below 10d high (25/25)",
+      "Vol contraction: SMA5/SMA20=0.49 (25/25)",
+      "EMA stack: 10=668.2 20=662.7 50=643.9 100=633.7 200=621.6 (15/25)",
+      "Range tightness (5d): 5.4% (0/15)",
+      "Wick quality: 1 rejection wick(s) in last 7 days (15/10)"
+    ],
+    "breakout": 690.28,
+    "sl": 643.15
+  },
+  {
+    "symbol": "MANINDS",
+    "name": "Man Industries (india) Limited",
+    "close": 597.1,
+    "chg": 2.37,
+    "volume": 256458,
+    "scores": {
+      "proximity": 25,
+      "volume_contraction": 25,
+      "ema_stack": 15,
+      "range_tightness": 0,
+      "wick_quality": 15,
+      "total": 80,
+      "reasons": [
+        "Proximity: 2.6% below 10d high (25/25)",
+        "Vol contraction: SMA5/SMA20=0.38 (25/25)",
+        "EMA stack: 10=580.8 20=569.3 50=539.2 100=500.1 200=456.2 (15/25)",
+        "Range tightness (5d): 6.1% (0/15)",
+        "Wick quality: 2 rejection wick(s) in last 7 days (15/10)"
+      ]
+    },
+    "total": 80,
+    "reasons": [
+      "Proximity: 2.6% below 10d high (25/25)",
+      "Vol contraction: SMA5/SMA20=0.38 (25/25)",
+      "EMA stack: 10=580.8 20=569.3 50=539.2 100=500.1 200=456.2 (15/25)",
+      "Range tightness (5d): 6.1% (0/15)",
+      "Wick quality: 2 rejection wick(s) in last 7 days (15/10)"
+    ],
+    "breakout": 608.02,
+    "sl": 562.27
+  },
+  {
+    "symbol": "STYLAMIND",
+    "name": "Stylam Industries Ltd",
+    "close": 3266.8,
+    "chg": 1.79,
+    "volume": 12371,
+    "scores": {
+      "proximity": 25,
+      "volume_contraction": 16,
+      "ema_stack": 15,
+      "range_tightness": 0,
+      "wick_quality": 20,
+      "total": 76,
+      "reasons": [
+        "Proximity: 2.5% below 10d high (25/25)",
+        "Vol contraction: SMA5/SMA20=0.70 (16/25)",
+        "EMA stack: 10=3248.2 20=3178.5 50=2921.5 100=2658.2 200=2390.4 (15/25)",
+        "Range tightness (5d): 6.3% (0/15)",
+        "Wick quality: 0 rejection wick(s) in last 7 days (20/10)"
+      ]
+    },
+    "total": 76,
+    "reasons": [
+      "Proximity: 2.5% below 10d high (25/25)",
+      "Vol contraction: SMA5/SMA20=0.70 (16/25)",
+      "EMA stack: 10=3248.2 20=3178.5 50=2921.5 100=2658.2 200=2390.4 (15/25)",
+      "Range tightness (5d): 6.3% (0/15)",
+      "Wick quality: 0 rejection wick(s) in last 7 days (20/10)"
+    ],
+    "breakout": 3355.59,
+    "sl": 3098.7
+  },
+  {
+    "symbol": "SJS",
+    "name": "S J S Enterprises Ltd",
+    "close": 2226.8,
+    "chg": -0.04,
+    "volume": 66821,
+    "scores": {
+      "proximity": 25,
+      "volume_contraction": 16,
+      "ema_stack": 15,
+      "range_tightness": 0,
+      "wick_quality": 20,
+      "total": 76,
+      "reasons": [
+        "Proximity: 1.6% below 10d high (25/25)",
+        "Vol contraction: SMA5/SMA20=0.72 (16/25)",
+        "EMA stack: 10=2190.2 20=2147.1 50=2026.1 100=1901.6 200=1735.6 (15/25)",
+        "Range tightness (5d): 6.6% (0/15)",
+        "Wick quality: 0 rejection wick(s) in last 7 days (20/10)"
+      ]
+    },
+    "total": 76,
+    "reasons": [
+      "Proximity: 1.6% below 10d high (25/25)",
+      "Vol contraction: SMA5/SMA20=0.72 (16/25)",
+      "EMA stack: 10=2190.2 20=2147.1 50=2026.1 100=1901.6 200=1735.6 (15/25)",
+      "Range tightness (5d): 6.6% (0/15)",
+      "Wick quality: 0 rejection wick(s) in last 7 days (20/10)"
+    ],
+    "breakout": 2274.31,
+    "sl": 2092.96
+  },
+  {
+    "symbol": "SFL",
+    "name": "Sheela Foam Limited",
+    "close": 763.0,
+    "chg": 3.54,
+    "volume": 274876,
+    "scores": {
+      "proximity": 25,
+      "volume_contraction": 21,
+      "ema_stack": 15,
+      "range_tightness": 0,
+      "wick_quality": 15,
+      "total": 76,
+      "reasons": [
+        "Proximity: 0.5% below 10d high (25/25)",
+        "Vol contraction: SMA5/SMA20=0.55 (21/25)",
+        "EMA stack: 10=733.9 20=709.1 50=652.6 100=617.7 200=613.1 (15/25)",
+        "Range tightness (5d): 5.5% (0/15)",
+        "Wick quality: 1 rejection wick(s) in last 7 days (15/10)"
+      ]
+    },
+    "total": 76,
+    "reasons": [
+      "Proximity: 0.5% below 10d high (25/25)",
+      "Vol contraction: SMA5/SMA20=0.55 (21/25)",
+      "EMA stack: 10=733.9 20=709.1 50=652.6 100=617.7 200=613.1 (15/25)",
+      "Range tightness (5d): 5.5% (0/15)",
+      "Wick quality: 1 rejection wick(s) in last 7 days (15/10)"
+    ],
+    "breakout": 770.83,
+    "sl": 717.75
+  },
+  {
+    "symbol": "MONARCH",
+    "name": "Monarch Networth Capital Ltd",
+    "close": 347.8,
+    "chg": 1.49,
+    "volume": 70586,
+    "scores": {
+      "proximity": 25,
+      "volume_contraction": 16,
+      "ema_stack": 15,
+      "range_tightness": 0,
+      "wick_quality": 20,
+      "total": 76,
+      "reasons": [
+        "Proximity: 2.8% below 10d high (25/25)",
+        "Vol contraction: SMA5/SMA20=0.68 (16/25)",
+        "EMA stack: 10=343.1 20=340.3 50=326.6 100=314.5 200=311.0 (15/25)",
+        "Range tightness (5d): 6.3% (0/15)",
+        "Wick quality: 0 rejection wick(s) in last 7 days (20/10)"
+      ]
+    },
+    "total": 76,
+    "reasons": [
+      "Proximity: 2.8% below 10d high (25/25)",
+      "Vol contraction: SMA5/SMA20=0.68 (16/25)",
+      "EMA stack: 10=343.1 20=340.3 50=326.6 100=314.5 200=311.0 (15/25)",
+      "Range tightness (5d): 6.3% (0/15)",
+      "Wick quality: 0 rejection wick(s) in last 7 days (20/10)"
+    ],
+    "breakout": 356.17,
+    "sl": 328.88
+  },
+  {
+    "symbol": "EQUITASBNK",
+    "name": "Equitas Small Finance Bank Ltd",
+    "close": 77.45,
+    "chg": 0.47,
+    "volume": 2112599,
+    "scores": {
+      "proximity": 25,
+      "volume_contraction": 21,
+      "ema_stack": 15,
+      "range_tightness": 0,
+      "wick_quality": 15,
+      "total": 76,
+      "reasons": [
+        "Proximity: 2.5% below 10d high (25/25)",
+        "Vol contraction: SMA5/SMA20=0.62 (21/25)",
+        "EMA stack: 10=76.3 20=75.3 50=71.9 100=68.7 200=66.2 (15/25)",
+        "Range tightness (5d): 5.8% (0/15)",
+        "Wick quality: 2 rejection wick(s) in last 7 days (15/10)"
+      ]
+    },
+    "total": 76,
+    "reasons": [
+      "Proximity: 2.5% below 10d high (25/25)",
+      "Vol contraction: SMA5/SMA20=0.62 (21/25)",
+      "EMA stack: 10=76.3 20=75.3 50=71.9 100=68.7 200=66.2 (15/25)",
+      "Range tightness (5d): 5.8% (0/15)",
+      "Wick quality: 2 rejection wick(s) in last 7 days (15/10)"
+    ],
+    "breakout": 78.74,
+    "sl": 73.08
+  },
+  {
+    "symbol": "BFINVEST",
+    "name": "Bf Investment Limited",
+    "close": 460.75,
+    "chg": 3.12,
+    "volume": 36869,
+    "scores": {
+      "proximity": 25,
+      "volume_contraction": 21,
+      "ema_stack": 2,
+      "range_tightness": 5,
+      "wick_quality": 20,
+      "total": 73,
+      "reasons": [
+        "Proximity: 1.7% below 10d high (25/25)",
+        "Vol contraction: SMA5/SMA20=0.56 (21/25)",
+        "\u26a0\ufe0f  EMA100(421.1) < EMA200(429.2) \u2014 long-term recovery incomplete",
+        "EMA stack: 10=451.5 20=445.2 50=429.7 100=421.1 200=429.2 (2/25)",
+        "Range tightness (5d): 4.5% (5/15)",
+        "Wick quality: 0 rejection wick(s) in last 7 days (20/10)"
+      ]
+    },
+    "total": 73,
+    "reasons": [
+      "Proximity: 1.7% below 10d high (25/25)",
+      "Vol contraction: SMA5/SMA20=0.56 (21/25)",
+      "\u26a0\ufe0f  EMA100(421.1) < EMA200(429.2) \u2014 long-term recovery incomplete",
+      "EMA stack: 10=451.5 20=445.2 50=429.7 100=421.1 200=429.2 (2/25)",
+      "Range tightness (5d): 4.5% (5/15)",
+      "Wick quality: 0 rejection wick(s) in last 7 days (20/10)"
+    ],
+    "breakout": 468.78,
+    "sl": 441.14
+  },
+  {
+    "symbol": "CENTENKA",
+    "name": "Century Enka Limited",
+    "close": 533.25,
+    "chg": 0.54,
+    "volume": 16122,
+    "scores": {
+      "proximity": 16,
+      "volume_contraction": 21,
+      "ema_stack": 15,
+      "range_tightness": 5,
+      "wick_quality": 15,
+      "total": 72,
+      "reasons": [
+        "Proximity: 3.9% below 10d high (16/25)",
+        "Vol contraction: SMA5/SMA20=0.53 (21/25)",
+        "EMA stack: 10=521.8 20=512.7 50=487.5 100=469.0 200=465.6 (15/25)",
+        "Range tightness (5d): 4.7% (5/15)",
+        "Wick quality: 1 rejection wick(s) in last 7 days (15/10)"
+      ]
+    },
+    "total": 72,
+    "reasons": [
+      "Proximity: 3.9% below 10d high (16/25)",
+      "Vol contraction: SMA5/SMA20=0.53 (21/25)",
+      "EMA stack: 10=521.8 20=512.7 50=487.5 100=469.0 200=465.6 (15/25)",
+      "Range tightness (5d): 4.7% (5/15)",
+      "Wick quality: 1 rejection wick(s) in last 7 days (15/10)"
+    ],
+    "breakout": 538.13,
+    "sl": 505.35
+  },
+  {
+    "symbol": "GLOTTIS",
+    "name": "Glottis Ltd",
+    "close": 66.83,
+    "chg": 1.2,
+    "volume": 26970,
+    "scores": {
+      "proximity": 16,
+      "volume_contraction": 21,
+      "ema_stack": 15,
+      "range_tightness": 5,
+      "wick_quality": 15,
+      "total": 72,
+      "reasons": [
+        "Proximity: 4.5% below 10d high (16/25)",
+        "Vol contraction: SMA5/SMA20=0.60 (21/25)",
+        "EMA stack: 10=66.8 20=66.4 50=63.5 100=61.1 200=N/A (15/25)",
+        "Range tightness (5d): 4.3% (5/15)",
+        "Wick quality: 1 rejection wick(s) in last 7 days (15/10)"
+      ]
+    },
+    "total": 72,
+    "reasons": [
+      "Proximity: 4.5% below 10d high (16/25)",
+      "Vol contraction: SMA5/SMA20=0.60 (21/25)",
+      "EMA stack: 10=66.8 20=66.4 50=63.5 100=61.1 200=N/A (15/25)",
+      "Range tightness (5d): 4.3% (5/15)",
+      "Wick quality: 1 rejection wick(s) in last 7 days (15/10)"
+    ],
+    "breakout": 68.29,
+    "sl": 64.4
+  },
+  {
+    "symbol": "DIACABS",
+    "name": "Diamond Power Infrastructure Ltd",
+    "close": 210.29,
+    "chg": 0.75,
+    "volume": 2429129,
+    "scores": {
+      "proximity": 25,
+      "volume_contraction": 16,
+      "ema_stack": 15,
+      "range_tightness": 0,
+      "wick_quality": 15,
+      "total": 71,
+      "reasons": [
+        "Proximity: 2.4% below 10d high (25/25)",
+        "Vol contraction: SMA5/SMA20=0.69 (16/25)",
+        "EMA stack: 10=207.1 20=203.5 50=189.3 100=172.9 200=157.4 (15/25)",
+        "Range tightness (5d): 6.2% (0/15)",
+        "Wick quality: 1 rejection wick(s) in last 7 days (15/10)"
+      ]
+    },
+    "total": 71,
+    "reasons": [
+      "Proximity: 2.4% below 10d high (25/25)",
+      "Vol contraction: SMA5/SMA20=0.69 (16/25)",
+      "EMA stack: 10=207.1 20=203.5 50=189.3 100=172.9 200=157.4 (15/25)",
+      "Range tightness (5d): 6.2% (0/15)",
+      "Wick quality: 1 rejection wick(s) in last 7 days (15/10)"
+    ],
+    "breakout": 216.48,
+    "sl": 199.99
+  },
+  {
+    "symbol": "SARLAPOLY",
+    "name": "Sarla Performance Fibers Limited",
+    "close": 103.68,
+    "chg": 4.4,
+    "volume": 173427,
+    "scores": {
+      "proximity": 25,
+      "volume_contraction": 16,
+      "ema_stack": 15,
+      "range_tightness": 0,
+      "wick_quality": 15,
+      "total": 71,
+      "reasons": [
+        "Proximity: 1.8% below 10d high (25/25)",
+        "Vol contraction: SMA5/SMA20=0.78 (16/25)",
+        "EMA stack: 10=99.4 20=98.7 50=95.8 100=92.8 200=92.4 (15/25)",
+        "Range tightness (5d): 8.8% (0/15)",
+        "Wick quality: 2 rejection wick(s) in last 7 days (15/10)"
+      ]
+    },
+    "total": 71,
+    "reasons": [
+      "Proximity: 1.8% below 10d high (25/25)",
+      "Vol contraction: SMA5/SMA20=0.78 (16/25)",
+      "EMA stack: 10=99.4 20=98.7 50=95.8 100=92.8 200=92.4 (15/25)",
+      "Range tightness (5d): 8.8% (0/15)",
+      "Wick quality: 2 rejection wick(s) in last 7 days (15/10)"
+    ],
+    "breakout": 106.11,
+    "sl": 95.29
+  },
+  {
+    "symbol": "DLINKINDIA",
+    "name": "D-link (india) Limited",
+    "close": 523.75,
+    "chg": 1.21,
+    "volume": 189452,
+    "scores": {
+      "proximity": 25,
+      "volume_contraction": 0,
+      "ema_stack": 15,
+      "range_tightness": 10,
+      "wick_quality": 20,
+      "total": 70,
+      "reasons": [
+        "Proximity: 2.1% below 10d high (25/25)",
+        "Vol contraction: SMA5/SMA20=0.95 (0/25)",
+        "EMA stack: 10=516.4 20=508.2 50=484.7 100=463.7 200=453.9 (15/25)",
+        "Range tightness (5d): 2.5% (10/15)",
+        "Wick quality: 0 rejection wick(s) in last 7 days (20/10)"
+      ]
+    },
+    "total": 70,
+    "reasons": [
+      "Proximity: 2.1% below 10d high (25/25)",
+      "Vol contraction: SMA5/SMA20=0.95 (0/25)",
+      "EMA stack: 10=516.4 20=508.2 50=484.7 100=463.7 200=453.9 (15/25)",
+      "Range tightness (5d): 2.5% (10/15)",
+      "Wick quality: 0 rejection wick(s) in last 7 days (20/10)"
+    ],
+    "breakout": 528.63,
+    "sl": 507.72
+  },
+  {
+    "symbol": "ELECON",
+    "name": "Elecon Engineering Company Limited",
+    "close": 540.5,
+    "chg": -1.72,
+    "volume": 257719,
+    "scores": {
+      "proximity": 25,
+      "volume_contraction": 21,
+      "ema_stack": 2,
+      "range_tightness": 0,
+      "wick_quality": 20,
+      "total": 68,
+      "reasons": [
+        "Proximity: 2.9% below 10d high (25/25)",
+        "Vol contraction: SMA5/SMA20=0.56 (21/25)",
+        "\u26a0\ufe0f  EMA100(494.0) < EMA200(495.3) \u2014 long-term recovery incomplete",
+        "EMA stack: 10=536.0 20=532.6 50=513.2 100=494.0 200=495.3 (2/25)",
+        "Range tightness (5d): 7.0% (0/15)",
+        "Wick quality: 0 rejection wick(s) in last 7 days (20/10)"
+      ]
+    },
+    "total": 68,
+    "reasons": [
+      "Proximity: 2.9% below 10d high (25/25)",
+      "Vol contraction: SMA5/SMA20=0.56 (21/25)",
+      "\u26a0\ufe0f  EMA100(494.0) < EMA200(495.3) \u2014 long-term recovery incomplete",
+      "EMA stack: 10=536.0 20=532.6 50=513.2 100=494.0 200=495.3 (2/25)",
+      "Range tightness (5d): 7.0% (0/15)",
+      "Wick quality: 0 rejection wick(s) in last 7 days (20/10)"
+    ],
+    "breakout": 556.62,
+    "sl": 510.2
+  },
+  {
+    "symbol": "CERA",
+    "name": "Cera Sanitaryware Limited",
+    "close": 6476.0,
+    "chg": 0.54,
+    "volume": 12435,
+    "scores": {
+      "proximity": 16,
+      "volume_contraction": 16,
+      "ema_stack": 15,
+      "range_tightness": 0,
+      "wick_quality": 20,
+      "total": 67,
+      "reasons": [
+        "Proximity: 3.9% below 10d high (16/25)",
+        "Vol contraction: SMA5/SMA20=0.69 (16/25)",
+        "EMA stack: 10=6373.5 20=6211.1 50=5869.3 100=5635.9 200=5607.8 (15/25)",
+        "Range tightness (5d): 5.1% (0/15)",
+        "Wick quality: 0 rejection wick(s) in last 7 days (20/10)"
+      ]
+    },
+    "total": 67,
+    "reasons": [
+      "Proximity: 3.9% below 10d high (16/25)",
+      "Vol contraction: SMA5/SMA20=0.69 (16/25)",
+      "EMA stack: 10=6373.5 20=6211.1 50=5869.3 100=5635.9 200=5607.8 (15/25)",
+      "Range tightness (5d): 5.1% (0/15)",
+      "Wick quality: 0 rejection wick(s) in last 7 days (20/10)"
+    ],
+    "breakout": 6627.47,
+    "sl": 6197.4
+  },
+  {
+    "symbol": "JBMA",
+    "name": "Jbm Auto Limited",
+    "close": 712.3,
+    "chg": 1.37,
+    "volume": 592236,
+    "scores": {
+      "proximity": 16,
+      "volume_contraction": 16,
+      "ema_stack": 15,
+      "range_tightness": 0,
+      "wick_quality": 20,
+      "total": 67,
+      "reasons": [
+        "Proximity: 3.5% below 10d high (16/25)",
+        "Vol contraction: SMA5/SMA20=0.68 (16/25)",
+        "EMA stack: 10=700.0 20=690.6 50=662.8 100=638.5 200=631.6 (15/25)",
+        "Range tightness (5d): 5.5% (0/15)",
+        "Wick quality: 0 rejection wick(s) in last 7 days (20/10)"
+      ]
+    },
+    "total": 67,
+    "reasons": [
+      "Proximity: 3.5% below 10d high (16/25)",
+      "Vol contraction: SMA5/SMA20=0.68 (16/25)",
+      "EMA stack: 10=700.0 20=690.6 50=662.8 100=638.5 200=631.6 (15/25)",
+      "Range tightness (5d): 5.5% (0/15)",
+      "Wick quality: 0 rejection wick(s) in last 7 days (20/10)"
+    ],
+    "breakout": 723.45,
+    "sl": 673.2
+  },
+  {
+    "symbol": "NITINSPIN",
+    "name": "Nitin Spinners Limited",
+    "close": 558.1,
+    "chg": 0.35,
+    "volume": 90177,
+    "scores": {
+      "proximity": 16,
+      "volume_contraction": 16,
+      "ema_stack": 15,
+      "range_tightness": 0,
+      "wick_quality": 20,
+      "total": 67,
+      "reasons": [
+        "Proximity: 3.9% below 10d high (16/25)",
+        "Vol contraction: SMA5/SMA20=0.78 (16/25)",
+        "EMA stack: 10=556.7 20=546.5 50=509.1 100=461.7 200=417.9 (15/25)",
+        "Range tightness (5d): 6.7% (0/15)",
+        "Wick quality: 0 rejection wick(s) in last 7 days (20/10)"
+      ]
+    },
+    "total": 67,
+    "reasons": [
+      "Proximity: 3.9% below 10d high (16/25)",
+      "Vol contraction: SMA5/SMA20=0.78 (16/25)",
+      "EMA stack: 10=556.7 20=546.5 50=509.1 100=461.7 200=417.9 (15/25)",
+      "Range tightness (5d): 6.7% (0/15)",
+      "Wick quality: 0 rejection wick(s) in last 7 days (20/10)"
+    ],
+    "breakout": 583.4,
+    "sl": 536.08
+  },
+  {
+    "symbol": "MARKSANS",
+    "name": "Marksans Pharma Limited",
+    "close": 267.2,
+    "chg": -0.61,
+    "volume": 1336512,
+    "scores": {
+      "proximity": 16,
+      "volume_contraction": 21,
+      "ema_stack": 15,
+      "range_tightness": 0,
+      "wick_quality": 15,
+      "total": 67,
+      "reasons": [
+        "Proximity: 4.2% below 10d high (16/25)",
+        "Vol contraction: SMA5/SMA20=0.53 (21/25)",
+        "EMA stack: 10=262.8 20=255.6 50=234.4 100=215.2 200=204.7 (15/25)",
+        "Range tightness (5d): 8.2% (0/15)",
+        "Wick quality: 2 rejection wick(s) in last 7 days (15/10)"
+      ]
+    },
+    "total": 67,
+    "reasons": [
+      "Proximity: 4.2% below 10d high (16/25)",
+      "Vol contraction: SMA5/SMA20=0.53 (21/25)",
+      "EMA stack: 10=262.8 20=255.6 50=234.4 100=215.2 200=204.7 (15/25)",
+      "Range tightness (5d): 8.2% (0/15)",
+      "Wick quality: 2 rejection wick(s) in last 7 days (15/10)"
+    ],
+    "breakout": 280.19,
+    "sl": 253.44
+  },
+  {
+    "symbol": "CARYSIL",
+    "name": "Carysil Ltd",
+    "close": 1183.0,
+    "chg": 0.92,
+    "volume": 73186,
+    "scores": {
+      "proximity": 5,
+      "volume_contraction": 21,
+      "ema_stack": 15,
+      "range_tightness": 10,
+      "wick_quality": 15,
+      "total": 66,
+      "reasons": [
+        "Proximity: 5.2% below 10d high (5/25)",
+        "Vol contraction: SMA5/SMA20=0.54 (21/25)",
+        "EMA stack: 10=1181.5 20=1161.0 50=1080.6 100=1007.0 200=942.1 (15/25)",
+        "Range tightness (5d): 3.8% (10/15)",
+        "Wick quality: 1 rejection wick(s) in last 7 days (15/10)"
+      ]
+    },
+    "total": 66,
+    "reasons": [
+      "Proximity: 5.2% below 10d high (5/25)",
+      "Vol contraction: SMA5/SMA20=0.54 (21/25)",
+      "EMA stack: 10=1181.5 20=1161.0 50=1080.6 100=1007.0 200=942.1 (15/25)",
+      "Range tightness (5d): 3.8% (10/15)",
+      "Wick quality: 1 rejection wick(s) in last 7 days (15/10)"
+    ],
+    "breakout": 1215.55,
+    "sl": 1152.16
+  },
+  {
+    "symbol": "SHREEJISPG",
+    "name": "Shreeji Shipping Global Ltd",
+    "close": 514.95,
+    "chg": 3.16,
+    "volume": 1729046,
+    "scores": {
+      "proximity": 25,
+      "volume_contraction": 5,
+      "ema_stack": 15,
+      "range_tightness": 0,
+      "wick_quality": 20,
+      "total": 65,
+      "reasons": [
+        "Proximity: 0.3% below 10d high (25/25)",
+        "Vol contraction: SMA5/SMA20=0.80 (5/25)",
+        "EMA stack: 10=492.3 20=482.5 50=453.8 100=419.4 200=375.4 (15/25)",
+        "Range tightness (5d): 7.4% (0/15)",
+        "Wick quality: 0 rejection wick(s) in last 7 days (20/10)"
+      ]
+    },
+    "total": 65,
+    "reasons": [
+      "Proximity: 0.3% below 10d high (25/25)",
+      "Vol contraction: SMA5/SMA20=0.80 (5/25)",
+      "EMA stack: 10=492.3 20=482.5 50=453.8 100=419.4 200=375.4 (15/25)",
+      "Range tightness (5d): 7.4% (0/15)",
+      "Wick quality: 0 rejection wick(s) in last 7 days (20/10)"
+    ],
+    "breakout": 519.08,
+    "sl": 473.62
+  },
+  {
+    "symbol": "SENORES",
+    "name": "Senores Pharmaceuticals Ltd",
+    "close": 1336.4,
+    "chg": 1.77,
+    "volume": 207554,
+    "scores": {
+      "proximity": 25,
+      "volume_contraction": 16,
+      "ema_stack": 15,
+      "range_tightness": 0,
+      "wick_quality": 8,
+      "total": 64,
+      "reasons": [
+        "Proximity: 1.7% below 10d high (25/25)",
+        "Vol contraction: SMA5/SMA20=0.77 (16/25)",
+        "EMA stack: 10=1295.2 20=1243.8 50=1120.4 100=1005.7 200=889.0 (15/25)",
+        "Range tightness (5d): 6.7% (0/15)",
+        "Wick quality: 3 rejection wick(s) in last 7 days (8/10)"
+      ]
+    },
+    "total": 64,
+    "reasons": [
+      "Proximity: 1.7% below 10d high (25/25)",
+      "Vol contraction: SMA5/SMA20=0.77 (16/25)",
+      "EMA stack: 10=1295.2 20=1243.8 50=1120.4 100=1005.7 200=889.0 (15/25)",
+      "Range tightness (5d): 6.7% (0/15)",
+      "Wick quality: 3 rejection wick(s) in last 7 days (8/10)"
+    ],
+    "breakout": 1350.12,
+    "sl": 1241.16
+  },
+  {
+    "symbol": "AKUMS",
+    "name": "Akums Drugs & Pharmaceuticals Ltd",
+    "close": 637.45,
+    "chg": 1.05,
+    "volume": 182599,
+    "scores": {
+      "proximity": 25,
+      "volume_contraction": 16,
+      "ema_stack": 15,
+      "range_tightness": 0,
+      "wick_quality": 8,
+      "total": 64,
+      "reasons": [
+        "Proximity: 0.4% below 10d high (25/25)",
+        "Vol contraction: SMA5/SMA20=0.65 (16/25)",
+        "EMA stack: 10=616.0 20=598.7 50=564.3 100=532.8 200=509.4 (15/25)",
+        "Range tightness (5d): 5.5% (0/15)",
+        "Wick quality: 3 rejection wick(s) in last 7 days (8/10)"
+      ]
+    },
+    "total": 64,
+    "reasons": [
+      "Proximity: 0.4% below 10d high (25/25)",
+      "Vol contraction: SMA5/SMA20=0.65 (16/25)",
+      "EMA stack: 10=616.0 20=598.7 50=564.3 100=532.8 200=509.4 (15/25)",
+      "Range tightness (5d): 5.5% (0/15)",
+      "Wick quality: 3 rejection wick(s) in last 7 days (8/10)"
+    ],
+    "breakout": 643.2,
+    "sl": 598.66
+  },
+  {
+    "symbol": "RAYMOND",
+    "name": "Raymond Limited",
+    "close": 590.35,
+    "chg": -0.15,
+    "volume": 182188,
+    "scores": {
+      "proximity": 16,
+      "volume_contraction": 16,
+      "ema_stack": 2,
+      "range_tightness": 10,
+      "wick_quality": 20,
+      "total": 64,
+      "reasons": [
+        "Proximity: 4.5% below 10d high (16/25)",
+        "Vol contraction: SMA5/SMA20=0.73 (16/25)",
+        "\u26a0\ufe0f  EMA100(502.1) < EMA200(555.3) \u2014 long-term recovery incomplete",
+        "EMA stack: 10=587.4 20=575.5 50=533.4 100=502.1 200=555.3 (2/25)",
+        "Range tightness (5d): 3.5% (10/15)",
+        "Wick quality: 0 rejection wick(s) in last 7 days (20/10)"
+      ]
+    },
+    "total": 64,
+    "reasons": [
+      "Proximity: 4.5% below 10d high (16/25)",
+      "Vol contraction: SMA5/SMA20=0.73 (16/25)",
+      "\u26a0\ufe0f  EMA100(502.1) < EMA200(555.3) \u2014 long-term recovery incomplete",
+      "EMA stack: 10=587.4 20=575.5 50=533.4 100=502.1 200=555.3 (2/25)",
+      "Range tightness (5d): 3.5% (10/15)",
+      "Wick quality: 0 rejection wick(s) in last 7 days (20/10)"
+    ],
+    "breakout": 601.94,
+    "sl": 572.47
+  },
+  {
+    "symbol": "PATELRMART",
+    "name": "Patel Retail Ltd",
+    "close": 214.94,
+    "chg": -0.42,
+    "volume": 45940,
+    "scores": {
+      "proximity": 16,
+      "volume_contraction": 25,
+      "ema_stack": 2,
+      "range_tightness": 5,
+      "wick_quality": 15,
+      "total": 63,
+      "reasons": [
+        "Proximity: 4.3% below 10d high (16/25)",
+        "Vol contraction: SMA5/SMA20=0.38 (25/25)",
+        "\u26a0\ufe0f  EMA100(202.6) < EMA200(212.6) \u2014 long-term recovery incomplete",
+        "EMA stack: 10=214.7 20=212.0 50=205.1 100=202.6 200=212.6 (2/25)",
+        "Range tightness (5d): 4.5% (5/15)",
+        "Wick quality: 1 rejection wick(s) in last 7 days (15/10)"
+      ]
+    },
+    "total": 63,
+    "reasons": [
+      "Proximity: 4.3% below 10d high (16/25)",
+      "Vol contraction: SMA5/SMA20=0.38 (25/25)",
+      "\u26a0\ufe0f  EMA100(202.6) < EMA200(212.6) \u2014 long-term recovery incomplete",
+      "EMA stack: 10=214.7 20=212.0 50=205.1 100=202.6 200=212.6 (2/25)",
+      "Range tightness (5d): 4.5% (5/15)",
+      "Wick quality: 1 rejection wick(s) in last 7 days (15/10)"
+    ],
+    "breakout": 220.76,
+    "sl": 207.7
+  },
+  {
+    "symbol": "BORORENEW",
+    "name": "Borosil Renewables Ltd",
+    "close": 622.45,
+    "chg": 1.67,
+    "volume": 421561,
+    "scores": {
+      "proximity": 25,
+      "volume_contraction": 21,
+      "ema_stack": 2,
+      "range_tightness": 5,
+      "wick_quality": 8,
+      "total": 61,
+      "reasons": [
+        "Proximity: 1.0% below 10d high (25/25)",
+        "Vol contraction: SMA5/SMA20=0.52 (21/25)",
+        "\u26a0\ufe0f  EMA100(528.6) < EMA200(529.0) \u2014 long-term recovery incomplete",
+        "EMA stack: 10=603.1 20=583.3 50=547.4 100=528.6 200=529.0 (2/25)",
+        "Range tightness (5d): 4.2% (5/15)",
+        "Wick quality: 3 rejection wick(s) in last 7 days (8/10)"
+      ]
+    },
+    "total": 61,
+    "reasons": [
+      "Proximity: 1.0% below 10d high (25/25)",
+      "Vol contraction: SMA5/SMA20=0.52 (21/25)",
+      "\u26a0\ufe0f  EMA100(528.6) < EMA200(529.0) \u2014 long-term recovery incomplete",
+      "EMA stack: 10=603.1 20=583.3 50=547.4 100=528.6 200=529.0 (2/25)",
+      "Range tightness (5d): 4.2% (5/15)",
+      "Wick quality: 3 rejection wick(s) in last 7 days (8/10)"
+    ],
+    "breakout": 629.23,
+    "sl": 594.0
+  },
+  {
+    "symbol": "SHRIRAMPPS",
+    "name": "Shriram Properties Ltd",
+    "close": 88.7,
+    "chg": -0.24,
+    "volume": 407944,
+    "scores": {
+      "proximity": 5,
+      "volume_contraction": 21,
+      "ema_stack": 15,
+      "range_tightness": 5,
+      "wick_quality": 15,
+      "total": 61,
+      "reasons": [
+        "Proximity: 5.6% below 10d high (5/25)",
+        "Vol contraction: SMA5/SMA20=0.62 (21/25)",
+        "EMA stack: 10=88.7 20=88.4 50=86.5 100=84.6 200=84.2 (15/25)",
+        "Range tightness (5d): 4.4% (5/15)",
+        "Wick quality: 2 rejection wick(s) in last 7 days (15/10)"
+      ]
+    },
+    "total": 61,
+    "reasons": [
+      "Proximity: 5.6% below 10d high (5/25)",
+      "Vol contraction: SMA5/SMA20=0.62 (21/25)",
+      "EMA stack: 10=88.7 20=88.4 50=86.5 100=84.6 200=84.2 (15/25)",
+      "Range tightness (5d): 4.4% (5/15)",
+      "Wick quality: 2 rejection wick(s) in last 7 days (15/10)"
+    ],
+    "breakout": 91.3,
+    "sl": 86.0
+  },
+  {
+    "symbol": "PRIVISCL",
+    "name": "Privi Speciality Chemicals Ltd",
+    "close": 3750.8,
+    "chg": 1.81,
+    "volume": 115181,
+    "scores": {
+      "proximity": 25,
+      "volume_contraction": 0,
+      "ema_stack": 15,
+      "range_tightness": 0,
+      "wick_quality": 20,
+      "total": 60,
+      "reasons": [
+        "Proximity: 0.1% below 10d high (25/25)",
+        "Vol contraction: SMA5/SMA20=0.98 (0/25)",
+        "EMA stack: 10=3606.0 20=3509.9 50=3352.4 100=3200.8 200=2985.6 (15/25)",
+        "Range tightness (5d): 6.0% (0/15)",
+        "Wick quality: 0 rejection wick(s) in last 7 days (20/10)"
+      ]
+    },
+    "total": 60,
+    "reasons": [
+      "Proximity: 0.1% below 10d high (25/25)",
+      "Vol contraction: SMA5/SMA20=0.98 (0/25)",
+      "EMA stack: 10=3606.0 20=3509.9 50=3352.4 100=3200.8 200=2985.6 (15/25)",
+      "Range tightness (5d): 6.0% (0/15)",
+      "Wick quality: 0 rejection wick(s) in last 7 days (20/10)"
+    ],
+    "breakout": 3773.77,
+    "sl": 3495.99
+  },
+  {
+    "symbol": "YATHARTH",
+    "name": "Yatharth Hospital & Trauma Care Services Ltd",
+    "close": 862.6,
+    "chg": 0.67,
+    "volume": 148558,
+    "scores": {
+      "proximity": 25,
+      "volume_contraction": 0,
+      "ema_stack": 15,
+      "range_tightness": 5,
+      "wick_quality": 15,
+      "total": 60,
+      "reasons": [
+        "Proximity: 1.4% below 10d high (25/25)",
+        "Vol contraction: SMA5/SMA20=0.95 (0/25)",
+        "EMA stack: 10=850.1 20=841.0 50=813.5 100=776.2 200=731.7 (15/25)",
+        "Range tightness (5d): 4.7% (5/15)",
+        "Wick quality: 1 rejection wick(s) in last 7 days (15/10)"
+      ]
+    },
+    "total": 60,
+    "reasons": [
+      "Proximity: 1.4% below 10d high (25/25)",
+      "Vol contraction: SMA5/SMA20=0.95 (0/25)",
+      "EMA stack: 10=850.1 20=841.0 50=813.5 100=776.2 200=731.7 (15/25)",
+      "Range tightness (5d): 4.7% (5/15)",
+      "Wick quality: 1 rejection wick(s) in last 7 days (15/10)"
+    ],
+    "breakout": 878.77,
+    "sl": 824.57
+  },
+  {
+    "symbol": "INDOCO",
+    "name": "Indoco Remedies Limited",
+    "close": 244.02,
+    "chg": 3.1,
+    "volume": 224177,
+    "scores": {
+      "proximity": 25,
+      "volume_contraction": 25,
+      "ema_stack": 2,
+      "range_tightness": 0,
+      "wick_quality": 8,
+      "total": 60,
+      "reasons": [
+        "Proximity: 2.1% below 10d high (25/25)",
+        "Vol contraction: SMA5/SMA20=0.25 (25/25)",
+        "\u26a0\ufe0f  EMA100(220.1) < EMA200(229.2) \u2014 long-term recovery incomplete",
+        "EMA stack: 10=236.0 20=230.6 50=221.6 100=220.1 200=229.2 (2/25)",
+        "Range tightness (5d): 7.9% (0/15)",
+        "Wick quality: 4 rejection wick(s) in last 7 days (8/10)"
+      ]
+    },
+    "total": 60,
+    "reasons": [
+      "Proximity: 2.1% below 10d high (25/25)",
+      "Vol contraction: SMA5/SMA20=0.25 (25/25)",
+      "\u26a0\ufe0f  EMA100(220.1) < EMA200(229.2) \u2014 long-term recovery incomplete",
+      "EMA stack: 10=236.0 20=230.6 50=221.6 100=220.1 200=229.2 (2/25)",
+      "Range tightness (5d): 7.9% (0/15)",
+      "Wick quality: 4 rejection wick(s) in last 7 days (8/10)"
+    ],
+    "breakout": 250.55,
+    "sl": 227.2
+  },
+  {
+    "symbol": "GANESHHOU",
+    "name": "Ganesh Housing Ltd",
+    "close": 780.5,
+    "chg": 0.75,
+    "volume": 41835,
+    "scores": {
+      "proximity": 25,
+      "volume_contraction": 16,
+      "ema_stack": 2,
+      "range_tightness": 0,
+      "wick_quality": 15,
+      "total": 58,
+      "reasons": [
+        "Proximity: 1.2% below 10d high (25/25)",
+        "Vol contraction: SMA5/SMA20=0.79 (16/25)",
+        "\u26a0\ufe0f  EMA100(717.3) < EMA200(760.3) \u2014 long-term recovery incomplete",
+        "EMA stack: 10=767.1 20=757.1 50=726.0 100=717.3 200=760.3 (2/25)",
+        "Range tightness (5d): 5.0% (0/15)",
+        "Wick quality: 1 rejection wick(s) in last 7 days (15/10)"
+      ]
+    },
+    "total": 58,
+    "reasons": [
+      "Proximity: 1.2% below 10d high (25/25)",
+      "Vol contraction: SMA5/SMA20=0.79 (16/25)",
+      "\u26a0\ufe0f  EMA100(717.3) < EMA200(760.3) \u2014 long-term recovery incomplete",
+      "EMA stack: 10=767.1 20=757.1 50=726.0 100=717.3 200=760.3 (2/25)",
+      "Range tightness (5d): 5.0% (0/15)",
+      "Wick quality: 1 rejection wick(s) in last 7 days (15/10)"
+    ],
+    "breakout": 789.23,
+    "sl": 738.54
+  },
+  {
+    "symbol": "MANALIPETC",
+    "name": "Manali Petrochemicals Limited",
+    "close": 64.68,
+    "chg": -1.07,
+    "volume": 178503,
+    "scores": {
+      "proximity": 16,
+      "volume_contraction": 25,
+      "ema_stack": 2,
+      "range_tightness": 0,
+      "wick_quality": 15,
+      "total": 58,
+      "reasons": [
+        "Proximity: 4.8% below 10d high (16/25)",
+        "Vol contraction: SMA5/SMA20=0.19 (25/25)",
+        "\u26a0\ufe0f  EMA100(59.0) < EMA200(59.3) \u2014 long-term recovery incomplete",
+        "EMA stack: 10=64.7 20=63.9 50=60.8 100=59.0 200=59.3 (2/25)",
+        "Range tightness (5d): 6.7% (0/15)",
+        "Wick quality: 1 rejection wick(s) in last 7 days (15/10)"
+      ]
+    },
+    "total": 58,
+    "reasons": [
+      "Proximity: 4.8% below 10d high (16/25)",
+      "Vol contraction: SMA5/SMA20=0.19 (25/25)",
+      "\u26a0\ufe0f  EMA100(59.0) < EMA200(59.3) \u2014 long-term recovery incomplete",
+      "EMA stack: 10=64.7 20=63.9 50=60.8 100=59.0 200=59.3 (2/25)",
+      "Range tightness (5d): 6.7% (0/15)",
+      "Wick quality: 1 rejection wick(s) in last 7 days (15/10)"
+    ],
+    "breakout": 67.32,
+    "sl": 61.88
+  },
+  {
+    "symbol": "MIDHANI",
+    "name": "Mishra Dhatu Nigam Ltd",
+    "close": 429.95,
+    "chg": 1.75,
+    "volume": 580234,
+    "scores": {
+      "proximity": 16,
+      "volume_contraction": 21,
+      "ema_stack": 5,
+      "range_tightness": 0,
+      "wick_quality": 15,
+      "total": 57,
+      "reasons": [
+        "Proximity: 4.0% below 10d high (16/25)",
+        "Vol contraction: SMA5/SMA20=0.51 (21/25)",
+        "EMA stack: 10=425.2 20=425.4 50=410.8 100=391.0 200=374.9 (5/25)",
+        "Range tightness (5d): 6.1% (0/15)",
+        "Wick quality: 1 rejection wick(s) in last 7 days (15/10)"
+      ]
+    },
+    "total": 57,
+    "reasons": [
+      "Proximity: 4.0% below 10d high (16/25)",
+      "Vol contraction: SMA5/SMA20=0.51 (21/25)",
+      "EMA stack: 10=425.2 20=425.4 50=410.8 100=391.0 200=374.9 (5/25)",
+      "Range tightness (5d): 6.1% (0/15)",
+      "Wick quality: 1 rejection wick(s) in last 7 days (15/10)"
+    ],
+    "breakout": 435.77,
+    "sl": 403.23
+  },
+  {
+    "symbol": "FILATEX",
+    "name": "Filatex India Limited",
+    "close": 52.42,
+    "chg": 1.02,
+    "volume": 660217,
+    "scores": {
+      "proximity": 5,
+      "volume_contraction": 25,
+      "ema_stack": -3,
+      "range_tightness": 10,
+      "wick_quality": 20,
+      "total": 57,
+      "reasons": [
+        "Proximity: 6.1% below 10d high (5/25)",
+        "Vol contraction: SMA5/SMA20=0.42 (25/25)",
+        "\u26a0\ufe0f  EMA100(47.7) < EMA200(48.2) \u2014 long-term recovery incomplete",
+        "EMA stack: 10=52.5 20=51.6 50=48.9 100=47.7 200=48.2 (-3/25)",
+        "Range tightness (5d): 3.0% (10/15)",
+        "Wick quality: 0 rejection wick(s) in last 7 days (20/10)"
+      ]
+    },
+    "total": 57,
+    "reasons": [
+      "Proximity: 6.1% below 10d high (5/25)",
+      "Vol contraction: SMA5/SMA20=0.42 (25/25)",
+      "\u26a0\ufe0f  EMA100(47.7) < EMA200(48.2) \u2014 long-term recovery incomplete",
+      "EMA stack: 10=52.5 20=51.6 50=48.9 100=47.7 200=48.2 (-3/25)",
+      "Range tightness (5d): 3.0% (10/15)",
+      "Wick quality: 0 rejection wick(s) in last 7 days (20/10)"
+    ],
+    "breakout": 53.25,
+    "sl": 50.89
+  },
+  {
+    "symbol": "UNIPARTS",
+    "name": "Uniparts India Ltd",
+    "close": 656.65,
+    "chg": -0.76,
+    "volume": 116977,
+    "scores": {
+      "proximity": 5,
+      "volume_contraction": 21,
+      "ema_stack": 10,
+      "range_tightness": 5,
+      "wick_quality": 15,
+      "total": 56,
+      "reasons": [
+        "Proximity: 7.0% below 10d high (5/25)",
+        "Vol contraction: SMA5/SMA20=0.58 (21/25)",
+        "EMA stack: 10=662.3 20=649.9 50=604.8 100=557.4 200=503.0 (10/25)",
+        "Range tightness (5d): 4.3% (5/15)",
+        "Wick quality: 2 rejection wick(s) in last 7 days (15/10)"
+      ]
+    },
+    "total": 56,
+    "reasons": [
+      "Proximity: 7.0% below 10d high (5/25)",
+      "Vol contraction: SMA5/SMA20=0.58 (21/25)",
+      "EMA stack: 10=662.3 20=649.9 50=604.8 100=557.4 200=503.0 (10/25)",
+      "Range tightness (5d): 4.3% (5/15)",
+      "Wick quality: 2 rejection wick(s) in last 7 days (15/10)"
+    ],
+    "breakout": 682.5,
+    "sl": 643.6
+  },
+  {
+    "symbol": "ANGELONE",
+    "name": "Angel One Ltd",
+    "close": 346.15,
+    "chg": 1.69,
+    "volume": 7636906,
+    "scores": {
+      "proximity": 16,
+      "volume_contraction": 5,
+      "ema_stack": 15,
+      "range_tightness": 0,
+      "wick_quality": 20,
+      "total": 56,
+      "reasons": [
+        "Proximity: 4.0% below 10d high (16/25)",
+        "Vol contraction: SMA5/SMA20=0.84 (5/25)",
+        "EMA stack: 10=339.7 20=338.7 50=325.3 100=304.0 200=283.4 (15/25)",
+        "Range tightness (5d): 6.0% (0/15)",
+        "Wick quality: 0 rejection wick(s) in last 7 days (20/10)"
+      ]
+    },
+    "total": 56,
+    "reasons": [
+      "Proximity: 4.0% below 10d high (16/25)",
+      "Vol contraction: SMA5/SMA20=0.84 (5/25)",
+      "EMA stack: 10=339.7 20=338.7 50=325.3 100=304.0 200=283.4 (15/25)",
+      "Range tightness (5d): 6.0% (0/15)",
+      "Wick quality: 0 rejection wick(s) in last 7 days (20/10)"
+    ],
+    "breakout": 349.59,
+    "sl": 323.83
+  },
+  {
+    "symbol": "KIMS",
+    "name": "Krishna Institute of Medical Sciences Ltd",
+    "close": 837.9,
+    "chg": 0.83,
+    "volume": 564664,
+    "scores": {
+      "proximity": 25,
+      "volume_contraction": 0,
+      "ema_stack": 15,
+      "range_tightness": 0,
+      "wick_quality": 15,
+      "total": 55,
+      "reasons": [
+        "Proximity: 1.0% below 10d high (25/25)",
+        "Vol contraction: SMA5/SMA20=0.98 (0/25)",
+        "EMA stack: 10=810.9 20=796.6 50=762.3 100=730.3 200=708.8 (15/25)",
+        "Range tightness (5d): 6.4% (0/15)",
+        "Wick quality: 1 rejection wick(s) in last 7 days (15/10)"
+      ]
+    },
+    "total": 55,
+    "reasons": [
+      "Proximity: 1.0% below 10d high (25/25)",
+      "Vol contraction: SMA5/SMA20=0.98 (0/25)",
+      "EMA stack: 10=810.9 20=796.6 50=762.3 100=730.3 200=708.8 (15/25)",
+      "Range tightness (5d): 6.4% (0/15)",
+      "Wick quality: 1 rejection wick(s) in last 7 days (15/10)"
+    ],
+    "breakout": 850.23,
+    "sl": 783.68
+  },
+  {
+    "symbol": "AVALON",
+    "name": "Avalon Technologies Ltd",
+    "close": 1799.6,
+    "chg": 0.24,
+    "volume": 363841,
+    "scores": {
+      "proximity": 25,
+      "volume_contraction": 5,
+      "ema_stack": 15,
+      "range_tightness": 0,
+      "wick_quality": 8,
+      "total": 53,
+      "reasons": [
+        "Proximity: 2.9% below 10d high (25/25)",
+        "Vol contraction: SMA5/SMA20=0.85 (5/25)",
+        "EMA stack: 10=1764.1 20=1703.8 50=1518.9 100=1334.4 200=1175.7 (15/25)",
+        "Range tightness (5d): 7.1% (0/15)",
+        "Wick quality: 3 rejection wick(s) in last 7 days (8/10)"
+      ]
+    },
+    "total": 53,
+    "reasons": [
+      "Proximity: 2.9% below 10d high (25/25)",
+      "Vol contraction: SMA5/SMA20=0.85 (5/25)",
+      "EMA stack: 10=1764.1 20=1703.8 50=1518.9 100=1334.4 200=1175.7 (15/25)",
+      "Range tightness (5d): 7.1% (0/15)",
+      "Wick quality: 3 rejection wick(s) in last 7 days (8/10)"
+    ],
+    "breakout": 1862.26,
+    "sl": 1704.78
+  }
+]
